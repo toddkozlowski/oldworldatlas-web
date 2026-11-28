@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated": "2026-10-06T00:07:39",
+  "generated": "2026-10-06T00:43:44",
   "files": {
     "settlements_empire.geojson": {
       "features": 3694,
@@ -48,7 +48,7 @@
     },
     "settlements_wood_elves.geojson": {
       "features": 76,
-      "in_gazetteer": 74
+      "in_gazetteer": 75
     },
     "settlements_nehekhara.geojson": {
       "features": 29,
@@ -68,7 +68,7 @@
     },
     "region_labels.geojson": {
       "features": 129,
-      "in_gazetteer": 86
+      "in_gazetteer": 98
     },
     "tribes.geojson": {
       "features": 221,

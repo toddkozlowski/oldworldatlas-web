@@ -699,8 +699,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -20.971814,
-          28.528852
+          -20.430896,
+          27.829685
         ]
       },
       "properties": {
@@ -713,7 +713,7 @@
         "region": "Araby",
         "province": null,
         "estate": null,
-        "population": 3766,
+        "population": 5766,
         "population_estimated": false,
         "size_category": 4,
         "trade": null,
@@ -1389,8 +1389,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.834171,
-          7.377243
+          -8.733422,
+          6.11992
         ]
       },
       "properties": {
@@ -2034,8 +2034,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -35.125137,
-          21.180185
+          -25.702226,
+          27.843839
         ]
       },
       "properties": {
@@ -4227,8 +4227,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -20.461168,
-          27.817052
+          -20.970437,
+          28.530605
         ]
       },
       "properties": {
@@ -9482,16 +9482,16 @@
         "name": "Dimashq",
         "category": "settlement",
         "dataset": "araby",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Araby",
         "province": null,
         "estate": null,
-        "population": 67,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 2711,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
-        "source": null,
+        "source": "Kingdom of the Shifting Sands (unofficial)",
         "tags": [],
         "notes": [],
         "history": {
@@ -9568,7 +9568,7 @@
         "name": "Khalibon",
         "category": "settlement",
         "dataset": "araby",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Araby",
         "province": null,
@@ -9577,7 +9577,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Kingdom of the Shifting Sands (unofficial)",
         "tags": [],
         "notes": [],
         "history": {
@@ -9588,10 +9588,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Khalibon",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Khalibon",
+          "description": "Khalibon was a mysterious border city situated at the edge of the Sahra Desert of Araby. According to historical accounts and chronicles documented in the period following the expulsion of Sultan Jaffar from Estalia and the outbreak of the Great Crusade Against Araby, the city stood as a lawless sanctuary for the cursed, shunned and outcast populations of Araby, governed under the tyrannical and debauched rule of King Ridwaz. Bordering the vast desert, Khalibon was widely known as the final outpost where desert caravans, scholars and adventurers could obtain supplies before venturing into the scorching sands.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
         "svg_layer": "Araby"
       }
@@ -14840,6 +14840,135 @@
           "url": null,
           "description": null,
           "image": null
+        },
+        "svg_layer": "Araby"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.37793,
+          2.991656
+        ]
+      },
+      "properties": {
+        "id": "text1153",
+        "name": "Quadir",
+        "category": "settlement",
+        "dataset": "araby",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Araby",
+        "province": null,
+        "estate": null,
+        "population": 162,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Araby"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.816416,
+          8.354974
+        ]
+      },
+      "properties": {
+        "id": "text1154",
+        "name": "Akabah",
+        "category": "settlement",
+        "dataset": "araby",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Araby",
+        "province": null,
+        "estate": null,
+        "population": 106,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Araby"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.887177,
+          21.268636
+        ]
+      },
+      "properties": {
+        "id": "text1019",
+        "name": "Tyrius",
+        "category": "settlement",
+        "dataset": "araby",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Araby",
+        "province": null,
+        "estate": null,
+        "population": 1439,
+        "population_estimated": false,
+        "size_category": 3,
+        "trade": null,
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Tyrius",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Tyrius",
+          "description": "Tyrius was a heavily fortified Imperial crusader city situated in the coastal region of Ghutan near the Gulf of Medes in southern Araby. Documented in 19th-century IC chronicles recording the aftermath of the Great Crusade Against Araby and the expedition of Prince Arnyld, the city stood as the primary staging ground, sanctuary and military stronghold for Old World crusaders, knightly orders and treasure seekers operating in Araby. Tyrius was widely regarded by Old Worlders as the closest approximation to their homelands anywhere in Araby, serving as a haven for crusading armies, Sigmarite priests, and mercenaries.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
         "svg_layer": "Araby"
       }

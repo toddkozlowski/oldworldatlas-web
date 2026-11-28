@@ -16131,8 +16131,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.985635,
-          58.482057
+          20.792275,
+          58.103639
         ]
       },
       "properties": {
@@ -16389,29 +16389,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.769628,
-          57.997189
+          5.766751,
+          58.002943
         ]
       },
       "properties": {
         "id": "copy_text_13897",
-        "name": "Krovas",
+        "name": "Krovask",
         "category": "settlement",
         "dataset": "kislev",
-        "in_gazetteer": true,
+        "in_gazetteer": false,
         "type": null,
         "region": "Kislev",
         "province": null,
         "estate": null,
-        "population": 420,
-        "population_estimated": false,
-        "size_category": 2,
-        "trade": "Fur, Agriculture",
-        "source": "Strike to Stun Fanzine #5 (unofficial)",
+        "population": 138,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
         "tags": [],
-        "notes": [
-          "Translynsk town"
-        ],
+        "notes": [],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -19313,49 +19311,6 @@
     },
     {
       "type": "Feature",
-      "id": "text18845",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.361981,
-          59.159791
-        ]
-      },
-      "properties": {
-        "id": "text18845",
-        "name": "Uzkulany",
-        "category": "settlement",
-        "dataset": "kislev",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Kislev",
-        "province": null,
-        "estate": null,
-        "population": 411,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Kislev"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text21116",
       "geometry": {
         "type": "Point",
@@ -20110,6 +20065,266 @@
         "size_category": 1,
         "trade": null,
         "source": "Gotrek and Felix: Kinslayer (Novel) by David Guymer",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3347",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.815287,
+          61.139697
+        ]
+      },
+      "properties": {
+        "id": "text3347",
+        "name": "Todtheim",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 135,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3348",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.696768,
+          61.550081
+        ]
+      },
+      "properties": {
+        "id": "text3348",
+        "name": "Macadone",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 314,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3349",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.233432,
+          57.247403
+        ]
+      },
+      "properties": {
+        "id": "text3349",
+        "name": "Krovas",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 420,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": "Fur, Agriculture",
+        "source": "Strike to Stun Fanzine #5 (unofficial)",
+        "tags": [],
+        "notes": [
+          "Translynsk town"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3352",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.737351,
+          58.03874
+        ]
+      },
+      "properties": {
+        "id": "text3352",
+        "name": "Yatrukovsk",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 182,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3353",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.274019,
+          58.57571
+        ]
+      },
+      "properties": {
+        "id": "text3353",
+        "name": "Zapadryeka",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 235,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.328298,
+          58.510901
+        ]
+      },
+      "properties": {
+        "id": "text3354",
+        "name": "Granyvsk",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 211,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {

@@ -7491,8 +7491,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.581833,
-          47.406978
+          1.649989,
+          47.333735
         ]
       },
       "properties": {
@@ -31352,135 +31352,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_9070",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.704556,
-          51.172108
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9070",
-        "name": "Kupferfeld",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Talabecland",
-        "estate": null,
-        "population": 189,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Alfred \"MadAlfred\" Nuñez Jr. (unofficial)",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": "Count von Schirach",
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Talabecland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9071",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.73867,
-          51.257046
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9071",
-        "name": "Eisenschaft",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Talabecland",
-        "estate": null,
-        "population": 79,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Alfred \"MadAlfred\" Nuñez Jr. (unofficial)",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": "Count von Schirach",
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Talabecland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9072",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.600429,
-          51.280951
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9072",
-        "name": "Zinngraben",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Talabecland",
-        "estate": null,
-        "population": 374,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": "Alfred \"MadAlfred\" Nuñez Jr. (unofficial)",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": "Count von Schirach",
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Talabecland"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_9073",
       "geometry": {
         "type": "Point",
@@ -34151,8 +34022,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.433277,
-          52.868688
+          3.472441,
+          52.859024
         ]
       },
       "properties": {
@@ -39137,6 +39008,135 @@
     },
     {
       "type": "Feature",
+      "id": "copy_text_9656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.885897,
+          52.853004
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9656",
+        "name": "Mersdorf",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "estate": null,
+        "population": 180,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Talabecland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7458",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.922726,
+          52.800984
+        ]
+      },
+      "properties": {
+        "id": "text7458",
+        "name": "Bux",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "estate": null,
+        "population": 139,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Talabecland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1290",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.423104,
+          52.842239
+        ]
+      },
+      "properties": {
+        "id": "text1290",
+        "name": "Mattengard",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "estate": null,
+        "population": 611,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Battles 6th Edition: The Nemesis Crown",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Talabecland"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_9229",
       "geometry": {
         "type": "Point",
@@ -40431,8 +40431,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.722023,
-          46.217388
+          7.72304,
+          46.212302
         ]
       },
       "properties": {
@@ -43286,49 +43286,6 @@
         "population": 290,
         "population_estimated": true,
         "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 2e: Night's Dark Masters",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Stirland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9326",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.584054,
-          48.586879
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9326",
-        "name": "Dechstein",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Stirland",
-        "estate": null,
-        "population": 361,
-        "population_estimated": true,
-        "size_category": 2,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Night's Dark Masters",
         "tags": [],
@@ -49543,178 +49500,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_9472",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.461605,
-          57.177505
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9472",
-        "name": "Stendkamp",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Stirland",
-        "estate": null,
-        "population": 214,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Stirland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9473",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.526105,
-          57.021689
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9473",
-        "name": "Limshof",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Stirland",
-        "estate": null,
-        "population": 155,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Stirland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9474",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.605204,
-          56.365355
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9474",
-        "name": "Krozin",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Stirland",
-        "estate": null,
-        "population": 170,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Stirland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9475",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.604016,
-          57.215166
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9475",
-        "name": "Zarowitz",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Stirland",
-        "estate": null,
-        "population": 84,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Stirland"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_9476",
       "geometry": {
         "type": "Point",
@@ -53976,8 +53761,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.37507,
-          50.131338
+          5.418229,
+          50.171619
         ]
       },
       "properties": {
@@ -55404,7 +55189,7 @@
         "name": "Hammerbilt",
         "category": "settlement",
         "dataset": "empire",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Empire",
         "province": "Stirland",
@@ -55413,7 +55198,7 @@
         "population_estimated": true,
         "size_category": 2,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Monthly 83",
         "tags": [],
         "notes": [],
         "history": {
@@ -56231,6 +56016,135 @@
         "size_category": 1,
         "trade": null,
         "source": "Warhammer Monthly 79",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Stirland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.64851,
+          48.849329
+        ]
+      },
+      "properties": {
+        "id": "text1137",
+        "name": "Perrin",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Stirland",
+        "estate": null,
+        "population": 226,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Stirland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.427838,
+          49.528296
+        ]
+      },
+      "properties": {
+        "id": "text1138",
+        "name": "Rotbuchen",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Stirland",
+        "estate": null,
+        "population": 211,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Stirland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1259",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.51718,
+          48.705961
+        ]
+      },
+      "properties": {
+        "id": "text1259",
+        "name": "Vance",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Stirland",
+        "estate": null,
+        "population": 117,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -58315,49 +58229,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_9656",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.885897,
-          52.853004
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9656",
-        "name": "Mersdorf",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Barony of Grunberg",
-        "population": 180,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Barony of Grunberg"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text24930",
       "geometry": {
         "type": "Point",
@@ -58422,49 +58293,6 @@
         "population": 528,
         "population_estimated": true,
         "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Barony of Grunberg"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7458",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.922726,
-          52.800984
-        ]
-      },
-      "properties": {
-        "id": "text7458",
-        "name": "Bux",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Barony of Grunberg",
-        "population": 139,
-        "population_estimated": true,
-        "size_category": 1,
         "trade": null,
         "source": null,
         "tags": [],
@@ -61028,8 +60856,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.622827,
-          51.329188
+          -1.550602,
+          51.310877
         ]
       },
       "properties": {
@@ -61157,8 +60985,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.55014,
-          51.303882
+          -1.616262,
+          51.327279
         ]
       },
       "properties": {
@@ -63141,7 +62969,7 @@
       },
       "properties": {
         "id": "copy_text_9766",
-        "name": "Grauenburg",
+        "name": "Grauenberg",
         "category": "settlement",
         "dataset": "empire",
         "in_gazetteer": true,
@@ -66231,8 +66059,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.995198,
-          51.521357
+          -2.02361,
+          51.532147
         ]
       },
       "properties": {
@@ -66764,6 +66592,49 @@
         "population": 363,
         "population_estimated": true,
         "size_category": 2,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Duchy of Tahme"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1212",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.674466,
+          50.546038
+        ]
+      },
+      "properties": {
+        "id": "text1212",
+        "name": "Entzbau",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Duchy of Tahme",
+        "population": 106,
+        "population_estimated": true,
+        "size_category": 1,
         "trade": null,
         "source": null,
         "tags": [],
@@ -69022,6 +68893,178 @@
     },
     {
       "type": "Feature",
+      "id": "text1321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.933629,
+          50.077612
+        ]
+      },
+      "properties": {
+        "id": "text1321",
+        "name": "Bovenleben",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Barony of Ostervorbergland",
+        "population": 159,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Barony of Ostervorbergland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1322",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.976788,
+          50.022945
+        ]
+      },
+      "properties": {
+        "id": "text1322",
+        "name": "Moritzwerde",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Barony of Ostervorbergland",
+        "population": 277,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Barony of Ostervorbergland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.159492,
+          49.900662
+        ]
+      },
+      "properties": {
+        "id": "text1323",
+        "name": "Dudarharz",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Barony of Ostervorbergland",
+        "population": 209,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Barony of Ostervorbergland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1324",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.041287,
+          50.027162
+        ]
+      },
+      "properties": {
+        "id": "text1324",
+        "name": "Hinhof",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Barony of Ostervorbergland",
+        "population": 286,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Barony of Ostervorbergland"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_9893",
       "geometry": {
         "type": "Point",
@@ -69862,49 +69905,6 @@
         "size_category": 2,
         "trade": null,
         "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Duchy of Wallenstein"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9913",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.096201,
-          49.660016
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9913",
-        "name": "Walfenschloss",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Duchy of Wallenstein",
-        "population": 125,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
         "tags": [],
         "notes": [],
         "history": {
@@ -70785,49 +70785,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_9934",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.636238,
-          49.728415
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9934",
-        "name": "Auerschloss",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Duchy of Wallenstein",
-        "population": 234,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Duchy of Wallenstein"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text824",
       "geometry": {
         "type": "Point",
@@ -71426,49 +71383,6 @@
           "image": null
         },
         "svg_layer": "Empire/Reikland/Duchy of Haalstein"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_9941",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.985967,
-          49.162906
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9941",
-        "name": "Graumarkschlosse",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "March of Grey Lady Pass",
-        "population": 379,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Duchy of Ubersreik"
       }
     },
     {
@@ -72165,8 +72079,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.23689,
-          49.654833
+          -0.243364,
+          49.670658
         ]
       },
       "properties": {
@@ -72853,8 +72767,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.553141,
-          49.201046
+          -0.556702,
+          49.200537
         ]
       },
       "properties": {
@@ -73709,49 +73623,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_9996",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.309808,
-          49.353285
-        ]
-      },
-      "properties": {
-        "id": "copy_text_9996",
-        "name": "Grunewald Lodge",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Duchy of Ubersreik",
-        "population": 271,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Duchy of Ubersreik"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_9997",
       "geometry": {
         "type": "Point",
@@ -73928,8 +73799,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.364907,
-          48.958118
+          -0.365416,
+          48.955067
         ]
       },
       "properties": {
@@ -74033,6 +73904,49 @@
         "size_category": 1,
         "trade": null,
         "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Duchy of Ubersreik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.407084,
+          49.413309
+        ]
+      },
+      "properties": {
+        "id": "text1168",
+        "name": "Sigmartempel",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Duchy of Ubersreik",
+        "population": 218,
+        "population_estimated": false,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
         "tags": [],
         "notes": [],
         "history": {
@@ -74630,9 +74544,9 @@
         "region": "Empire",
         "province": "Reikland",
         "estate": "Barony of Graustadt",
-        "population": 112,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 612,
+        "population_estimated": false,
+        "size_category": 2,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
         "tags": [],
@@ -76938,8 +76852,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.484182,
-          48.728033
+          1.62085,
+          48.452539
         ]
       },
       "properties": {
@@ -78142,8 +78056,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.993518,
-          51.12488
+          -0.961149,
+          51.114091
         ]
       },
       "properties": {
@@ -78353,49 +78267,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_10097",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.741451,
-          51.245511
-        ]
-      },
-      "properties": {
-        "id": "copy_text_10097",
-        "name": "Speltergrube",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Reikland",
-        "estate": "Duchy of Holzkrug",
-        "population": 124,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Reikland/Duchy of Holzkrug"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_10098",
       "geometry": {
         "type": "Point",
@@ -78544,6 +78415,49 @@
         "province": "Reikland",
         "estate": "Duchy of Holzkrug",
         "population": 103,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Reikland/Duchy of Holzkrug"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.728503,
+          51.213861
+        ]
+      },
+      "properties": {
+        "id": "text1334",
+        "name": "Speltdorf",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "estate": "Duchy of Holzkrug",
+        "population": 182,
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
@@ -80636,8 +80550,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.089539,
-          51.370891
+          -0.072995,
+          51.373768
         ]
       },
       "properties": {
@@ -91473,7 +91387,7 @@
         "type": "Point",
         "coordinates": [
           12.33872,
-          52.817112
+          52.820163
         ]
       },
       "properties": {
@@ -93794,8 +93708,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.139743,
-          53.660687
+          7.922677,
+          54.121043
         ]
       },
       "properties": {
@@ -95877,6 +95791,49 @@
         "size_category": 2,
         "trade": null,
         "source": "A Private War - Tim Eccles (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostermark"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.744862,
+          52.696233
+        ]
+      },
+      "properties": {
+        "id": "text1156",
+        "name": "Olamutz",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostermark",
+        "estate": null,
+        "population": 716,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Winds of Magic",
         "tags": [],
         "notes": [],
         "history": {
@@ -102136,8 +102093,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.124009,
-          57.395119
+          4.126551,
+          57.393085
         ]
       },
       "properties": {
@@ -103942,8 +103899,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.50168,
-          57.354345
+          4.205151,
+          57.347733
         ]
       },
       "properties": {
@@ -107339,8 +107296,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.948063,
-          57.348588
+          3.94908,
+          57.34401
         ]
       },
       "properties": {
@@ -108509,7 +108466,7 @@
         "name": "Hauptmansburg",
         "category": "settlement",
         "dataset": "empire",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Empire",
         "province": "Ostland",
@@ -108518,7 +108475,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Death and Glory! (Short Story) by William King",
         "tags": [],
         "notes": [],
         "history": {
@@ -108820,6 +108777,178 @@
         "size_category": 1,
         "trade": null,
         "source": "Warhammer Monthly 79",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_9472",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.461605,
+          57.177505
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9472",
+        "name": "Stendkamp",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 214,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_9473",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.526105,
+          57.021689
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9473",
+        "name": "Limshof",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 155,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_9474",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.605204,
+          56.365355
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9474",
+        "name": "Krozin",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 170,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_9475",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.604016,
+          57.215166
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9475",
+        "name": "Zarowitz",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 84,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -109145,8 +109274,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.221799,
-          56.760824
+          1.223957,
+          56.734929
         ]
       },
       "properties": {
@@ -109188,8 +109317,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.084011,
-          56.813412
+          1.128457,
+          56.840971
         ]
       },
       "properties": {
@@ -109231,8 +109360,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.414711,
-          57.40073
+          -1.411834,
+          57.397853
         ]
       },
       "properties": {
@@ -109463,49 +109592,6 @@
         "population": 245,
         "population_estimated": false,
         "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": "Baron von Hargenfels",
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Nordland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_10801",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.102825,
-          56.890111
-        ]
-      },
-      "properties": {
-        "id": "copy_text_10801",
-        "name": "Schlaghügel",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Nordland",
-        "estate": null,
-        "population": 991,
-        "population_estimated": false,
-        "size_category": 3,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
@@ -110048,8 +110134,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.066421,
-          56.759107
+          1.067859,
+          56.754791
         ]
       },
       "properties": {
@@ -110349,8 +110435,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.163598,
-          56.877447
+          1.179874,
+          56.901353
         ]
       },
       "properties": {
@@ -114907,8 +114993,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.945958,
-          56.740879
+          0.949555,
+          56.743756
         ]
       },
       "properties": {
@@ -115853,8 +115939,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.166074,
-          56.744815
+          1.163916,
+          56.748412
         ]
       },
       "properties": {
@@ -116283,8 +116369,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.073886,
-          56.845156
+          1.023535,
+          56.788331
         ]
       },
       "properties": {
@@ -118003,8 +118089,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.299271,
-          57.199598
+          -2.282008,
+          57.188808
         ]
       },
       "properties": {
@@ -118128,49 +118214,6 @@
     },
     {
       "type": "Feature",
-      "id": "text1054",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.536438,
-          57.48789
-        ]
-      },
-      "properties": {
-        "id": "text1054",
-        "name": "Shaphof",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Nordland",
-        "estate": null,
-        "population": 118,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Nordland"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1073",
       "geometry": {
         "type": "Point",
@@ -118207,6 +118250,49 @@
           "title": "Jutonsryk",
           "url": "https://warhammerfantasy.fandom.com/wiki/Jutonsryk",
           "description": "Jutonsryk was an Imperial city of the Wasteland originally founded by the Jutones tribe that stood during the reign of Emperor Sigmar. After the assault of the Liche Nagash on the early Empire and his defeat by the first emperor, Jutonsryk was reduced to a city of the dead, its streets empty of life and infested with degenerate cannibal creatures. \"Jutonsryk\" was also the name given by King Marius, the founder of the city of Marienburg in the Wasteland, to the entirety of the realm of his Jutones tribe, as it literally meant \"Realm of the Jutones.\"",
+          "image": null
+        },
+        "svg_layer": "Empire/Nordland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3304",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.625093,
+          57.525437
+        ]
+      },
+      "properties": {
+        "id": "text3304",
+        "name": "Shaphof",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Nordland",
+        "estate": null,
+        "population": 250,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
           "image": null
         },
         "svg_layer": "Empire/Nordland"
@@ -120583,8 +120669,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.544051,
-          51.635071
+          -1.549086,
+          51.63543
         ]
       },
       "properties": {
@@ -124367,8 +124453,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.664982,
-          54.326182
+          1.758569,
+          54.370941
         ]
       },
       "properties": {
@@ -126001,8 +126087,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.100549,
-          51.687513
+          -1.151979,
+          51.698302
         ]
       },
       "properties": {
@@ -126646,8 +126732,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.168024,
-          51.670268
+          -1.137813,
+          51.674584
         ]
       },
       "properties": {
@@ -127942,50 +128028,7 @@
       },
       "properties": {
         "id": "copy_text_11232",
-        "name": "Nordenfast",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Empire",
-        "province": "Middenland",
-        "estate": null,
-        "population": 150,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Andy Law (unofficial)",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Middenland"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_11233",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.786332,
-          51.992173
-        ]
-      },
-      "properties": {
-        "id": "copy_text_11233",
-        "name": "Norderen",
+        "name": "Neue Nordenloch",
         "category": "settlement",
         "dataset": "empire",
         "in_gazetteer": false,
@@ -127993,7 +128036,7 @@
         "region": "Empire",
         "province": "Middenland",
         "estate": null,
-        "population": 97,
+        "population": 150,
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
@@ -137611,8 +137654,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.093842,
-          52.553487
+          1.099945,
+          52.558574
         ]
       },
       "properties": {
@@ -137826,8 +137869,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.104076,
-          52.530564
+          1.09492,
+          52.533616
         ]
       },
       "properties": {
@@ -140230,49 +140273,6 @@
     },
     {
       "type": "Feature",
-      "id": "text1044",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.804019,
-          52.646959
-        ]
-      },
-      "properties": {
-        "id": "text1044",
-        "name": "Kaspar's Tower",
-        "category": "settlement",
-        "dataset": "empire",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Empire",
-        "province": "Middenland",
-        "estate": null,
-        "population": 171,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Empire/Middenland"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1048",
       "geometry": {
         "type": "Point",
@@ -140339,6 +140339,221 @@
         "size_category": 4,
         "trade": null,
         "source": "Warhammer Armies: Warriors of Chaos (8th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Middenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.908448,
+          54.31125
+        ]
+      },
+      "properties": {
+        "id": "text1159",
+        "name": "Kralle",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "estate": null,
+        "population": 188,
+        "population_estimated": false,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Patrons of the Old World II",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Middenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.142457,
+          53.915538
+        ]
+      },
+      "properties": {
+        "id": "text1160",
+        "name": "Frickheim",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "estate": null,
+        "population": 316,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Patrons of the Old World II",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Middenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1211",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.241499,
+          55.51107
+        ]
+      },
+      "properties": {
+        "id": "text1211",
+        "name": "Alberwitz",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "estate": null,
+        "population": 233,
+        "population_estimated": false,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Middenheim - City of the White Wolf",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Middenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.180971,
+          51.654444
+        ]
+      },
+      "properties": {
+        "id": "text1239",
+        "name": "Bösenacht",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "estate": null,
+        "population": 73,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Middenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.744416,
+          52.15452
+        ]
+      },
+      "properties": {
+        "id": "text1276",
+        "name": "Sarner-Winze",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "estate": null,
+        "population": 362,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -141094,8 +141309,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.201011,
-          53.59526
+          4.221355,
+          53.651209
         ]
       },
       "properties": {
@@ -145734,6 +145949,49 @@
     },
     {
       "type": "Feature",
+      "id": "text1545",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.191856,
+          53.559656
+        ]
+      },
+      "properties": {
+        "id": "text1545",
+        "name": "Struhelspan",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Hochland",
+        "estate": null,
+        "population": 718,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Battles 7th Edition: Storm of Chaos",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Hochland"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_11631",
       "geometry": {
         "type": "Point",
@@ -147888,8 +148146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.863813,
-          47.499275
+          4.847537,
+          47.491137
         ]
       },
       "properties": {
@@ -150167,8 +150425,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.542314,
-          45.148058
+          7.536211,
+          45.146024
         ]
       },
       "properties": {
@@ -158346,7 +158604,7 @@
         "name": "Asendorf",
         "category": "settlement",
         "dataset": "empire",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Empire",
         "province": "Averland",
@@ -158355,7 +158613,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Monthly 26",
         "tags": [],
         "notes": [],
         "history": {
@@ -158743,6 +159001,49 @@
         "size_category": 3,
         "trade": null,
         "source": "Uniforms and Heraldry of the Empire",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Averland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1203",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.851741,
+          47.373335
+        ]
+      },
+      "properties": {
+        "id": "text1203",
+        "name": "Heinzstadt",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Averland",
+        "estate": null,
+        "population": 455,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 3e: The Enemy Within",
         "tags": [],
         "notes": [],
         "history": {

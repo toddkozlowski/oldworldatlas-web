@@ -446,10 +446,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Miragliano",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Miragliano",
+          "description": "Miragliano, officially the Mighty Principality of Miragliano and also known as \" Miragliano the Serene \", is one of the most powerful city-states in Tilea, famed for its expert crossbowmen. Miragliano is a bastion of Human defiance against the Skaven hordes of the Under-Empire, whose capital, Skavenblight, lies just to the west of the city, beneath the Blighted Marshes.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         }
       }
     },
@@ -476,10 +476,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Tobaro",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Tobaro",
+          "description": "Tobaro, officially the Principality of Tobaro, or Tolarie as it was known to the High Elves, is also called the \" City of Sirens \" or sometimes the \" City of Fools \", and is the only great Tilean city-state on the western shores of the Tilean Sea. The city is also said in some sources, confusingly, to be called \" Vedenza the True \" by those who love her. At Tobaro the narrow coastal plain of Tilea is separated from the arid uplands of Estalia by the Abasko Mountains.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/03/Tobaro_borders.png/revision/latest?cb=20250123201725"
         }
       }
     },
@@ -506,10 +506,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Trantio",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Trantio",
+          "description": "Trantio, formally known as the Principality of Trantio, is an upstart, prosperous and turbulent Tilean city-state.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         }
       }
     },
@@ -536,10 +536,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Remas",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Remas",
+          "description": "Remas, officially the Republic of Remas and sometimes called the \" Rebellious Republic of Remas \", is a large, prosperous, and ancient city-state located on the western coast of central Tilea. Remas is believed by some academics to have once been the heart and capital city of the ancient Reman Empire, which is thought to have ruled over the southern realms of the Old World, including all of Tilea and Estalia. Now the mercantile elite from the capital of Remas rule over the collection of mostly independent and constantly quarreling city-states that comprises the present-day land of Tilea.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         }
       }
     },
@@ -566,10 +566,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Pavona",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Pavona",
+          "description": "Pavona, officially the Principality of Pavona, sometimes referred to by outsiders as the \"Perfidious Principality of Pavona\", is a prosperous city-state situated in central Tilea. Located almost in the exact centre of Tilea, south of the Trantine Hills on the fertile plains between the River Remo and the Apuccini Mountains, Pavona is blessed by a much milder climate than the lands of the Empire, enjoying almost year round the kindly favours of the warm Tilean sun. Pavona is usually not considered among the major Tilean principalities, lacking a direct outlet to the Tilean Sea.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         }
       }
     },
@@ -596,10 +596,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Verezzo",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Verezzo",
+          "description": "Verezzo, formally the Serene Republic of Verezzo, is a wealthy, Tilean city-state located at the centre of the peninsula. As with Pavona, Verezzo lives pretty much in the shadow of its powerful rivals, especially Remas and Luccini, which have a direct outlet on the Tilean Sea.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         }
       }
     },
@@ -626,10 +626,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Luccini",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Luccini",
+          "description": "Luccini, also spelled Lucini, officially the Ancient Principality of Luccini, is considered the oldest city in Tilea, at least according to the people that live there. Founded upon the ruins of an ancient High Elven city in the year 1 IC, by the legendary twins, Lucan and Luccina, king and queen of a tribe of nomadic shepherds who settled on the famous Elf -built Acropolis and built their palace at its summit. No wonder that the name of the city itself is taken from that of its first queen.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         }
       }
     },
@@ -656,10 +656,10 @@
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Sartosa",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Sartosa",
+          "description": "Sartosa, formally the Decadent Pirate Principality of Sartosa, known more politely by its swashbuckling inhabitants as the Free City of Sartosa or simply the \" City of Pirates,\" by nearly everyone else, is an anarchic island-stronghold controlled by pirates located south of war-torn Tilea, off the coast of the Tilean city-state of Luccini. This island is a notorious haven for criminals, harbouring all manner of pirates, brigands, lawless mercenaries and anyone else wanting to avoid the notice of the various legitimate powers of the Old World. It's a tremendously dangerous place, where drunken pirates press-gang unsuspecting individuals onto their ships, brawls and duels are an hourly occurrence, and a horde of thieves ply the dirty, crowded docks looking for easy marks.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         }
       }
     },
@@ -1485,21 +1485,21 @@
       },
       "properties": {
         "id": "text266-5",
-        "name": "AL-HAIKK",
+        "name": "Al-Haikk",
         "label": "AL-HAIKK",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Sultanate",
+        "formal_title": "Sultanate of Al-Haikk",
+        "part_of": "Araby",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Alhaka",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Alhaka",
+          "description": "Alhaka, more commonly known as Al-Haikk (which means \" City of Thieves \" in Arabyan ), and also called El-Haikk, is one of the four great cities of Araby. Its surrounding lands forms an independent principality ruled over by the Padishah, also known as the Great Sultan of All Araby, the Emperor of all Araby. Arabyan corsairs demand tribute from foreign vessels that navigate the waters near Araby, although some of these ships are guaranteed safe passage by the Sultan of All Araby himself.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         }
       }
     },
@@ -1515,21 +1515,21 @@
       },
       "properties": {
         "id": "text16894",
-        "name": "MARTEK",
+        "name": "Martek",
         "label": "MARTEK",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Caliphate",
+        "formal_title": "Caliphate of Martek",
+        "part_of": "Araby",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Martek",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Martek",
+          "description": "Martek is one of the four great cities of Araby. Its surrounding lands form an independent principality ruled over by a monarch with the title of caliph. The rulers and nobles of Martek are said to live in unimaginable luxury.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         }
       }
     },
@@ -1545,21 +1545,21 @@
       },
       "properties": {
         "id": "text2601",
-        "name": "NUMAS",
+        "name": "Numas",
         "label": "NUMAS",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Numas",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Numas",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Numas",
+          "description": "Numas, called the \" Scarab City,\" is one of the few cities within the Land of the Dead -- ancient Nehekhara -- that still bears the living within its walls. It was once known as the \"Breadbasket of the Kingdom.\"",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b9/Flag_of_Numas.png/revision/latest?cb=20230609160934"
         }
       }
     },
@@ -1575,21 +1575,21 @@
       },
       "properties": {
         "id": "text2602",
-        "name": "ZANDRI",
+        "name": "Zandri",
         "label": "ZANDRI",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Zandri",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Zandri",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Zandri",
+          "description": "Zandri, the \" Fleetport of Terror, \" once known as \" The City of the Waves,\" was once a wealthy and powerful port city of Nehekhara, now the realm of the Undead Tomb Kings called the Land of the Dead. Zandri commands the waters off the coast of the Great Mortis Delta. Qu'aph, the god of serpents and subtlety in the Nehekharan Pantheon, is the patron god of the city.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0e/IconOfZandriWarhammerTheOldWorld.webp/revision/latest?cb=20240123222508"
         }
       }
     },
@@ -1605,21 +1605,21 @@
       },
       "properties": {
         "id": "text802",
-        "name": "KHEMRI",
+        "name": "Khemri",
         "label": "KHEMRI",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Great Kingdom of Khemri",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Khemri",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Khemri",
+          "description": "Khemri, called the \" City of Kings,\" the \" Land of Khemri,\" and in ancient times \" The Living City,\" was once the capital of the empire of the Tomb King Settra, jewel in the crown of the ancient Human land of Nehekhara and the greatest and most powerful of its city-states.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/4e/Khemri_Flag.webp/revision/latest?cb=20230609160107"
         }
       }
     },
@@ -1635,21 +1635,21 @@
       },
       "properties": {
         "id": "text2980",
-        "name": "LYBARAS",
+        "name": "Lybaras",
         "label": "LYBARAS",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Lybaras",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Lybaras",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Lybaras",
+          "description": "Lybaras (pronounced \"LEE-bah-rahs\"), called the \" Tomb City of Asaph,\" known also as \" Lybaras the Magnificent,\" \" Lybaras Which Guards the Sea,\" and the \" City of Scholars,\" was one of several powerful city-states of ancient Nehekhara, once renowned for the quality of its scholars and the many wondrous inventions they created.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1a/Flag_of_Lybaras.webp/revision/latest?cb=20230609162112"
         }
       }
     },
@@ -1665,21 +1665,21 @@
       },
       "properties": {
         "id": "text7116",
-        "name": "RASETRA",
+        "name": "Rasetra",
         "label": "RASETRA",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Rasetra",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Rasetra",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Rasetra",
+          "description": "Rasetra, also known as the \" Fortress of Vengeful Souls,\" is one of the ancient city-states of the lost Human realm of Nehekhara, now the Land of the Dead. Built during the reign of King Rakhash of the Second Dynasty of Khemri, the city was built as a bulwark against the creatures of the southern jungles of the Southlands and was the farthest away from the internal warfare of Nehekhara's city-states, making it the last to usually be conquered. By the time of the Third Dynasty of Khemri, the city was once more conquered by King Khetep, as was all of Nehekhara, but the city's forces joined in the attack on Khemri during the reign of Nagash, Khetep's son.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c5/IconOfRasetraWarhammerTheOldWorld.webp/revision/latest?cb=20240123184734"
         }
       }
     },
@@ -1695,21 +1695,21 @@
       },
       "properties": {
         "id": "text7136",
-        "name": "QUATAR",
+        "name": "Quatar",
         "label": "QUATAR",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Quatar",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Quatar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Quatar",
+          "description": "Quatar, known as the \" Palace of Corpses,\" is one of the ancient city-states of the lost Human realm of Nehekhara. It was once known as the \" White Palace,\" and renowned as the guardian of the royal tombs of the Valley of Kings that is now known as the Charnel Valley. Founded in the earliest days of Nehekhara, the palace of Quatar was once one of the wealthiest city-states of the Great Land.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5b/IconOfQuatarWarhammerTheOldWorld.webp/revision/latest?cb=20240123213312"
         }
       }
     },
@@ -1725,21 +1725,21 @@
       },
       "properties": {
         "id": "text7137",
-        "name": "BHAGAR",
+        "name": "Bhagar",
         "label": "BHAGAR",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Bhagar",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Bhagar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bhagar",
+          "description": "Bhagar, called the \" Eternal Necropolis,\" is one of the ancient city-states of Nehekhara now ruled by the Undead Tomb Kings, located in the southern Land of the Dead.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/3/39/IconOfBhagarWarhammerTheOldWorld.webp/revision/latest?cb=20240123203829"
         }
       }
     },
@@ -1755,21 +1755,21 @@
       },
       "properties": {
         "id": "text7138",
-        "name": "KA-SABAR",
+        "name": "Ka-Sabar",
         "label": "KA-SABAR",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Ka-Sabar",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Ka-Sabar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Ka-Sabar",
+          "description": "Ka-Sabar, also spelled Ka Sabar, or Ka-Asar, once known as the \" City of Bronze \" and now called the \" Temple of Sorrow,\" was an ancient Nehekharan city-state hidden amongst the drifting sand dunes of the Great Sandy Desert. Later it was settled by Arabyans and became a well-known city-state of that people. Ka-Sabar is said to be covered in glyphs carved by a forgotten race older than Nehekhara itself.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/82/IconOfKa-SabarWarhammerTheOldWorld.webp/revision/latest?cb=20240123190747"
         }
       }
     },
@@ -1785,21 +1785,21 @@
       },
       "properties": {
         "id": "text1016",
-        "name": "MAHRAK",
+        "name": "Mahrak",
         "label": "MAHRAK",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Kingdom",
+        "formal_title": "The Tomb Kingdom of Mahrak",
+        "part_of": "Nehekhara",
         "population": null,
         "svg_layer": "Provinces",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Mahrak",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mahrak",
+          "description": "Mahrak, once called the \" City of Hope \", and considered in ancient times as the birthplace of the religion of the Nehekharan Pantheon, is now known as the \" City of Decay,\" one of the ancient city-states of the Land of the Dead, the fallen Human realm of Nehekhara.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/IconOfMahrakWarhammerTheOldWorld.webp/revision/latest?cb=20240123155801"
         }
       }
     },
@@ -2205,21 +2205,21 @@
       },
       "properties": {
         "id": "text6901",
-        "name": "ARABY",
+        "name": "Araby",
         "label": "ARABY",
         "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Nation-State",
-        "formal_title": null,
+        "in_gazetteer": true,
+        "type": "Nation",
+        "local_category": "Kingdom",
+        "formal_title": "Grand Sultanate of All Araby",
         "part_of": null,
         "population": null,
         "svg_layer": "Nation-States",
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Araby",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Araby",
+          "description": "Araby, sometimes called Arabia, is an ancient realm of Men that lies far to the south of the nations of the Old World, home to magnificent mercantile cities and savage tribes of desert nomads alike. It is a strange and exotic country, ruled by powerful sultans and desert sheikhs. Araby is located south of the Old World, west of the Land of the Dead and northwest of the Southlands ' rainforests.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         }
       }
     },
@@ -2279,6 +2279,36 @@
           "title": null,
           "url": "https://warhammerfantasy.fandom.com/wiki/Dark_Lands",
           "description": "The Dark Lands are a stark and cheerless place in the Far East of the Known World beyond the boundaries of the Old World where nature has rent the ground and burst the mountains apart. Amongst the peaks volcanoes spew black smoke into the filthy sky. In the plains the stench of tar pits and oil pools hangs heavily in the air. Steaming lava from beneath the earth's crust covers the ash wastes with a blanket of bubbling magma.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3375",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.436426,
+          65.69791
+        ]
+      },
+      "properties": {
+        "id": "text3375",
+        "name": "HOBGOBLA KHANATE",
+        "label": "HOBGOBLA KHANATE",
+        "category": "region",
+        "in_gazetteer": false,
+        "type": null,
+        "local_category": "Nation-State",
+        "formal_title": null,
+        "part_of": null,
+        "population": null,
+        "svg_layer": "Nation-States",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
           "image": null
         }
       }
@@ -3759,7 +3789,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.447578,
+          -0.447579,
           56.798287
         ]
       },

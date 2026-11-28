@@ -263,49 +263,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_14688",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -13.703217,
-          60.557718
-        ]
-      },
-      "properties": {
-        "id": "copy_text_14688",
-        "name": "Svunum",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": true,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 411,
-        "population_estimated": false,
-        "size_category": 2,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Sea of Claws",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": "https://warhammerfantasy.fandom.com/wiki/Svunum",
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_14692",
       "geometry": {
         "type": "Point",
@@ -568,8 +525,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.070994,
-          65.986044
+          -1.76346,
+          66.305416
         ]
       },
       "properties": {
@@ -4524,8 +4481,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.523925,
-          60.208787
+          -1.533276,
+          60.211665
         ]
       },
       "properties": {
@@ -4960,19 +4917,19 @@
       },
       "properties": {
         "id": "copy_text_14802",
-        "name": "Longship Graveyard",
+        "name": "Hus Langskipa",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": true,
+        "in_gazetteer": false,
         "type": null,
         "region": "Norsca",
         "province": null,
         "estate": null,
-        "population": 756,
-        "population_estimated": false,
-        "size_category": 2,
+        "population": 203,
+        "population_estimated": true,
+        "size_category": 1,
         "trade": null,
-        "source": "Total War: Warhammer",
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -4997,8 +4954,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.25126,
-          59.652278
+          -2.267085,
+          59.649401
         ]
       },
       "properties": {
@@ -5261,7 +5218,7 @@
       },
       "properties": {
         "id": "copy_text_14809",
-        "name": "Oseberg",
+        "name": "Mermedusvik",
         "category": "settlement",
         "dataset": "norsca",
         "in_gazetteer": false,
@@ -5360,49 +5317,6 @@
         "size_category": 3,
         "trade": null,
         "source": "Warhammer: The Old World",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_14812",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.788385,
-          59.923327
-        ]
-      },
-      "properties": {
-        "id": "copy_text_14812",
-        "name": "Strovengaard",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 68,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -6283,49 +6197,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_14835",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.246491,
-          64.245077
-        ]
-      },
-      "properties": {
-        "id": "copy_text_14835",
-        "name": "Black Gulch",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 132,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_14839",
       "geometry": {
         "type": "Point",
@@ -6382,7 +6253,7 @@
         "name": "Thorshafn",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -6391,7 +6262,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
         "tags": [],
         "notes": [],
         "history": {
@@ -6545,8 +6416,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.352384,
-          62.709938
+          12.703568,
+          62.826466
         ]
       },
       "properties": {
@@ -6760,8 +6631,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.553576,
-          62.44511
+          11.544943,
+          62.449426
         ]
       },
       "properties": {
@@ -6941,7 +6812,7 @@
         "name": "Aesgir",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -6981,10 +6852,10 @@
       },
       "properties": {
         "id": "copy_text_14857",
-        "name": "Ravenbjorg",
+        "name": "Ravensbjorg",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -7027,7 +6898,7 @@
         "name": "Vangir",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -7067,7 +6938,7 @@
       },
       "properties": {
         "id": "copy_text_14859",
-        "name": "Vidarheim",
+        "name": "Vindarheim",
         "category": "settlement",
         "dataset": "norsca",
         "in_gazetteer": false,
@@ -7113,7 +6984,7 @@
         "name": "Vatsndale",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -7156,7 +7027,7 @@
         "name": "Laxardale",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -9254,8 +9125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.625943,
-          60.087849
+          -1.638172,
+          60.10799
         ]
       },
       "properties": {
@@ -9297,8 +9168,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.256477,
-          60.432901
+          -1.255757,
+          60.432182
         ]
       },
       "properties": {
@@ -11404,8 +11275,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.074185,
-          60.414672
+          -1.062676,
+          60.410357
         ]
       },
       "properties": {
@@ -15447,7 +15318,7 @@
         "type": "Point",
         "coordinates": [
           -11.163034,
-          60.331639
+          60.3302
         ]
       },
       "properties": {
@@ -17037,8 +16908,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.898341,
-          65.868879
+          -2.935745,
+          65.860247
         ]
       },
       "properties": {
@@ -21208,8 +21079,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.519293,
-          62.807217
+          13.332576,
+          62.746673
         ]
       },
       "properties": {
@@ -21337,8 +21208,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.414096,
-          61.75061
+          14.41613,
+          61.75773
         ]
       },
       "properties": {
@@ -22412,8 +22283,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.426786,
-          63.445565
+          11.776367,
+          63.599497
         ]
       },
       "properties": {
@@ -22498,7 +22369,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.56284,
+          13.568942,
           61.833399
         ]
       },
@@ -22851,7 +22722,7 @@
         "name": "Snaegrvold",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -22860,7 +22731,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "tags": [],
         "notes": [],
         "history": {
@@ -22894,7 +22765,7 @@
         "name": "Keldevind",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -22903,7 +22774,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "tags": [],
         "notes": [],
         "history": {
@@ -22937,7 +22808,7 @@
         "name": "Vestligkyst",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -22946,7 +22817,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "tags": [],
         "notes": [],
         "history": {
@@ -23354,178 +23225,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_15241",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.486363,
-          63.039672
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15241",
-        "name": "Stormvrack Mount",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 411,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15242",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.049516,
-          63.581339
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15242",
-        "name": "Monolith of Bubonicus",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 110,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15243",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.363968,
-          64.332641
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15243",
-        "name": "Monolith of Festerlung",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 395,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15244",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.076466,
-          66.563624
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15244",
-        "name": "The Tower of Torment",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 253,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_15245",
       "geometry": {
         "type": "Point",
@@ -23539,7 +23238,7 @@
         "name": "Dharko Wharf",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -23548,7 +23247,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Total War: Warhammer 3",
         "tags": [],
         "notes": [],
         "history": {
@@ -23582,7 +23281,7 @@
         "name": "Glut-Port",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -23591,50 +23290,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15247",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.669101,
-          69.078282
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15247",
-        "name": "Monolith of Kjarl Deathaxe",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 82,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
+        "source": "Total War: Warhammer 3",
         "tags": [],
         "notes": [],
         "history": {
@@ -23668,7 +23324,7 @@
         "name": "Port of Secrets",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -23677,50 +23333,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Norsca"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15249",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.977042,
-          69.071253
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15249",
-        "name": "Tower of Flies",
-        "category": "settlement",
-        "dataset": "norsca",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Norsca",
-        "province": null,
-        "estate": null,
-        "population": 268,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
+        "source": "Total War: Warhammer 3",
         "tags": [],
         "notes": [],
         "history": {
@@ -24304,8 +23917,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -13.637757,
-          62.320455
+          -13.624532,
+          62.088522
         ]
       },
       "properties": {
@@ -24356,7 +23969,7 @@
         "name": "Hrakorn",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -24365,7 +23978,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "tags": [],
         "notes": [],
         "history": {
@@ -24399,7 +24012,7 @@
         "name": "Swarvik",
         "category": "settlement",
         "dataset": "norsca",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Norsca",
         "province": null,
@@ -24408,7 +24021,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "tags": [],
         "notes": [],
         "history": {
@@ -24558,16 +24171,704 @@
     },
     {
       "type": "Feature",
-      "id": "text1067",
+      "id": "text1161",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.173743,
-          60.570837
+          0.073944,
+          60.488033
         ]
       },
       "properties": {
-        "id": "text1067",
+        "id": "text1161",
+        "name": "Fjordlingtribe",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 542,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Salzenmund - City of Salt and Silver",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.717578,
+          62.826342
+        ]
+      },
+      "properties": {
+        "id": "text1169",
+        "name": "Hall of Urslo",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 109,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Total War: Warhammer 3",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.48843,
+          61.766322
+        ]
+      },
+      "properties": {
+        "id": "text1170",
+        "name": "Ursfjordvik",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 83,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.65165,
+          65.90377
+        ]
+      },
+      "properties": {
+        "id": "text1171",
+        "name": "Vidarheim",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 205,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3293",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.432559,
+          62.800894
+        ]
+      },
+      "properties": {
+        "id": "text3293",
+        "name": "Naglheim",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 258,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3295",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.307547,
+          60.32892
+        ]
+      },
+      "properties": {
+        "id": "text3295",
+        "name": "Skapavik",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 122,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.952182,
+          66.442342
+        ]
+      },
+      "properties": {
+        "id": "text3299",
+        "name": "Aesling's Conclave",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 232,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Total War: Warhammer",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3302",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.26823,
+          66.15396
+        ]
+      },
+      "properties": {
+        "id": "text3302",
+        "name": "Dragonbone",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 155,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.092509,
+          65.257986
+        ]
+      },
+      "properties": {
+        "id": "text3326",
+        "name": "Great Drake's Rest",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 111,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3328",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.116558,
+          65.48805
+        ]
+      },
+      "properties": {
+        "id": "text3328",
+        "name": "Wyrmkin Lair",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 179,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3329",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.988473,
+          65.120232
+        ]
+      },
+      "properties": {
+        "id": "text3329",
+        "name": "Taldursfjordvik",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 100,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.112351,
+          64.931118
+        ]
+      },
+      "properties": {
+        "id": "text3331",
+        "name": "Sortsvinaer Hall",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 213,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3335",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.704231,
+          60.909221
+        ]
+      },
+      "properties": {
+        "id": "text3335",
+        "name": "Oseberg",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 179,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3338",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.708544,
+          60.505737
+        ]
+      },
+      "properties": {
+        "id": "text3338",
+        "name": "Strovengaard",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 224,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3363",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.522701,
+          64.179646
+        ]
+      },
+      "properties": {
+        "id": "text3363",
+        "name": "Hastling's Camp",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 113,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1400",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.197578,
+          64.004767
+        ]
+      },
+      "properties": {
+        "id": "text1400",
+        "name": "Brennunheim",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 96,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1401",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.455543,
+          59.426416
+        ]
+      },
+      "properties": {
+        "id": "text1401",
         "name": "Traktatsey",
         "category": "settlement",
         "dataset": "norsca",
@@ -24576,11 +24877,140 @@
         "region": "Norsca",
         "province": null,
         "estate": null,
-        "population": 561,
+        "population": 201,
         "population_estimated": true,
-        "size_category": 2,
+        "size_category": 1,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 4e: Sea of Claws",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1402",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.527487,
+          63.457074
+        ]
+      },
+      "properties": {
+        "id": "text1402",
+        "name": "Drakfjord Port",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 150,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702002,
+          65.300992
+        ]
+      },
+      "properties": {
+        "id": "text1403",
+        "name": "Gorehunt Hall",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 209,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Norsca"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.642693,
+          62.681356
+        ]
+      },
+      "properties": {
+        "id": "text1404",
+        "name": "Sarl Encampment",
+        "category": "settlement",
+        "dataset": "norsca",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Norsca",
+        "province": null,
+        "estate": null,
+        "population": 109,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Total War: Warhammer",
         "tags": [],
         "notes": [],
         "history": {

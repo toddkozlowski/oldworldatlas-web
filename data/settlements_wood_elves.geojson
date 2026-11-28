@@ -27,7 +27,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 4",
+        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -2564,7 +2564,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 3",
+        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -2607,7 +2607,7 @@
         "population_estimated": true,
         "size_category": 2,
         "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 6",
+        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -2650,50 +2650,7 @@
         "population_estimated": true,
         "size_category": 2,
         "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 5",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Wood Elves"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_13504",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.154675,
-          57.401545
-        ]
-      },
-      "properties": {
-        "id": "copy_text_13504",
-        "name": "Farinar's Rock",
-        "category": "settlement",
-        "dataset": "wood_elves",
-        "in_gazetteer": true,
-        "type": "POI",
-        "region": "Wood Elves",
-        "province": null,
-        "estate": null,
-        "population": 105,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 2",
+        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -2779,7 +2736,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 9",
+        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -3144,49 +3101,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_13515",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.224374,
-          56.708816
-        ]
-      },
-      "properties": {
-        "id": "copy_text_13515",
-        "name": "Ruins of Kor Immarmor",
-        "category": "settlement",
-        "dataset": "wood_elves",
-        "in_gazetteer": true,
-        "type": "POI",
-        "region": "Wood Elves",
-        "province": null,
-        "estate": null,
-        "population": 120,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": "Warhammer Fantasy Roleplay 4e: Archives of the Empire 7",
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Wood Elves"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text523",
       "geometry": {
         "type": "Point",
@@ -3253,6 +3167,350 @@
         "size_category": 1,
         "trade": null,
         "source": "Warhammer Fantasy Battles 6th Edition: The Nemesis Crown",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.947021,
+          57.276325
+        ]
+      },
+      "properties": {
+        "id": "text1186",
+        "name": "Faclion Enclave",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 132,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1187",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.849365,
+          57.369912
+        ]
+      },
+      "properties": {
+        "id": "text1187",
+        "name": "Elyndriar's Kin",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 125,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1188",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.702881,
+          57.26717
+        ]
+      },
+      "properties": {
+        "id": "text1188",
+        "name": "Hall of Larisith",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Hall",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 101,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5625,
+          57.212238
+        ]
+      },
+      "properties": {
+        "id": "text1189",
+        "name": "Starioth's Glade",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 157,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1190",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.604207,
+          57.090168
+        ]
+      },
+      "properties": {
+        "id": "text1190",
+        "name": "Amberleaf",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 457,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1191",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.723226,
+          57.052529
+        ]
+      },
+      "properties": {
+        "id": "text1191",
+        "name": "Thalindor's Rest",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 100,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1192",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.775106,
+          57.2041
+        ]
+      },
+      "properties": {
+        "id": "text1192",
+        "name": "Elmheart",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 221,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Wood Elves"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1193",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.437378,
+          57.145099
+        ]
+      },
+      "properties": {
+        "id": "text1193",
+        "name": "Mistborn Hollow",
+        "category": "settlement",
+        "dataset": "wood_elves",
+        "in_gazetteer": true,
+        "type": "Glade",
+        "region": "Wood Elves",
+        "province": null,
+        "estate": null,
+        "population": 137,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
         "tags": [],
         "notes": [],
         "history": {

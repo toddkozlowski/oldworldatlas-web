@@ -1541,6 +1541,134 @@
     },
     {
       "type": "Feature",
+      "id": "text1162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.687175,
+          57.398129
+        ]
+      },
+      "properties": {
+        "id": "text1162",
+        "name": "Starkmeer",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.02453,
+          57.662114
+        ]
+      },
+      "properties": {
+        "id": "text1163",
+        "name": "Blattsee",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.022372,
+          57.619675
+        ]
+      },
+      "properties": {
+        "id": "text1164",
+        "name": "Talsee",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1205",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.084566,
+          56.849819
+        ]
+      },
+      "properties": {
+        "id": "text1205",
+        "name": "Damenlaub",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3124",
       "geometry": {
         "type": "Point",
@@ -2135,7 +2263,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Grootscher-Sumpf",
+          "de": "Grootscher Sumpf",
           "fr": "Grootscher Marsh",
           "pl": "Bagna Grootscher"
         },
@@ -3525,230 +3653,6 @@
     },
     {
       "type": "Feature",
-      "id": "text13071",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.132188,
-          57.477818
-        ]
-      },
-      "properties": {
-        "id": "text13071",
-        "name": "Schaukeln Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Schaukeln Bay",
-          "fr": "Baie Des Balançoires",
-          "pl": "Zatoka Huśtawek"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13072",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.556577,
-          57.779927
-        ]
-      },
-      "properties": {
-        "id": "text13072",
-        "name": "Hochfelson Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Hochfelson Bay",
-          "fr": "Baie De Hochfelson",
-          "pl": "Zatoka Hochfelsona"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13073",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.306295,
-          57.540872
-        ]
-      },
-      "properties": {
-        "id": "text13073",
-        "name": "Ertsund Bight",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Ertsund Bucht",
-          "fr": "Baie D'Ertsund",
-          "pl": "Zatoka Ertsund"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13074",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.412086,
-          57.323179
-        ]
-      },
-      "properties": {
-        "id": "text13074",
-        "name": "Dundal Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Dundal Bay",
-          "fr": "Baie De Dundalk",
-          "pl": "Zatoka Dundalk"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13075",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.382587,
-          57.173643
-        ]
-      },
-      "properties": {
-        "id": "text13075",
-        "name": "Rotsen Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Rotsen Bay",
-          "fr": "Baie De Rotsen",
-          "pl": "Zatoka Rotsen"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13076",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.117837,
-          57.796944
-        ]
-      },
-      "properties": {
-        "id": "text13076",
-        "name": "Ruimer's Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Ruimer'S Bay",
-          "fr": "Baie De Ruimer",
-          "pl": "Zatoka Ruimera"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text13077",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.479579,
-          56.4104
-        ]
-      },
-      "properties": {
-        "id": "text13077",
-        "name": "Noordwijk Bay",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Small Sea",
-        "svg_type": "Small Sea",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Noordwijk Bucht",
-          "fr": "Baie De Noordwijk",
-          "pl": "Zatoka Noordwijk"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text57",
       "geometry": {
         "type": "Point",
@@ -3952,6 +3856,70 @@
       "properties": {
         "id": "text881",
         "name": "Eldagrimm Gulf",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Small Sea",
+        "svg_type": "Small Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3324",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.449548,
+          66.686594
+        ]
+      },
+      "properties": {
+        "id": "text3324",
+        "name": "Kraken's Cove",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Small Sea",
+        "svg_type": "Small Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3327",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.146654,
+          64.337146
+        ]
+      },
+      "properties": {
+        "id": "text3327",
+        "name": "Helspire Bay",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Small Sea",
@@ -4375,7 +4343,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Golf Von Miragliano",
+          "de": "Golfo Di Miragliano",
           "fr": "Golfe De Miragliano",
           "pl": "Zatoka Miragliano"
         },
@@ -5481,8 +5449,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -32.749342,
-          24.585366
+          -32.15088,
+          24.286137
         ]
       },
       "properties": {
@@ -5658,6 +5626,70 @@
           "de": "Meer Der Stürme",
           "fr": "Mer Des Tempêtes",
           "pl": "Morze Burz"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.509182,
+          -17.932867
+        ]
+      },
+      "properties": {
+        "id": "text1148",
+        "name": "Gulf of Leopold",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Large Sea",
+        "svg_type": "Large Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.952892,
+          -15.469965
+        ]
+      },
+      "properties": {
+        "id": "text1149",
+        "name": "Viper Bay",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Large Sea",
+        "svg_type": "Large Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -5897,8 +5929,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.742518,
-          32.726336
+          -18.98293,
+          33.670064
         ]
       },
       "properties": {
@@ -5929,8 +5961,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.675624,
-          51.698934
+          -27.049005,
+          51.123489
         ]
       },
       "properties": {
@@ -5961,8 +5993,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -39.134022,
-          51.698934
+          -45.901257,
+          58.420131
         ]
       },
       "properties": {
@@ -6053,145 +6085,17 @@
     },
     {
       "type": "Feature",
-      "id": "text1017",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.578929,
-          29.342853
-        ]
-      },
-      "properties": {
-        "id": "text1017",
-        "name": "Under Construction",
-        "category": "geographic_feature",
-        "in_gazetteer": false,
-        "type": "Ocean",
-        "svg_type": "Ocean",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1018",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.392236,
-          35.925945
+          -56.903764,
+          32.266116
         ]
       },
       "properties": {
         "id": "text1018",
-        "name": "Under Construction",
-        "category": "geographic_feature",
-        "in_gazetteer": false,
-        "type": "Ocean",
-        "svg_type": "Ocean",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1019",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -51.195349,
-          32.933631
-        ]
-      },
-      "properties": {
-        "id": "text1019",
-        "name": "Under Construction",
-        "category": "geographic_feature",
-        "in_gazetteer": false,
-        "type": "Ocean",
-        "svg_type": "Ocean",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1020",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -53.451097,
-          25.268704
-        ]
-      },
-      "properties": {
-        "id": "text1020",
-        "name": "Under Construction",
-        "category": "geographic_feature",
-        "in_gazetteer": false,
-        "type": "Ocean",
-        "svg_type": "Ocean",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1021",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -56.696604,
-          42.163769
-        ]
-      },
-      "properties": {
-        "id": "text1021",
-        "name": "Under Construction",
+        "name": "Ulthuan Under Construction",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Ocean",
@@ -6425,7 +6329,7 @@
         "names": {
           "de": "Wald Von Arden",
           "fr": "Forêt D'Arden",
-          "pl": "Las Ardenów"
+          "pl": "Las Arden"
         },
         "wiki": {
           "title": "Forest of Arden",
@@ -6521,7 +6425,7 @@
         "names": {
           "de": "Blutkiefernwald",
           "fr": "Bois De Pins Rouges",
-          "pl": "Krwawy Las Sosnowy"
+          "pl": "Las Krwawych Sosen"
         },
         "wiki": {
           "title": "Bloodpine Woods",
@@ -9221,6 +9125,166 @@
     },
     {
       "type": "Feature",
+      "id": "text1150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.267843,
+          -4.097319
+        ]
+      },
+      "properties": {
+        "id": "text1150",
+        "name": "The Jungle of the Gods",
+        "category": "geographic_feature",
+        "in_gazetteer": true,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": "Der Dschungel Der Götter",
+          "fr": "La Jungle Des Dieux",
+          "pl": "Dżungla Bogów"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.682163,
+          -14.017987
+        ]
+      },
+      "properties": {
+        "id": "text1151",
+        "name": "The Jungle of the Gods",
+        "category": "geographic_feature",
+        "in_gazetteer": true,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": "Der Dschungel Der Götter",
+          "fr": "La Jungle Des Dieux",
+          "pl": "Dżungla Bogów"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.087111,
+          -21.016682
+        ]
+      },
+      "properties": {
+        "id": "text1152",
+        "name": "The Jungle of the Gods",
+        "category": "geographic_feature",
+        "in_gazetteer": true,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": "Der Dschungel Der Götter",
+          "fr": "La Jungle Des Dieux",
+          "pl": "Dżungla Bogów"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.651893,
+          49.155388
+        ]
+      },
+      "properties": {
+        "id": "text1166",
+        "name": "Blood Hollows",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3343",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.051771,
+          63.67534
+        ]
+      },
+      "properties": {
+        "id": "text3343",
+        "name": "Forest of Sighs",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text1",
       "geometry": {
         "type": "Point",
@@ -11193,7 +11257,7 @@
         "names": {
           "de": "Aesir-Pass",
           "fr": "Col D'Aesir",
-          "pl": "Przełęcz Asir"
+          "pl": "Przełęcz Aesir"
         },
         "wiki": {
           "title": null,
@@ -11224,7 +11288,7 @@
         "tags": [],
         "names": {
           "de": "Wut Pass",
-          "fr": "Wut Pass",
+          "fr": "Que Passer",
           "pl": "Przełęcz Wut"
         },
         "wiki": {
@@ -11416,7 +11480,7 @@
         "tags": [],
         "names": {
           "de": "Charnal-Tal",
-          "fr": "Carnal Valley",
+          "fr": "Vallée Carnal",
           "pl": "Dolina Cielesna"
         },
         "wiki": {
@@ -11448,7 +11512,7 @@
         "tags": [],
         "names": {
           "de": "Golden Pass",
-          "fr": "Golden Pass",
+          "fr": "Passage Doré",
           "pl": "Złota Przełęcz"
         },
         "wiki": {
@@ -11717,6 +11781,38 @@
     },
     {
       "type": "Feature",
+      "id": "text1133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.205843,
+          49.356494
+        ]
+      },
+      "properties": {
+        "id": "text1133",
+        "name": "Iron Pass",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Mountain Pass",
+        "svg_type": "Mountain Pass",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3191",
       "geometry": {
         "type": "Point",
@@ -11960,7 +12056,7 @@
         "tags": [],
         "names": {
           "de": "Rott Hills",
-          "fr": "Rott Hills",
+          "fr": "Collines De Rott",
           "pl": "Wzgórza Rott"
         },
         "wiki": {
@@ -13097,8 +13193,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.992918,
-          57.629032
+          -1.939689,
+          57.519698
         ]
       },
       "properties": {
@@ -13647,17 +13743,17 @@
       },
       "properties": {
         "id": "text754",
-        "name": "Verloen Range",
+        "name": "Veloren Range",
         "category": "geographic_feature",
-        "in_gazetteer": true,
+        "in_gazetteer": false,
         "type": "Minor Hills",
         "svg_type": "Minor Hills",
         "source": null,
         "tags": [],
         "names": {
-          "de": "Verloen Range",
-          "fr": "Renoncer À La Gamme",
-          "pl": "Wyrzeknij Się Zakresu"
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -13904,6 +14000,134 @@
       "properties": {
         "id": "text536",
         "name": "Sorgios Ridge",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Hills",
+        "svg_type": "Minor Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.679734,
+          49.994607
+        ]
+      },
+      "properties": {
+        "id": "text1134",
+        "name": "Kupferkopfhügel",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Hills",
+        "svg_type": "Minor Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.051072,
+          50.737201
+        ]
+      },
+      "properties": {
+        "id": "text1135",
+        "name": "Karro Heights",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Hills",
+        "svg_type": "Minor Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.260207,
+          50.73415
+        ]
+      },
+      "properties": {
+        "id": "text1136",
+        "name": "The Eigerns",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Hills",
+        "svg_type": "Minor Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.500236,
+          57.322351
+        ]
+      },
+      "properties": {
+        "id": "text1194",
+        "name": "Starioth's Heights",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Minor Hills",
@@ -14392,7 +14616,7 @@
         "tags": [],
         "names": {
           "de": "Arden Highlands",
-          "fr": "Arden Highlands",
+          "fr": "Hautes Terres D'Arden",
           "pl": "Arden Highlands"
         },
         "wiki": {
@@ -14745,7 +14969,7 @@
         "names": {
           "de": "Weiss Hills",
           "fr": "Collines Weiss",
-          "pl": "Wzgórza Weiss"
+          "pl": "Wzgórza Weissa"
         },
         "wiki": {
           "title": "Weiss Hills",
@@ -16805,6 +17029,102 @@
     },
     {
       "type": "Feature",
+      "id": "text1155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.520704,
+          52.413678
+        ]
+      },
+      "properties": {
+        "id": "text1155",
+        "name": "Vale of the Necromancer",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Lowland",
+        "svg_type": "Minor Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.121582,
+          61.441287
+        ]
+      },
+      "properties": {
+        "id": "text3336",
+        "name": "Draumir Valley",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Lowland",
+        "svg_type": "Minor Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.358643,
+          61.256147
+        ]
+      },
+      "properties": {
+        "id": "text3337",
+        "name": "Kallavild Valley",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Lowland",
+        "svg_type": "Minor Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3167",
       "geometry": {
         "type": "Point",
@@ -17033,8 +17353,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.940023,
-          65.853021
+          -1.965917,
+          65.628597
         ]
       },
       "properties": {
@@ -17161,8 +17481,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.084262,
-          71.590037
+          9.304206,
+          71.520983
         ]
       },
       "properties": {
@@ -18201,7 +18521,7 @@
         "names": {
           "de": "Warten Downs",
           "fr": "Attentes",
-          "pl": "Czekając Na Dół"
+          "pl": "Czekając Na Spadki"
         },
         "wiki": {
           "title": null,
@@ -18452,6 +18772,1126 @@
         "in_gazetteer": false,
         "type": "Lowland",
         "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3325",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.039451,
+          66.25871
+        ]
+      },
+      "properties": {
+        "id": "text3325",
+        "name": "The Kraken Coast",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3366",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.564664,
+          58.842135
+        ]
+      },
+      "properties": {
+        "id": "text3366",
+        "name": "Zorn Uzkul",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3367",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.109912,
+          63.26515
+        ]
+      },
+      "properties": {
+        "id": "text3367",
+        "name": "The Vale of Tchar",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3368",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.953517,
+          71.506632
+        ]
+      },
+      "properties": {
+        "id": "text3368",
+        "name": "Plains of Zanbaijin",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3369",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.241239,
+          72.358291
+        ]
+      },
+      "properties": {
+        "id": "text3369",
+        "name": "Plateau of K'datha",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.045152,
+          57.702961
+        ]
+      },
+      "properties": {
+        "id": "text1176",
+        "name": "Filgum",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.075362,
+          57.643258
+        ]
+      },
+      "properties": {
+        "id": "text1177",
+        "name": "Barrewarft",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.009187,
+          57.669152
+        ]
+      },
+      "properties": {
+        "id": "text1178",
+        "name": "Wyrmfall",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.227856,
+          57.729574
+        ]
+      },
+      "properties": {
+        "id": "text1179",
+        "name": "Memmel",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.077521,
+          57.751873
+        ]
+      },
+      "properties": {
+        "id": "text1180",
+        "name": "Graujäfter",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.936537,
+          57.797908
+        ]
+      },
+      "properties": {
+        "id": "text1181",
+        "name": "Schwartzfang",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.966748,
+          57.768417
+        ]
+      },
+      "properties": {
+        "id": "text1182",
+        "name": "Saugfang",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1183",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.11996,
+          57.693608
+        ]
+      },
+      "properties": {
+        "id": "text1183",
+        "name": "Haiwerd",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.083111,
+          57.756188
+        ]
+      },
+      "properties": {
+        "id": "text1184",
+        "name": "Van Ruimer's Isle",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.17103,
+          57.707996
+        ]
+      },
+      "properties": {
+        "id": "text1185",
+        "name": "Vöde",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.507111,
+          57.387904
+        ]
+      },
+      "properties": {
+        "id": "text1196",
+        "name": "Odner",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.416478,
+          57.458397
+        ]
+      },
+      "properties": {
+        "id": "text1197",
+        "name": "Lugern",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.483745,
+          29.975866
+        ]
+      },
+      "properties": {
+        "id": "text3265",
+        "name": "Fryus",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3266",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.994369,
+          37.364579
+        ]
+      },
+      "properties": {
+        "id": "text3266",
+        "name": "Isola Nonucci",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3267",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.770501,
+          35.985667
+        ]
+      },
+      "properties": {
+        "id": "text3267",
+        "name": "Isola Capri-Sole",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3268",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.458876,
+          40.303662
+        ]
+      },
+      "properties": {
+        "id": "text3268",
+        "name": "Isola d'Azure",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3269",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.145834,
+          40.887737
+        ]
+      },
+      "properties": {
+        "id": "text3269",
+        "name": "Isla de Sangre",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.956103,
+          40.697845
+        ]
+      },
+      "properties": {
+        "id": "text3270",
+        "name": "Isla Verde",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3271",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.426697,
+          49.619973
+        ]
+      },
+      "properties": {
+        "id": "text3271",
+        "name": "Malfic Island",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3278",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.304118,
+          49.154071
+        ]
+      },
+      "properties": {
+        "id": "text3278",
+        "name": "The Lorlay",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3279",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.657064,
+          57.546914
+        ]
+      },
+      "properties": {
+        "id": "text3279",
+        "name": "The Shrouded Isle",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3280",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.652343,
+          57.017943
+        ]
+      },
+      "properties": {
+        "id": "text3280",
+        "name": "Isle of Wights",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.697029,
+          60.544938
+        ]
+      },
+      "properties": {
+        "id": "text3281",
+        "name": "Svunum",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3282",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.483045,
+          59.385418
+        ]
+      },
+      "properties": {
+        "id": "text3282",
+        "name": "Traktarsey",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3283",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.124594,
+          56.293659
+        ]
+      },
+      "properties": {
+        "id": "text3283",
+        "name": "L'Île-de-Landri",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.522421,
+          50.760822
+        ]
+      },
+      "properties": {
+        "id": "text3285",
+        "name": "L'Île-de-Martel",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.939208,
+          48.614525
+        ]
+      },
+      "properties": {
+        "id": "text3286",
+        "name": "The Silent Isle",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3287",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.024086,
+          37.248046
+        ]
+      },
+      "properties": {
+        "id": "text3287",
+        "name": "Isle of Grief",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3288",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.619672,
+          36.702816
+        ]
+      },
+      "properties": {
+        "id": "text3288",
+        "name": "Fool's Point",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3296",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.097497,
+          59.657315
+        ]
+      },
+      "properties": {
+        "id": "text3296",
+        "name": "Ulfsøya",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Islands",
+        "svg_type": "Islands",
         "source": null,
         "tags": [],
         "names": {

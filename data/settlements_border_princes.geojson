@@ -1391,7 +1391,7 @@
       },
       "properties": {
         "id": "text2166-7",
-        "name": "Aldium",
+        "name": "Aldiume",
         "category": "settlement",
         "dataset": "border_princes",
         "in_gazetteer": false,
@@ -2552,10 +2552,10 @@
       },
       "properties": {
         "id": "text931",
-        "name": "Vanberfg",
+        "name": "Vanberg",
         "category": "settlement",
         "dataset": "border_princes",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Border Princes",
         "province": null,
@@ -2564,7 +2564,7 @@
         "population_estimated": true,
         "size_category": 2,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: Shadow of the Horned Rat (PC Game)",
         "tags": [],
         "notes": [],
         "history": {
@@ -2985,7 +2985,7 @@
         "name": "Aldium",
         "category": "settlement",
         "dataset": "border_princes",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Border Princes",
         "province": null,
@@ -2994,7 +2994,179 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Aldium",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Aldium",
+          "description": "In the Border Princes, the closest thing to an international trading city like Marienburg is the town of Aldium currently governed by Harmis Detz, the Prince of Khypris. Because of its proximity to the Old Silk Road and the fortress of Malko, Aldium sees a good deal of foreign trade - a good deal, that is, for such a remote area. This traffic brings a number of specialist mercenaries, caravan guards, and other well trained soldiers into the town.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/9/9d/Border_prince_Map_General_Compendium.png/revision/latest?cb=20210925092913"
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3370",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.373272,
+          39.576115
+        ]
+      },
+      "properties": {
+        "id": "text3370",
+        "name": "Violtis",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 289,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3371",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.304099,
+          39.437769
+        ]
+      },
+      "properties": {
+        "id": "text3371",
+        "name": "Nyrcos",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 168,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3372",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.619448,
+          38.803004
+        ]
+      },
+      "properties": {
+        "id": "text3372",
+        "name": "Hivari",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 114,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3373",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.551332,
+          39.183457
+        ]
+      },
+      "properties": {
+        "id": "text3373",
+        "name": "Meloya",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 126,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
         "tags": [],
         "notes": [],
         "history": {

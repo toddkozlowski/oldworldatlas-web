@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "generated": "2026-10-05T23:41:21",
+  "generated": "2026-11-23T22:18:20",
   "files": {
     "settlements_empire.geojson": {
-      "features": 3694,
-      "in_gazetteer": 1470
+      "features": 3700,
+      "in_gazetteer": 1475
     },
     "settlements_bretonnia.geojson": {
       "features": 1567,
       "in_gazetteer": 163
     },
     "settlements_kislev.geojson": {
-      "features": 467,
+      "features": 473,
       "in_gazetteer": 90
     },
     "settlements_norsca.geojson": {
-      "features": 572,
-      "in_gazetteer": 40
+      "features": 581,
+      "in_gazetteer": 61
     },
     "settlements_westerland.geojson": {
       "features": 119,
       "in_gazetteer": 30
     },
     "settlements_araby.geojson": {
-      "features": 345,
-      "in_gazetteer": 42
+      "features": 347,
+      "in_gazetteer": 44
     },
     "settlements_tilea.geojson": {
-      "features": 655,
+      "features": 654,
       "in_gazetteer": 142
     },
     "settlements_estalia.geojson": {
@@ -35,48 +35,48 @@
       "in_gazetteer": 52
     },
     "settlements_border_princes.geojson": {
-      "features": 70,
-      "in_gazetteer": 63
+      "features": 74,
+      "in_gazetteer": 68
     },
     "settlements_albion.geojson": {
       "features": 20,
       "in_gazetteer": 1
     },
     "settlements_karaz_ankor.geojson": {
-      "features": 308,
-      "in_gazetteer": 178
+      "features": 309,
+      "in_gazetteer": 180
     },
     "settlements_wood_elves.geojson": {
-      "features": 76,
-      "in_gazetteer": 74
+      "features": 86,
+      "in_gazetteer": 83
     },
     "settlements_nehekhara.geojson": {
       "features": 29,
       "in_gazetteer": 11
     },
     "settlements_dawi_zharr.geojson": {
-      "features": 1,
+      "features": 2,
       "in_gazetteer": 1
     },
     "settlements_skavendom.geojson": {
       "features": 29,
-      "in_gazetteer": 20
+      "in_gazetteer": 22
     },
     "points_of_interest.geojson": {
-      "features": 1291,
-      "in_gazetteer": 401
+      "features": 1347,
+      "in_gazetteer": 446
     },
     "region_labels.geojson": {
-      "features": 129,
-      "in_gazetteer": 86
+      "features": 130,
+      "in_gazetteer": 98
     },
     "tribes.geojson": {
-      "features": 221,
-      "in_gazetteer": 153
+      "features": 234,
+      "in_gazetteer": 166
     },
     "geographic_features.geojson": {
-      "features": 577,
-      "in_gazetteer": 560
+      "features": 622,
+      "in_gazetteer": 555
     }
   }
 }

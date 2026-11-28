@@ -2552,10 +2552,10 @@
       },
       "properties": {
         "id": "text931",
-        "name": "Vanberfg",
+        "name": "Vanberg",
         "category": "settlement",
         "dataset": "border_princes",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Border Princes",
         "province": null,
@@ -2564,7 +2564,7 @@
         "population_estimated": true,
         "size_category": 2,
         "trade": null,
-        "source": null,
+        "source": "Warhammer: Shadow of the Horned Rat (PC Game)",
         "tags": [],
         "notes": [],
         "history": {
@@ -2995,6 +2995,178 @@
         "size_category": 1,
         "trade": null,
         "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3370",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.373272,
+          39.576115
+        ]
+      },
+      "properties": {
+        "id": "text3370",
+        "name": "Violtis",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 289,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3371",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.304099,
+          39.437769
+        ]
+      },
+      "properties": {
+        "id": "text3371",
+        "name": "Nyrcos",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 168,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3372",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.619448,
+          38.803004
+        ]
+      },
+      "properties": {
+        "id": "text3372",
+        "name": "Hivari",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 114,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Border Princes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3373",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.551332,
+          39.183457
+        ]
+      },
+      "properties": {
+        "id": "text3373",
+        "name": "Meloya",
+        "category": "settlement",
+        "dataset": "border_princes",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Border Princes",
+        "province": null,
+        "estate": null,
+        "population": 126,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Plague Daemon (Novel) by Brian Craig",
         "tags": [],
         "notes": [],
         "history": {

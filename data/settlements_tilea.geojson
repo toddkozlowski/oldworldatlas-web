@@ -24601,49 +24601,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_14545",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.78957,
-          35.95012
-        ]
-      },
-      "properties": {
-        "id": "copy_text_14545",
-        "name": "Isola Capri-Sole",
-        "category": "settlement",
-        "dataset": "tilea",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Tilea",
-        "province": null,
-        "estate": null,
-        "population": 108,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Tilea"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_14546",
       "geometry": {
         "type": "Point",

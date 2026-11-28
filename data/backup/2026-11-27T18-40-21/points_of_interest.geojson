@@ -565,6 +565,111 @@
     },
     {
       "type": "Feature",
+      "id": "copy_text_15922",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.192244,
+          50.704457
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15922",
+        "name": "Devil's Bowl",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": "Empire",
+        "province": "Talabecland",
+        "source": "Warhammer Fantasy Roleplay 4e: Death on the Reik",
+        "notes": [],
+        "names": {
+          "de": "Teufelsschüssel",
+          "fr": "Bol Du Diable",
+          "pl": "Miska Diabła"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15924",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.962208,
+          48.979563
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15924",
+        "name": "West Azgaraz Trading Post",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": "Empire",
+        "province": "Karak Azgaraz",
+        "source": "Warhammer Fantasy Roleplay 4e: Core Rulebook",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15925",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.656381,
+          49.018273
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15925",
+        "name": "East Azgaraz Trading Post",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": "Empire",
+        "province": "Karak Azgaraz",
+        "source": "Warhammer Fantasy Roleplay 4e: Core Rulebook",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text1131",
       "geometry": {
         "type": "Point",
@@ -969,6 +1074,111 @@
         "region": "Chaos Wastes",
         "province": null,
         "source": "Warhammer Armies: Warriors of Chaos (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.484562,
+          52.323071
+        ]
+      },
+      "properties": {
+        "id": "text1158",
+        "name": "Necromancer's Mirror",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": "Empire",
+        "province": "Ostermark",
+        "source": "Warhammer Fantasy Roleplay 4e: Winds of Magic",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_9996",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.309808,
+          49.353285
+        ]
+      },
+      "properties": {
+        "id": "copy_text_9996",
+        "name": "Grunewald Lodge",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": "Empire",
+        "province": "Reikland",
+        "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
+        "notes": [],
+        "names": {
+          "de": "Grunewald Lodge",
+          "fr": "Grunewald Lodge",
+          "pl": "Grunewald Lodge"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3358",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.241526,
+          58.475827
+        ]
+      },
+      "properties": {
+        "id": "text3358",
+        "name": "Lair of Galrauch",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Other",
+        "svg_type": "Other",
+        "region": null,
+        "province": null,
+        "source": null,
         "notes": [],
         "names": {
           "de": null,
@@ -5504,8 +5714,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.883538,
-          50.231242
+          -2.099196,
+          50.463176
         ]
       },
       "properties": {
@@ -5745,6 +5955,146 @@
     },
     {
       "type": "Feature",
+      "id": "text3342",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.642146,
+          63.303846
+        ]
+      },
+      "properties": {
+        "id": "text3342",
+        "name": "Stoneclaw Mountain",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3346",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.125219,
+          63.480848
+        ]
+      },
+      "properties": {
+        "id": "text3346",
+        "name": "Crooktail Peak",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3359",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.249441,
+          58.729621
+        ]
+      },
+      "properties": {
+        "id": "text3359",
+        "name": "Blood Spire",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15241",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.486363,
+          63.039672
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15241",
+        "name": "Stormvrack Mount",
+        "category": "poi",
+        "dataset": "chaos_wastes_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": "Chaos Wastes",
+        "province": null,
+        "source": "Total War: Warhammer III",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text17110",
       "geometry": {
         "type": "Point",
@@ -5871,7 +6221,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
         "notes": [],
         "names": {
-          "de": "Der Purpurhügel",
+          "de": "Der Purpurrote Steinhügel",
           "fr": "Le Cairn Cramoisi",
           "pl": "Karmazynowy Kopiec"
         },
@@ -8020,6 +8370,76 @@
     },
     {
       "type": "Feature",
+      "id": "text1167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.574381,
+          6.861288
+        ]
+      },
+      "properties": {
+        "id": "text1167",
+        "name": "Da Green Idol",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3364",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.495666,
+          63.795102
+        ]
+      },
+      "properties": {
+        "id": "text3364",
+        "name": "Fort Dervingard",
+        "category": "poi",
+        "dataset": "kislev_POI",
+        "in_gazetteer": true,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": "Kislev",
+        "province": null,
+        "source": "Total War: Warhammer",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_15532",
       "geometry": {
         "type": "Point",
@@ -9068,13 +9488,13 @@
         "id": "copy_text_15563",
         "name": "Abandoned Shrine of Lowengen",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Religious Site",
         "svg_type": "Religious Site",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "source": "Warhammer Fantasy Roleplay 4e: Shrines of Sigmar",
         "notes": [],
         "names": {
           "de": null,
@@ -9161,41 +9581,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_15566",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.404227,
-          49.417853
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15566",
-        "name": "Sigmartempel",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Religious Site",
-        "svg_type": "Religious Site",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_15567",
       "geometry": {
         "type": "Point",
@@ -9254,7 +9639,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
         "notes": [],
         "names": {
-          "de": "Gesegnetes Kloster Saal",
+          "de": "Gesegnetes Saal-Kloster",
           "fr": "Monastère De Saal",
           "pl": "Błogosławiony Klasztor Saal"
         },
@@ -13655,13 +14040,13 @@
         "id": "copy_text_14846",
         "name": "Temple of Heimkel",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
         "type": "Religious Site",
         "svg_type": "Religious Site",
-        "region": null,
+        "region": "Norsca",
         "province": null,
-        "source": null,
+        "source": "Total War: Warhammer 3",
         "notes": [],
         "names": {
           "de": null,
@@ -13898,7 +14283,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.207682,
+          0.166992,
           50.704712
         ]
       },
@@ -14110,8 +14495,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.475261,
-          50.353801
+          -3.493571,
+          50.324301
         ]
       },
       "properties": {
@@ -15513,6 +15898,111 @@
     },
     {
       "type": "Feature",
+      "id": "text3309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.92147,
+          57.767647
+        ]
+      },
+      "properties": {
+        "id": "text3309",
+        "name": "Nordwrack Temple",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Religious Site",
+        "svg_type": "Religious Site",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Nordwrack-Tempel",
+          "fr": "Temple De Nordwrack",
+          "pl": "Świątynia Nordwrack"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3284",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.128374,
+          56.263942
+        ]
+      },
+      "properties": {
+        "id": "text3284",
+        "name": "Holy Abbey of the Lady",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Religious Site",
+        "svg_type": "Religious Site",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3339",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.639409,
+          59.949872
+        ]
+      },
+      "properties": {
+        "id": "text3339",
+        "name": "Temple of Mermedus",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Religious Site",
+        "svg_type": "Religious Site",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text6542",
       "geometry": {
         "type": "Point",
@@ -16038,6 +16528,251 @@
     },
     {
       "type": "Feature",
+      "id": "text1199",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.230733,
+          56.772897
+        ]
+      },
+      "properties": {
+        "id": "text1199",
+        "name": "Silver Wolf Mine",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 4e: Salzenmund - City of Salt and Silver",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1200",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.145565,
+          56.899329
+        ]
+      },
+      "properties": {
+        "id": "text1200",
+        "name": "Gausser Mine",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.948765,
+          56.78009
+        ]
+      },
+      "properties": {
+        "id": "text1201",
+        "name": "Argenmine",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1202",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.210592,
+          56.921073
+        ]
+      },
+      "properties": {
+        "id": "text1202",
+        "name": "Sølvkilde",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3357",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.249714,
+          60.825418
+        ]
+      },
+      "properties": {
+        "id": "text3357",
+        "name": "The Pit-Mines of Uzkulak",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3330",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.270524,
+          65.666134
+        ]
+      },
+      "properties": {
+        "id": "text3330",
+        "name": "Nordsvøpeborg",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Norsca",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3351",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.248823,
+          60.81586
+        ]
+      },
+      "properties": {
+        "id": "text3351",
+        "name": "Keep of Asavar Kul",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer Online: Age of Reckoning",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text356",
       "geometry": {
         "type": "Point",
@@ -16363,7 +17098,7 @@
       },
       "properties": {
         "id": "copy_text_15696",
-        "name": "Schloss von Wittgenstein",
+        "name": "Castle Wittgenstein",
         "category": "poi",
         "dataset": null,
         "in_gazetteer": false,
@@ -16853,20 +17588,20 @@
       },
       "properties": {
         "id": "copy_text_15710",
-        "name": "Schloss von Drakenburg",
+        "name": "Schloss Drakenburg",
         "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
+        "dataset": null,
+        "in_gazetteer": false,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": "Empire",
-        "province": "Reikland",
-        "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
+        "region": null,
+        "province": null,
+        "source": null,
         "notes": [],
         "names": {
-          "de": "Schloss Von Drakenburg",
-          "fr": "Château De Drakenbourg",
-          "pl": "Zamek Von Drakenburg"
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -17568,7 +18303,7 @@
         "names": {
           "de": "Blut Halten",
           "fr": "Garder Le Sang",
-          "pl": "Krwawa Twierdza"
+          "pl": "Twierdza Krwi"
         },
         "wiki": {
           "title": "Blood Keep",
@@ -18552,7 +19287,7 @@
         "names": {
           "de": "Messingbehälter",
           "fr": "Garde En Laiton",
-          "pl": "Donżon Z Mosiądzu"
+          "pl": "Donżon Mosiężny"
         },
         "wiki": {
           "title": "Brass Keep",
@@ -19274,26 +20009,26 @@
       },
       "properties": {
         "id": "copy_text_15779",
-        "name": "Schleuselschloss",
+        "name": "Schluesselschloss",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "source": "Warhammer Fantasy Roleplay 3e: Heroes Call",
         "notes": [],
         "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
+          "de": "Schloss",
+          "fr": "Château De Schluessel",
+          "pl": "Zamek"
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Schluesselschloss",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Schluesselschloss",
+          "description": "The castle of Schluesselschloss is built on a spike of an island in the middle of the fast-flowing Teufel, at the entrance to a steep gorge. It is the perfect defensive position. There are drawbridges on both sides of the castle, so that it effectively bridges the river.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Schluesselschloss.jpg/revision/latest?cb=20170923033825"
         }
       }
     },
@@ -20703,8 +21438,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.337168,
-          49.788606
+          -2.298553,
+          49.225049
         ]
       },
       "properties": {
@@ -21912,7 +22647,7 @@
         "names": {
           "de": "Östliche Bastion",
           "fr": "Bastion Oriental",
-          "pl": "Wschodni Bastion"
+          "pl": "Bastion Wschodni"
         },
         "wiki": {
           "title": null,
@@ -22103,8 +22838,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.416879,
-          60.105667
+          16.440275,
+          60.119908
         ]
       },
       "properties": {
@@ -22138,8 +22873,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.201762,
-          60.050595
+          16.204813,
+          60.051612
         ]
       },
       "properties": {
@@ -22181,11 +22916,11 @@
         "id": "copy_text_15862",
         "name": "The Warden's Keep",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Norsca",
         "province": null,
         "source": null,
         "notes": [],
@@ -23505,8 +24240,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -11.669271,
-          59.936484
+          -11.665202,
+          59.932415
         ]
       },
       "properties": {
@@ -27867,7 +28602,7 @@
         "source": "Warhammer Armies: Bretonnia (5th Edition)",
         "notes": [],
         "names": {
-          "de": "Château Beaufester",
+          "de": "Château Beaufete",
           "fr": "Château Beaugeste",
           "pl": "Zamek Beaugeste"
         },
@@ -28786,6 +29521,361 @@
           "url": "https://warhammerfantasy.fandom.com/wiki/Fort_Solace",
           "description": "Fort Solace is a small seaside village built around a lighthouse along the northern shore of the Manaanspoort Sea. It is a new settlement, founded after the destruction of Almshoven and its beacon on the opposite shore during the last incursion of the forces of Chaos into the Wasteland. Fort Solace is owned outright by the Wasteland Import-Export Exchange of Marienburg, and its governor is a 'Change employee.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/58/Fort_Solace_and_Almshoven.png/revision/latest?cb=20251108070600"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.143099,
+          48.648398
+        ]
+      },
+      "properties": {
+        "id": "text1139",
+        "name": "Castle Drosselheim",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.523722,
+          52.369768
+        ]
+      },
+      "properties": {
+        "id": "text1157",
+        "name": "Amethyst Tower",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Ostermark",
+        "source": "Warhammer Fantasy Roleplay 4e: Winds of Magic",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3306",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.641603,
+          57.70127
+        ]
+      },
+      "properties": {
+        "id": "text3306",
+        "name": "Skaelwatch",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Skaelwatch",
+          "fr": "Skaelwatch",
+          "pl": "Skaelwatch"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3317",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.15207,
+          57.774251
+        ]
+      },
+      "properties": {
+        "id": "text3317",
+        "name": "Odrall Point",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.166251,
+          56.876623
+        ]
+      },
+      "properties": {
+        "id": "text1195",
+        "name": "Gaussfurt",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.485229,
+          57.404659
+        ]
+      },
+      "properties": {
+        "id": "text1198",
+        "name": "Fort Odner",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 4e: Salzenmund - City of Salt and Silver",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3264",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.965248,
+          51.524562
+        ]
+      },
+      "properties": {
+        "id": "text3264",
+        "name": "The Stone",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Reikland",
+        "source": "Warhammer Fantasy Roleplay 4e: Core Rulebook",
+        "notes": [
+          "Prison"
+        ],
+        "names": {
+          "de": "Der Stein",
+          "fr": "La Pierre",
+          "pl": "Kamień"
+        },
+        "wiki": {
+          "title": "The Stone",
+          "url": "https://warhammerfantasy.fandom.com/wiki/The_Stone",
+          "description": "The Stone is an Imperial fortress located on an island in the River Reik, near the town of Essel. The Stone's island is a craggy monolith rising out of the waters, visible for miles around. Most river captains give the island a wide berth, and the more superstitious make an offering to Grandfather Reik as they pass.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3289",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.506345,
+          57.368198
+        ]
+      },
+      "properties": {
+        "id": "text3289",
+        "name": "Odrall's Watch",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Ostland",
+        "source": "Warhammer Fantasy Roleplay 4e: Sea of Claws",
+        "notes": [
+          "Chapterhouse",
+          "Knights of Manann"
+        ],
+        "names": {
+          "de": "Odralls Uhr",
+          "fr": "La Montre D'Odrall",
+          "pl": "Zegarek Odralla"
+        },
+        "wiki": {
+          "title": "Odrall's Watch",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Odrall%27s_Watch",
+          "description": "Odrall's Watch is a small fortified chapter house of the knights of the Sons of Manann located near the Imperial town of Salkalten in Ostland. The Sons of Manann maintain watch stations across the northern coast of the Empire. However, Odrall's Watch, the squat, circular tower perched atop the cliffs near Salkalten, is their true home and where this knightly order first began.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3292",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.825994,
+          60.459935
+        ]
+      },
+      "properties": {
+        "id": "text3292",
+        "name": "Grim (Orange Keep)",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3341",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.476609,
+          63.272975
+        ]
+      },
+      "properties": {
+        "id": "text3341",
+        "name": "Naglfarling Keep",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
         }
       }
     },
@@ -30634,7 +31724,7 @@
         "names": {
           "de": "Das Storchennest",
           "fr": "Le Nid De La Cigogne",
-          "pl": "Gniazdo Bociana"
+          "pl": "Gniazdo Bocianie"
         },
         "wiki": {
           "title": null,
@@ -31088,7 +32178,7 @@
         "notes": [],
         "names": {
           "de": "Das Zerbrochene Ruder",
-          "fr": "Le Gouvernail Brisé",
+          "fr": "Le Gouvernail Cassé",
           "pl": "Złamany Ster"
         },
         "wiki": {
@@ -38393,13 +39483,13 @@
         "id": "copy_text_15531",
         "name": "The Three Feathers",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Coaching Inn",
         "svg_type": "Coaching Inn",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Reikland",
+        "source": "Warhammer Fantasy Roleplay 4e: Rough Nights and Hard Days",
         "notes": [],
         "names": {
           "de": null,
@@ -39155,8 +40245,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.924262,
-          54.335632
+          0.923245,
+          54.331563
         ]
       },
       "properties": {
@@ -39373,13 +40463,13 @@
         "id": "text822",
         "name": "The Last Hope",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
         "type": "Coaching Inn",
         "svg_type": "Coaching Inn",
-        "region": null,
+        "region": "Norsca",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Tome of Corruption",
         "notes": [],
         "names": {
           "de": null,
@@ -39525,6 +40615,41 @@
           "de": "Abels Lodge",
           "fr": "Le Pavillon D'Abel",
           "pl": "Loża Abla"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1204",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.493321,
+          47.798273
+        ]
+      },
+      "properties": {
+        "id": "text1204",
+        "name": "Welcome Rest",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": "Empire",
+        "province": "Averland",
+        "source": "Warhammer Fantasy Roleplay 3e: The Enemy Within",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -40271,6 +41396,146 @@
     },
     {
       "type": "Feature",
+      "id": "copy_text_15946",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.961308,
+          58.261566
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15946",
+        "name": "The Dark Citadel",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Fortress",
+        "svg_type": "Chaos Fortress",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3332",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.173681,
+          65.35282
+        ]
+      },
+      "properties": {
+        "id": "text3332",
+        "name": "Foul Fortress",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Fortress",
+        "svg_type": "Chaos Fortress",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15244",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.076467,
+          66.563624
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15244",
+        "name": "The Tower of Torment",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Fortress",
+        "svg_type": "Chaos Fortress",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15928",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641958,
+          48.94441
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15928",
+        "name": "Mound of Krell",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Empire",
+        "province": "Karak Azgaraz",
+        "source": "Warhammer Fantasy Roleplay 4e: Core Rulebook",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text739",
       "geometry": {
         "type": "Point",
@@ -40880,11 +42145,11 @@
         "id": "copy_text_15947",
         "name": "Tomb of Asavar Kul",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
         "type": "Chaos Shrine",
         "svg_type": "Chaos Shrine",
-        "region": null,
+        "region": "Norsca",
         "province": null,
         "source": null,
         "notes": [],
@@ -41617,13 +42882,13 @@
         "id": "text7461",
         "name": "Six Spikes",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Chaos Shrine",
         "svg_type": "Chaos Shrine",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "source": "Warhammer Fantasy Battles: Storm of Chaos (6th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -41699,6 +42964,531 @@
           "de": null,
           "fr": null,
           "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3300",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.738366,
+          65.83279
+        ]
+      },
+      "properties": {
+        "id": "text3300",
+        "name": "The Pit",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.030358,
+          66.060655
+        ]
+      },
+      "properties": {
+        "id": "text3301",
+        "name": "Monolith of Valmir",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.996726,
+          67.016812
+        ]
+      },
+      "properties": {
+        "id": "text3323",
+        "name": "Monolith of Vandred",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3333",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.870473,
+          64.955918
+        ]
+      },
+      "properties": {
+        "id": "text3333",
+        "name": "Monolith of Haargroth",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.290639,
+          64.622259
+        ]
+      },
+      "properties": {
+        "id": "text3334",
+        "name": "Monolith of Harald Whyrlas",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Norsca",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3340",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.356891,
+          64.355134
+        ]
+      },
+      "properties": {
+        "id": "text3340",
+        "name": "Monolith of Ingvar",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.295119,
+          62.05002
+        ]
+      },
+      "properties": {
+        "id": "text3344",
+        "name": "Monolith of Feytor",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3345",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.220311,
+          62.510376
+        ]
+      },
+      "properties": {
+        "id": "text3345",
+        "name": "Monolith of Jorundr",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3360",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.394698,
+          62.218061
+        ]
+      },
+      "properties": {
+        "id": "text3360",
+        "name": "Monolith of Beorg the First Bear-kin",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3361",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.772562,
+          66.131086
+        ]
+      },
+      "properties": {
+        "id": "text3361",
+        "name": "Monolith of Skollden",
+        "category": "poi",
+        "dataset": "chaos_wastes_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Chaos Wastes",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3362",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.132215,
+          65.311077
+        ]
+      },
+      "properties": {
+        "id": "text3362",
+        "name": "Monolith of Tcharssen",
+        "category": "poi",
+        "dataset": "chaos_wastes_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Chaos Wastes",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15242",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.049516,
+          63.581339
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15242",
+        "name": "Monolith of Bubonicus",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15243",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.363968,
+          64.332641
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15243",
+        "name": "Monolith of Festerlung",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3365",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.503678,
+          62.678237
+        ]
+      },
+      "properties": {
+        "id": "text3365",
+        "name": "Monolith of Merroc the Schwarzvolf",
+        "category": "poi",
+        "dataset": "chaos_wastes_POI",
+        "in_gazetteer": true,
+        "type": "Chaos Shrine",
+        "svg_type": "Chaos Shrine",
+        "region": "Chaos Wastes",
+        "province": null,
+        "source": "Warhammer 3: The Old World mod (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3308",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.239599,
+          57.673697
+        ]
+      },
+      "properties": {
+        "id": "text3308",
+        "name": "Rhya's Candle",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Rhyas Kerze",
+          "fr": "Bougie De Rhya",
+          "pl": "Świeca Rhyi"
         },
         "wiki": {
           "title": null,
@@ -41990,146 +43780,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_15922",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.192244,
-          50.704457
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15922",
-        "name": "Devil's Bowl",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
-        "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15924",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.962208,
-          48.979563
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15924",
-        "name": "West Azgaraz Trading Post",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
-        "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15925",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.656381,
-          49.018273
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15925",
-        "name": "East Azgaraz Trading Post",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
-        "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15928",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.641958,
-          48.94441
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15928",
-        "name": "Mound of Krell",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
-        "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_15936",
       "geometry": {
         "type": "Point",
@@ -42316,41 +43966,6 @@
       "properties": {
         "id": "copy_text_15944",
         "name": "Karag Mhonar (Shadow Mountain)",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
-        "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_15946",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.961308,
-          58.261566
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15946",
-        "name": "The Dark Citadel",
         "category": "poi",
         "dataset": null,
         "in_gazetteer": false,
@@ -45269,6 +46884,356 @@
           "de": "Der Orin-Zyklus",
           "fr": "Le Cycle D'Orin",
           "pl": "Cykl Orina"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3312",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.083199,
+          57.427099
+        ]
+      },
+      "properties": {
+        "id": "text3312",
+        "name": "Elderhame",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Elderhame",
+          "fr": "Elderhame",
+          "pl": "Elderhame"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3307",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.396118,
+          57.602782
+        ]
+      },
+      "properties": {
+        "id": "text3307",
+        "name": "Temple of Lost Gods",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Tempel Der Verlorenen Götter",
+          "fr": "Temple Des Dieux Perdus",
+          "pl": "Świątynia Zaginionych Bogów"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3311",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.954443,
+          57.586066
+        ]
+      },
+      "properties": {
+        "id": "text3311",
+        "name": "Skywatch Altar",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Himmelswacht-Altar",
+          "fr": "Autel De Skywatch",
+          "pl": "Ołtarz Skywatch"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3310",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.110533,
+          57.591101
+        ]
+      },
+      "properties": {
+        "id": "text3310",
+        "name": "The Witch Stone",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Der Hexenstein",
+          "fr": "La Pierre De La Sorcière",
+          "pl": "Kamień Czarownicy"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3316",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.07317,
+          57.649663
+        ]
+      },
+      "properties": {
+        "id": "text3316",
+        "name": "Deeping Barrows",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Deeping Barrows",
+          "fr": "Tumulus De Deeping",
+          "pl": "Kurhany Głębokie"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.164393,
+          57.677784
+        ]
+      },
+      "properties": {
+        "id": "text1165",
+        "name": "The Five Brothers",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Die Fünf Brüder",
+          "fr": "Les Cinq Frères",
+          "pl": "Pięciu Braci"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.916232,
+          57.556941
+        ]
+      },
+      "properties": {
+        "id": "text1172",
+        "name": "The House of Maeril",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Das Haus Maeril",
+          "fr": "La Maison De Maeril",
+          "pl": "Dom Maeril"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.750791,
+          57.489325
+        ]
+      },
+      "properties": {
+        "id": "text1173",
+        "name": "King's Mound",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Königshügel",
+          "fr": "Tertre Du Roi",
+          "pl": "Kopiec Królewski"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.673826,
+          57.56773
+        ]
+      },
+      "properties": {
+        "id": "text1174",
+        "name": "The Sentinels",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Die Wächter",
+          "fr": "Les Sentinelles",
+          "pl": "Strażnicy"
+        },
+        "wiki": {
+          "title": "The Sentinels",
+          "url": "https://warhammerfantasy.fandom.com/wiki/The_Sentinels",
+          "description": "The Sentinels are a pair of enormous rock formations jutting out of the ashen plains of the Dark Lands. The settlement that exists here is located deep in the Howling Wastes and at an intersection of the transcontinental trade route known as the Ivory Road. The Sentinels represent the only area of relative safety in this nightmarish landscape, despite their close proximity to the Black Fortress and the Daemon's Stump, a ghastly citadel where the scions of Chaos gibber and prowl.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f6/Warhammer_The_Sentinels.png/revision/latest?cb=20170726032809"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.465227,
+          57.550467
+        ]
+      },
+      "properties": {
+        "id": "text1175",
+        "name": "Irrgarten",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
+        "svg_type": "Ancient Monoliths",
+        "region": "Empire",
+        "province": "Nordland",
+        "source": "Warhammer Fantasy Roleplay 5e: Wrecker's Point",
+        "notes": [],
+        "names": {
+          "de": "Irrgarten",
+          "fr": "Jardin D'Irrigation",
+          "pl": "Ogród Botaniczny"
         },
         "wiki": {
           "title": null,

@@ -596,6 +596,18 @@
       "textStrokeColor": "#fff",
       "textStrokeWidth": 2
     },
+    "Minor Sea": {
+      "minFontSize": 9,
+      "maxFontSize": 14,
+      "minFontZoom": 0.006,
+      "maxFontZoom": 0.0015,
+      "minZoomLevel": 0.006,
+      "maxZoomLevel": 0,
+      "textFont": "italic Arial, sans-serif",
+      "textFillColor": "#0066cc",
+      "textStrokeColor": "#fff",
+      "textStrokeWidth": 1.5
+    },
     "Large Marsh": {
       "minFontSize": 12,
       "maxFontSize": 24,
@@ -713,6 +725,18 @@
       "maxZoomLevel": 0,
       "textFont": "italic Arial, sans-serif",
       "textFillColor": "rgba(25, 90, 25, 0.85)",
+      "textStrokeColor": "rgba(255, 255, 255, 0.80)",
+      "textStrokeWidth": 1.5
+    },
+    "Island": {
+      "minFontSize": 9,
+      "maxFontSize": 14,
+      "minFontZoom": 0.006,
+      "maxFontZoom": 0.0015,
+      "minZoomLevel": 0.006,
+      "maxZoomLevel": 0,
+      "textFont": "Arial, sans-serif",
+      "textFillColor": "rgba(55, 55, 55, 0.85)",
       "textStrokeColor": "rgba(255, 255, 255, 0.80)",
       "textStrokeWidth": 1.5
     }
