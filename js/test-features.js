@@ -239,7 +239,30 @@ const MobileCardSheet = {
     }
 };
 
+/**
+ * Precise coordinate readout: show X, Y and Z (bottom right) to 6 decimal
+ * places instead of 3, for positioning things like city map insets.
+ */
+const PreciseCoordinates = {
+    decimals: 6,
+
+    initialize(map) {
+        const control = map.getControls().getArray().find(c => c instanceof ol.control.MousePosition);
+        if (!control) {
+            return;
+        }
+        control.setCoordinateFormat((coordinate) => {
+            if (!coordinate) {
+                return '';
+            }
+            const zoom = map.getView().getResolution() * 100;
+            return `X=${coordinate[0].toFixed(this.decimals)}, Y=${coordinate[1].toFixed(this.decimals)}, Z=${zoom.toFixed(this.decimals)}`;
+        });
+    }
+};
+
 whenAtlasReady((map) => {
     MobileCardSheet.initialize(map);
+    PreciseCoordinates.initialize(map);
     console.log('Atlas test build loaded');
 });

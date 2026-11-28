@@ -2570,30 +2570,30 @@
     </div>
 
     <!-- Load scripts in order -->
-    <script src="js/utils.js?v=20"></script>
-    <script src="js/styling.js?v=20"></script>
-    <script src="js/map-key-legend.js?v=20"></script>
-    <script src="js/visual-options.js?v=20"></script>
-    <script src="js/search.js?v=20"></script>
-    <script src="js/settlement-data.js?v=20"></script>
-    <script src="js/dwarf-settlement-data.js?v=20"></script>
-    <script src="js/wood-elf-settlement-data.js?v=20"></script>
-    <script src="js/nehekhara-settlement-data.js?v=20"></script>
-    <script src="js/poi-data.js?v=20"></script>
-    <script src="js/province-data.js?v=20"></script>
-    <script src="js/water-data.js?v=20"></script>
-    <script src="js/grid-overlay.js?v=20"></script>
-    <script src="js/map-manager.js?v=20"></script>
-    <script src="js/city-data.js?v=20"></script>
-    <script src="js/measurement-tool.js?v=20"></script>
-    <script src="js/scale-control.js?v=20"></script>
-    <script src="js/ui-controls.js?v=20"></script>
-    <script src="js/about-modal.js?v=20"></script>
-    <script src="js/feedback-modal.js?v=20"></script>
-    <!-- <script src="js/new-user-popup.js?v=20"></script> -->
-    <script src="js/changelog-dropdown.js?v=20"></script>
-    <script src="js/dev-mode.js?v=20"></script>
-    <script src="js/app.js?v=20"></script>
+    <script src="js/utils.js?v=25"></script>
+    <script src="js/styling.js?v=25"></script>
+    <script src="js/map-key-legend.js?v=25"></script>
+    <script src="js/visual-options.js?v=25"></script>
+    <script src="js/search.js?v=25"></script>
+    <script src="js/settlement-data.js?v=25"></script>
+    <script src="js/dwarf-settlement-data.js?v=25"></script>
+    <script src="js/wood-elf-settlement-data.js?v=25"></script>
+    <script src="js/nehekhara-settlement-data.js?v=25"></script>
+    <script src="js/poi-data.js?v=25"></script>
+    <script src="js/province-data.js?v=25"></script>
+    <script src="js/water-data.js?v=25"></script>
+    <script src="js/grid-overlay.js?v=25"></script>
+    <script src="js/map-manager.js?v=25"></script>
+    <script src="js/city-data.js?v=25"></script>
+    <script src="js/measurement-tool.js?v=25"></script>
+    <script src="js/scale-control.js?v=25"></script>
+    <script src="js/ui-controls.js?v=25"></script>
+    <script src="js/about-modal.js?v=25"></script>
+    <script src="js/feedback-modal.js?v=25"></script>
+    <!-- <script src="js/new-user-popup.js?v=25"></script> -->
+    <script src="js/changelog-dropdown.js?v=25"></script>
+    <script src="js/dev-mode.js?v=25"></script>
+    <script src="js/app.js?v=25"></script>
     
     <!-- Mobile menu functionality -->
     <script>
@@ -2903,21 +2903,10 @@
             // Capture scale info before resizing (uses the current on-screen resolution)
             var scaleInfo = null;
             if (includeScale) {
-                var mapUnitsPerPixel = origRes;
-                var milesFor150px = mapUnitsPerPixel * 150 * 83.5;
+                // Same choice of length and unit (mi/km, or yd/m when zoomed right in) as the on-screen scale bar
                 var units = window.getCurrentUnits ? window.getCurrentUnits() : 'miles';
-                var scaleValues = [1, 2, 5, 10, 20, 50, 100, 200];
-                var testVal = units === 'kilometers' ? milesFor150px * 1.60934 : milesFor150px;
-                var displayValue = scaleValues[0];
-                for (var i = 0; i < scaleValues.length; i++) {
-                    if (scaleValues[i] <= testVal) displayValue = scaleValues[i];
-                    else break;
-                }
-                var valueInMiles = units === 'kilometers' ? displayValue / 1.60934 : displayValue;
-                var barWidthFraction = valueInMiles / milesFor150px;
-                var displayUnit = units === 'kilometers' ? 'km' : 'mi';
-                var segments = displayValue <= 2 ? displayValue : 5;
-                scaleInfo = { value: displayValue, unit: displayUnit, barFraction: barWidthFraction, segments: segments };
+                var spec = getScaleBarSpec(origRes, units, 150);
+                scaleInfo = { value: spec.value, unit: spec.unit, barFraction: spec.widthFraction, segments: spec.segments };
             }
 
             var aspect = origSize[0] / origSize[1];

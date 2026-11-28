@@ -3,6 +3,66 @@
  * Shows both miles and kilometers with dynamic sizing based on zoom level
  */
 
+// Map units * 83.5 = miles (same factor as measurement-tool.js)
+const SCALE_MILES_PER_MAP_UNIT = 83.5;
+const SCALE_KM_PER_MILE = 1.60934;
+const SCALE_YARDS_PER_MILE = 1760;
+// Bar lengths to choose from, in mi/km, and in yd/m once zoomed in too far for even
+// 1 mi/km to fit (e.g. on a city map inset)
+const SCALE_VALUES = [1, 2, 5, 10, 20, 50, 100, 200];
+const SCALE_SMALL_VALUES = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
+
+/**
+ * Choose the scale bar for a resolution: the largest round length that fits in
+ * testPixels, in mi/km, or in yd/m when less than 1 mi/km fits
+ * @param {number} resolution - Map units per pixel
+ * @param {string} units - 'miles' or 'kilometers'
+ * @param {number} [testPixels=150] - Maximum bar width in pixels
+ * @returns {{value: number, unit: string, widthFraction: number, segments: number}}
+ *   widthFraction is the bar width as a fraction of testPixels
+ */
+function getScaleBarSpec(resolution, units, testPixels = 150) {
+    const metric = units === 'kilometers';
+    const milesForTestPx = resolution * testPixels * SCALE_MILES_PER_MAP_UNIT;
+
+    let unitsPerMile = metric ? SCALE_KM_PER_MILE : 1;
+    let unit = metric ? 'km' : 'mi';
+    let values = SCALE_VALUES;
+    if (milesForTestPx * unitsPerMile < SCALE_VALUES[0]) {
+        unitsPerMile = metric ? SCALE_KM_PER_MILE * 1000 : SCALE_YARDS_PER_MILE;
+        unit = metric ? 'm' : 'yd';
+        values = SCALE_SMALL_VALUES;
+    }
+
+    const testDistance = milesForTestPx * unitsPerMile;
+    let value = values[0];
+    for (const candidate of values) {
+        if (candidate <= testDistance) {
+            value = candidate;
+        } else {
+            break;
+        }
+    }
+
+    return {
+        value,
+        unit,
+        widthFraction: value / testDistance,
+        segments: getScaleSegmentCount(value)
+    };
+}
+
+/**
+ * Number of alternating segments for a scale bar value
+ * @param {number} value - Bar length in its display unit
+ * @returns {number}
+ */
+function getScaleSegmentCount(value) {
+    if (value === 1) return 1;
+    if (value === 2) return 2;
+    return 5;  // 5, 10, 20, 50, 100, 200, 500, 1000 all divide into 5 whole segments
+}
+
 class ScaleControl {
     constructor() {
         this.map = null;
@@ -11,16 +71,6 @@ class ScaleControl {
         this.kmBar = null;
         this.milesLabel = null;
         this.kmLabel = null;
-        
-        // Scale values to cycle through (in km)
-        this.scaleValues = [1, 2, 5, 10, 20, 50, 100, 200];
-        
-        // Miles to map units conversion factor (from measurement-tool.js)
-        // map units * 83.5 = miles
-        this.MILES_FACTOR = 83.5;
-        
-        // Miles to kilometers conversion
-        this.MILES_TO_KM = 1.60934;
     }
 
     /**
@@ -82,87 +132,12 @@ class ScaleControl {
      * @private
      */
     updateScale() {
-        const view = this.map.getView();
-        const resolution = view.getResolution();
-        
-        // Get current units
         const units = window.getCurrentUnits ? window.getCurrentUnits() : 'miles';
-        
-        // Calculate how many map units correspond to 150px on screen (50% wider than before)
-        const mapUnitsPerPixel = resolution;
         const testPixels = 150;
-        const mapUnitsForTestPx = mapUnitsPerPixel * testPixels;
-        
-        // Convert map units to miles
-        const milesForTestPx = mapUnitsForTestPx * this.MILES_FACTOR;
-        
-        let displayValue, displayUnit;
-        
-        if (units === 'kilometers') {
-            // Convert miles to kilometers
-            const kmForTestPx = milesForTestPx * this.MILES_TO_KM;
-            
-            // Find appropriate scale value for kilometers
-            displayValue = this.scaleValues[0];
-            for (let i = 0; i < this.scaleValues.length; i++) {
-                if (this.scaleValues[i] <= kmForTestPx) {
-                    displayValue = this.scaleValues[i];
-                } else {
-                    break;
-                }
-            }
-            displayUnit = 'km';
-        } else {
-            // Find appropriate scale value for miles
-            displayValue = this.scaleValues[0];
-            for (let i = 0; i < this.scaleValues.length; i++) {
-                if (this.scaleValues[i] <= milesForTestPx) {
-                    displayValue = this.scaleValues[i];
-                } else {
-                    break;
-                }
-            }
-            displayUnit = 'mi';
-        }
-        
-        // Calculate actual width in pixels for this value
-        const valueInMiles = units === 'kilometers' ? displayValue / this.MILES_TO_KM : displayValue;
-        const displayWidth = (valueInMiles / milesForTestPx) * testPixels;
-        
-        // Determine number of segments
-        const segments = this.getSegmentCount(displayValue);
-        
-        // Update bar
-        this.updateBar(this.milesBar, displayValue, displayWidth, segments, displayUnit);
-        this.milesLabel.textContent = this.formatLabel(displayValue, displayUnit);
-    }
+        const spec = getScaleBarSpec(this.map.getView().getResolution(), units, testPixels);
 
-    /**
-     * Determine number of segments based on value
-     * @private
-     */
-    getSegmentCount(value) {
-        // Only show segments if we can divide into whole numbers
-        if (value === 1) return 1;
-        if (value === 2) return 2;
-        if (value === 5) return 5;
-        if (value === 10) return 5; // 5 segments of 2 each
-        if (value === 20) return 5; // 5 segments of 4 each
-        if (value === 50) return 5; // 5 segments of 10 each
-        if (value === 100) return 5; // 5 segments of 20 each
-        if (value === 200) return 5; // 5 segments of 40 each
-        
-        // For miles (decimals), try to show segments only if reasonably whole
-        const rounded = Math.round(value);
-        if (Math.abs(value - rounded) < 0.01) {
-            if (rounded === 1) return 1;
-            if (rounded === 2) return 2;
-            if (rounded === 3) return 3;
-            if (rounded === 4) return 4;
-            if (rounded === 5) return 5;
-        }
-        
-        return 1; // Default to 1 segment (no divisions)
+        this.updateBar(this.milesBar, spec.value, spec.widthFraction * testPixels, spec.segments, spec.unit);
+        this.milesLabel.textContent = this.formatLabel(spec.value, spec.unit);
     }
 
     /**

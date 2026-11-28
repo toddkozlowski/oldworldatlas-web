@@ -14,6 +14,12 @@
 // Expressed in the same raw-resolution units used throughout styles-config.json.
 const CITY_OVERLAY_VISIBLE_RESOLUTION = 0.05;
 
+// Miles per degree used to size overlays given in miles: the same flat value (on both
+// axes, no cos(latitude) correction) that placed the city maps themselves, so a
+// sub-image sits at the right scale on top of its city (see process_city_svg.py).
+// Note the scale bar and measurement tool use 83.5 miles per map unit instead.
+const CITY_MILES_PER_DEGREE = 69.172;
+
 // Per-city configuration. `geojson`/`pageUrl` are optional — only cities with
 // a per-location source SVG (see oldworldatlas-tools/cities/process_city_svg.py)
 // have individual location markers and a standalone page; others are just the
@@ -34,6 +40,12 @@ const CITY_OVERLAY_VISIBLE_RESOLUTION = 0.05;
 // risks the same horizontal-stretch bug bogenhafen had), converted to degrees
 // via the same flat MILES_PER_DEGREE=69.172 the world atlas itself uses (see
 // process_city_svg.py) — no cos(latitude) correction.
+//
+// An overlay can instead be placed by `center` ([lon, lat]), `sizeMiles` (real-world
+// length of the image's longer side), `imageSize` ([width, height] in pixels) and an
+// optional `rotation` (degrees counter-clockwise). Its extent and nativeResolution are
+// then derived at load (getPlacedOverlayGeometry), and a rotated image is drawn onto a
+// canvas, since OpenLayers' static image source can't rotate.
 const CITY_OVERLAYS_CONFIG = [
     {
         id: 'bogenhafen',
@@ -54,7 +66,88 @@ const CITY_OVERLAYS_CONFIG = [
         extent: [-0.3372440490651792, 49.24673860220528, -0.316426377174819, 49.26272315075471],
         nativeResolution: 0.000006293129350169365,
     },
+    {
+        // Test of a much smaller sub-image (a single room) inside the Bögenhafen map.
+        // Listed after bogenhafen so it draws on top of it.
+        id: 'bogenhafen-lager-13',
+        name: 'Bögenhafen: Lager 13',
+        image: 'cities/bogenhafen/lager-13.jpg',
+        center: [-1.43455, 50.30284],
+        sizeMiles: 0.0105,  // 0.015 mi scaled down by 30%
+        imageSize: [710, 1120],
+        rotation: 45,
+    },
 ];
+
+/**
+ * Derive the map geometry of an overlay placed by center/sizeMiles/rotation
+ * @param {object} config - Overlay config with center, sizeMiles, imageSize and optional rotation
+ * @returns {{extent: number[], nativeResolution: number, width: number, height: number, rotationRad: number}}
+ *   extent bounds the (possibly rotated) image; width/height are the unrotated image size in degrees
+ */
+function getPlacedOverlayGeometry(config) {
+    const [pixelWidth, pixelHeight] = config.imageSize;
+    const degreesPerPixel = (config.sizeMiles / CITY_MILES_PER_DEGREE) / Math.max(pixelWidth, pixelHeight);
+    const width = pixelWidth * degreesPerPixel;
+    const height = pixelHeight * degreesPerPixel;
+    const rotationRad = ((config.rotation || 0) * Math.PI) / 180;
+
+    // Half-size of the rotated image's bounding box
+    const cos = Math.abs(Math.cos(rotationRad));
+    const sin = Math.abs(Math.sin(rotationRad));
+    const halfX = (width * cos + height * sin) / 2;
+    const halfY = (width * sin + height * cos) / 2;
+    const [cx, cy] = config.center;
+
+    return {
+        extent: [cx - halfX, cy - halfY, cx + halfX, cy + halfY],
+        nativeResolution: degreesPerPixel,
+        width,
+        height,
+        rotationRad,
+    };
+}
+
+/**
+ * Image source that draws an overlay's image rotated about its center
+ * @param {object} config - Placed overlay config (see getPlacedOverlayGeometry)
+ * @param {object} geometry - Result of getPlacedOverlayGeometry
+ * @returns {ol.source.ImageCanvas}
+ */
+function createRotatedImageSource(config, geometry) {
+    let image = null;  // Loaded on first draw, i.e. only once the overlay is visible
+    const source = new ol.source.ImageCanvas({
+        canvasFunction: (extent, resolution, pixelRatio, size) => {
+            const canvas = document.createElement('canvas');
+            canvas.width = size[0];
+            canvas.height = size[1];
+
+            if (!image) {
+                image = new Image();
+                image.onload = () => source.changed();
+                image.src = config.image;
+            }
+            if (!image.complete || !image.naturalWidth) {
+                return canvas;
+            }
+
+            // Canvas pixels per map unit (size already includes the device pixel ratio)
+            const scale = size[0] / (extent[2] - extent[0]);
+            const ctx = canvas.getContext('2d');
+            ctx.translate((config.center[0] - extent[0]) * scale, (extent[3] - config.center[1]) * scale);
+            ctx.rotate(-geometry.rotationRad);  // Canvas y points down, so counter-clockwise is negative
+            ctx.drawImage(
+                image,
+                (-geometry.width / 2) * scale,
+                (-geometry.height / 2) * scale,
+                geometry.width * scale,
+                geometry.height * scale
+            );
+            return canvas;
+        },
+    });
+    return source;
+}
 
 const CITY_MARKER_ICON = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(`
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="42" viewBox="0 0 32 42">
@@ -87,14 +180,22 @@ class CityOverlayManager {
      * @param {array} configs
      */
     async load(map, configs = CITY_OVERLAYS_CONFIG) {
-        for (const config of configs) {
+        for (const baseConfig of configs) {
             const markerSource = new ol.source.Vector();
 
+            // Overlays placed by center/size/rotation get their extent and native resolution derived here
+            const geometry = baseConfig.center ? getPlacedOverlayGeometry(baseConfig) : null;
+            const config = geometry
+                ? { ...baseConfig, extent: geometry.extent, nativeResolution: geometry.nativeResolution }
+                : baseConfig;
+
             const rasterLayer = new ol.layer.Image({
-                source: new ol.source.ImageStatic({
-                    url: config.image,
-                    imageExtent: config.extent,
-                }),
+                source: geometry
+                    ? createRotatedImageSource(config, geometry)
+                    : new ol.source.ImageStatic({
+                        url: config.image,
+                        imageExtent: config.extent,
+                    }),
                 extent: config.extent,
                 visible: false,
             });
