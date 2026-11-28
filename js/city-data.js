@@ -14,6 +14,10 @@
 // Expressed in the same raw-resolution units used throughout styles-config.json.
 const CITY_OVERLAY_VISIBLE_RESOLUTION = 0.05;
 
+// Show city location markers only when zoomed in further than this resolution,
+// i.e. Z < 0.001 on the coordinate readout (which shows resolution x 100).
+const CITY_MARKER_MAX_RESOLUTION = 0.00001;
+
 // Miles per degree used to size overlays given in miles: the same flat value (on both
 // axes, no cos(latitude) correction) that placed the city maps themselves, so a
 // sub-image sits at the right scale on top of its city (see process_city_svg.py).
@@ -203,6 +207,7 @@ class CityOverlayManager {
             const markerLayer = new ol.layer.Vector({
                 source: markerSource,
                 extent: config.extent,
+                maxResolution: CITY_MARKER_MAX_RESOLUTION,
                 visible: false,
                 style: CITY_MARKER_STYLE,
             });
