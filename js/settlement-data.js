@@ -23,7 +23,6 @@ class SettlementDataManager {
         this.rawFeatures = [];
         this.filteredFeatures = [];
         this.settlementMap = new Map(); // For quick lookup by name
-        this.publishedCanonOnly = false;
         this.enabledSizeCategories = new Set([1, 2, 3, 4, 5, 6]);
         this.enabledRegions = new Set([
             'empire',
@@ -116,8 +115,8 @@ class SettlementDataManager {
             return false;
         }
 
-        // Check Published Canon Only filter
-        if (this.publishedCanonOnly && !isCanonSource(props.source)) {
+        // Published Canon Only / Wiki Links Only
+        if (!passesLocationFilters(props)) {
             return false;
         }
 
@@ -134,14 +133,10 @@ class SettlementDataManager {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.filterAndIndexSettlements();
-        }
+    applyLocationFilters() {
+        this.filterAndIndexSettlements();
     }
 
     /**
@@ -162,14 +157,6 @@ class SettlementDataManager {
     setEnabledRegions(regions) {
         this.enabledRegions = new Set((regions || []).filter(Boolean));
         this.filterAndIndexSettlements();
-    }
-
-    /**
-     * Get Published Canon Only filter state
-     * @returns {boolean}
-     */
-    getPublishedCanonOnly() {
-        return this.publishedCanonOnly;
     }
 
     /**

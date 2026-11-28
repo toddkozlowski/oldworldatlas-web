@@ -9,7 +9,6 @@ class NehekharaSettlementDataManager {
         this.rawFeatures = [];
         this.filteredFeatures = [];
         this.settlementMap = new Map(); // For quick lookup by name
-        this.publishedCanonOnly = false;
     }
 
     /**
@@ -40,7 +39,7 @@ class NehekharaSettlementDataManager {
             if (!isFeatureOnMap(feature)) {
                 return false;
             }
-            return !this.publishedCanonOnly || isCanonSource(feature.properties.source);
+            return passesLocationFilters(feature.properties);
         });
 
         this.settlementMap.clear();
@@ -53,14 +52,10 @@ class NehekharaSettlementDataManager {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.filterAndIndexSettlements();
-        }
+    applyLocationFilters() {
+        this.filterAndIndexSettlements();
     }
 
     /**

@@ -7,7 +7,6 @@ class DwarfSettlementDataManager {
         this.rawFeatures = [];
         this.filteredFeatures = [];
         this.settlementMap = new Map(); // For quick lookup by name
-        this.publishedCanonOnly = false;
     }
 
     /**
@@ -69,8 +68,8 @@ class DwarfSettlementDataManager {
             return false;
         }
 
-        // Check Published Canon Only filter
-        if (this.publishedCanonOnly && !isCanonSource(props.source)) {
+        // Published Canon Only / Wiki Links Only
+        if (!passesLocationFilters(props)) {
             return false;
         }
 
@@ -104,22 +103,10 @@ class DwarfSettlementDataManager {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.filterAndIndexSettlements();
-        }
-    }
-
-    /**
-     * Get Published Canon Only filter state
-     * @returns {boolean}
-     */
-    getPublishedCanonOnly() {
-        return this.publishedCanonOnly;
+    applyLocationFilters() {
+        this.filterAndIndexSettlements();
     }
 
     /**

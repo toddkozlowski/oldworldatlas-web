@@ -1537,6 +1537,19 @@
             gap: 8px;
         }
 
+        .filter-parent-row > .toggle-item {
+            flex: 1;
+        }
+
+        /* Location count beside each filter (UIControls.updateFilterCounts) */
+        .filter-count {
+            margin-left: auto;
+            padding-left: 8px;
+            font-size: 12px;
+            color: #999;
+            font-variant-numeric: tabular-nums;
+        }
+
         .filter-expand-btn {
             width: 22px;
             height: 22px;
@@ -2126,6 +2139,12 @@
                 <label for="mobile-published-canon-only-checkbox">Published Canon Only</label>
             </div>
         </div>
+        <div class="mobile-dropdown-item">
+            <div class="toggle-item">
+                <input type="checkbox" id="mobile-wiki-links-only-checkbox">
+                <label for="mobile-wiki-links-only-checkbox">Wiki Links Only</label>
+            </div>
+        </div>
         <div class="mobile-dropdown-item" style="padding: 16px;">
             <div style="margin-bottom: 8px; font-size: 13px; font-weight: 600; color: #666;">Units</div>
             <div class="units-toggle">
@@ -2311,6 +2330,10 @@
             <div class="toggle-item">
                 <input type="checkbox" id="published-canon-only-checkbox">
                 <label for="published-canon-only-checkbox">Published Canon Only</label>
+            </div>
+            <div class="toggle-item">
+                <input type="checkbox" id="wiki-links-only-checkbox">
+                <label for="wiki-links-only-checkbox">Wiki Links Only</label>
             </div>
         </div>
         
@@ -2510,29 +2533,29 @@
     </div>
 
     <!-- Load scripts in order -->
-    <script src="js/utils.js?v=19"></script>
-    <script src="js/styling.js?v=19"></script>
-    <script src="js/map-key-legend.js?v=19"></script>
-    <script src="js/visual-options.js?v=19"></script>
-    <script src="js/search.js?v=19"></script>
-    <script src="js/settlement-data.js?v=19"></script>
-    <script src="js/dwarf-settlement-data.js?v=19"></script>
-    <script src="js/wood-elf-settlement-data.js?v=19"></script>
-    <script src="js/nehekhara-settlement-data.js?v=19"></script>
-    <script src="js/poi-data.js?v=19"></script>
-    <script src="js/province-data.js?v=19"></script>
-    <script src="js/water-data.js?v=19"></script>
-    <script src="js/grid-overlay.js?v=19"></script>
-    <script src="js/map-manager.js?v=19"></script>
-    <script src="js/city-data.js?v=19"></script>
-    <script src="js/measurement-tool.js?v=19"></script>
-    <script src="js/scale-control.js?v=19"></script>
-    <script src="js/ui-controls.js?v=19"></script>
-    <script src="js/about-modal.js?v=19"></script>
-    <script src="js/feedback-modal.js?v=19"></script>
-    <!-- <script src="js/new-user-popup.js?v=19"></script> -->
-    <script src="js/changelog-dropdown.js?v=19"></script>
-    <script src="js/app.js?v=19"></script>
+    <script src="js/utils.js?v=20"></script>
+    <script src="js/styling.js?v=20"></script>
+    <script src="js/map-key-legend.js?v=20"></script>
+    <script src="js/visual-options.js?v=20"></script>
+    <script src="js/search.js?v=20"></script>
+    <script src="js/settlement-data.js?v=20"></script>
+    <script src="js/dwarf-settlement-data.js?v=20"></script>
+    <script src="js/wood-elf-settlement-data.js?v=20"></script>
+    <script src="js/nehekhara-settlement-data.js?v=20"></script>
+    <script src="js/poi-data.js?v=20"></script>
+    <script src="js/province-data.js?v=20"></script>
+    <script src="js/water-data.js?v=20"></script>
+    <script src="js/grid-overlay.js?v=20"></script>
+    <script src="js/map-manager.js?v=20"></script>
+    <script src="js/city-data.js?v=20"></script>
+    <script src="js/measurement-tool.js?v=20"></script>
+    <script src="js/scale-control.js?v=20"></script>
+    <script src="js/ui-controls.js?v=20"></script>
+    <script src="js/about-modal.js?v=20"></script>
+    <script src="js/feedback-modal.js?v=20"></script>
+    <!-- <script src="js/new-user-popup.js?v=20"></script> -->
+    <script src="js/changelog-dropdown.js?v=20"></script>
+    <script src="js/app.js?v=20"></script>
 
     <!-- Test-only features (cache-busted on every load) -->
     <script>

@@ -56,7 +56,9 @@ class UIControls {
         this.initializeNorthmenTribeToggle();
         this.initializeArabyTribeToggle();
         this.initializeWaterToggle();
-        this.initializePublishedCanonOnlyToggle();
+        this.initializeLocationFilterToggle('published-canon-only-checkbox', 'mobile-published-canon-only-checkbox', 'canonOnly');
+        this.initializeLocationFilterToggle('wiki-links-only-checkbox', 'mobile-wiki-links-only-checkbox', 'wikiLinksOnly');
+        this.updateFilterCounts();
         this.initializeGridControls();
         this.initializePopup(map);
         this.initializeMeasurementButton();
@@ -460,37 +462,118 @@ class UIControls {
     }
 
     /**
-     * Initialize Published Canon Only toggle checkbox
+     * Initialize a desktop/mobile checkbox pair for one of the shared LOCATION_FILTERS
+     * (Published Canon Only, Wiki Links Only), which narrow settlements, POIs and tribes
      * @private
+     * @param {string} desktopId - Side panel checkbox id
+     * @param {string} mobileId - Mobile menu checkbox id
+     * @param {string} filterKey - LOCATION_FILTERS key
      */
-    initializePublishedCanonOnlyToggle() {
-        const desktopCheckbox = document.getElementById('published-canon-only-checkbox');
-        const mobileCheckbox = document.getElementById('mobile-published-canon-only-checkbox');
-        
+    initializeLocationFilterToggle(desktopId, mobileId, filterKey) {
+        const desktopCheckbox = document.getElementById(desktopId);
+        const mobileCheckbox = document.getElementById(mobileId);
+
         const handleToggle = (e) => {
             const enabled = e.target.checked;
-            settlementData.setPublishedCanonOnly(enabled);
-            dwarfSettlementData.setPublishedCanonOnly(enabled);
-            woodElfSettlementData.setPublishedCanonOnly(enabled);
-            nehekharaSettlementData.setPublishedCanonOnly(enabled);
-            poiData.setPublishedCanonOnly(enabled);
-            tribeData.setPublishedCanonOnly(enabled);
+            LOCATION_FILTERS[filterKey] = enabled;
+            [settlementData, dwarfSettlementData, woodElfSettlementData, nehekharaSettlementData, poiData, tribeData]
+                .forEach(manager => manager.applyLocationFilters());
 
-            // Update both checkboxes to stay in sync
+            // Keep both checkboxes in sync
             if (desktopCheckbox) desktopCheckbox.checked = enabled;
             if (mobileCheckbox) mobileCheckbox.checked = enabled;
 
             mapManager.setTribeFeatures(tribeData);
             this.applyPOIFilters();
             this.applySettlementFilters();  // Also rebuilds the search index
+            this.updateFilterCounts();
         };
-        
+
         if (desktopCheckbox) {
             desktopCheckbox.addEventListener('change', handleToggle);
         }
         if (mobileCheckbox) {
             mobileCheckbox.addEventListener('change', handleToggle);
         }
+    }
+
+    /**
+     * Show beside each filter how many locations it covers: those on the map that pass
+     * the Published Canon Only / Wiki Links Only toggles. Independent of which category
+     * boxes are ticked, so an unticked category still shows its size.
+     */
+    updateFilterCounts() {
+        const passing = (features) => features.filter(f => isFeatureOnMap(f) && passesLocationFilters(f.properties));
+        const countBy = (features, keyFn) => {
+            const counts = new Map();
+            features.forEach(f => {
+                const key = keyFn(f);
+                counts.set(key, (counts.get(key) || 0) + 1);
+            });
+            return counts;
+        };
+
+        const human = passing(settlementData.rawFeatures).filter(f => f.properties.region_group);
+        const dwarf = passing(dwarfSettlementData.rawFeatures).length;
+        const woodElf = passing(woodElfSettlementData.rawFeatures).length;
+        const nehekhara = passing(nehekharaSettlementData.rawFeatures).length;
+        const pois = passing(poiData.rawFeatures);
+        const bySize = countBy(human, f => Number(f.properties.size_category));
+        const byRegion = countBy(human, f => f.properties.region_group);
+        const byPoiType = countBy(pois, f => f.properties.type || 'Unknown');
+        const tribesByGroup = countBy(passing(tribeData.rawFeatures), f => f.properties.group);
+        const regionLabels = provinceData.getProvinces().length;
+        // Large geographic features are labelled more than once; count each name/type once
+        const geoLabels = new Set(waterData.getWaterLabels().map(w => `${w.name}|${w.waterbodyType}`)).size;
+        const settlementTotal = human.length + dwarf + woodElf + nehekhara;
+
+        const counts = {
+            'settlement-checkbox': settlementTotal,
+            'mobile-settlement-checkbox': settlementTotal,
+            'settlement-region-karaz-ankor': dwarf,
+            'settlement-region-wood-elf-realms': woodElf,
+            'settlement-region-nehekhara': nehekhara,
+            'poi-checkbox': pois.length,
+            'mobile-poi-checkbox': pois.length,
+            'region-checkbox': regionLabels,
+            'mobile-region-checkbox': regionLabels,
+            'greenskin-tribes-checkbox': tribesByGroup.get('Greenskins') || 0,
+            'northmen-tribes-checkbox': tribesByGroup.get('Northmen') || 0,
+            'araby-tribes-checkbox': tribesByGroup.get('Araby') || 0,
+            'water-checkbox': geoLabels,
+            'mobile-water-checkbox': geoLabels
+        };
+        this.settlementSizeConfig.forEach(item => {
+            counts[item.id] = bySize.get(item.value) || 0;
+        });
+        this.settlementRegionConfig.filter(item => item.kind === 'human').forEach(item => {
+            counts[item.id] = byRegion.get(item.value) || 0;
+        });
+        this.poiSubCheckboxes.forEach(input => {
+            counts[input.id] = byPoiType.get(input.dataset.poiType) || 0;
+        });
+
+        Object.entries(counts).forEach(([checkboxId, count]) => this.setFilterCount(checkboxId, count));
+    }
+
+    /**
+     * Set (creating if needed) the faded, right-aligned count in a filter checkbox's row
+     * @private
+     * @param {string} checkboxId
+     * @param {number} count
+     */
+    setFilterCount(checkboxId, count) {
+        const row = document.getElementById(checkboxId)?.closest('.toggle-item');
+        if (!row) {
+            return;
+        }
+        let countEl = row.querySelector('.filter-count');
+        if (!countEl) {
+            countEl = document.createElement('span');
+            countEl.className = 'filter-count';
+            row.appendChild(countEl);
+        }
+        countEl.textContent = count.toLocaleString();
     }
 
     /**

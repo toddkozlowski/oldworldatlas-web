@@ -8,7 +8,6 @@ class POIDataManager {
         this.filteredFeatures = [];
         this.poiMap = new Map(); // For quick lookup by name
         this.enabledTypes = new Set();
-        this.publishedCanonOnly = false;
     }
 
     /**
@@ -56,7 +55,7 @@ class POIDataManager {
             return false;
         }
 
-        if (this.publishedCanonOnly && !isCanonSource(feature.properties?.source)) {
+        if (!passesLocationFilters(feature.properties)) {
             return false;
         }
 
@@ -120,14 +119,10 @@ class POIDataManager {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.filterAndIndexPOIs();
-        }
+    applyLocationFilters() {
+        this.filterAndIndexPOIs();
     }
 
     /**

@@ -114,6 +114,37 @@ function isCanonSource(source) {
     return typeof source === 'string' && source.trim() !== '' && !/unofficial/i.test(source);
 }
 
+// Sidebar toggles that narrow every location layer (settlements, POIs, tribes) at once
+const LOCATION_FILTERS = {
+    canonOnly: false,      // "Published Canon Only"
+    wikiLinksOnly: false   // "Wiki Links Only"
+};
+
+/**
+ * Whether a feature has a wiki page link
+ * @param {object} props - GeoJSON feature properties
+ * @returns {boolean}
+ */
+function hasWikiLink(props) {
+    const url = props?.wiki?.url;
+    return typeof url === 'string' && url.trim() !== '';
+}
+
+/**
+ * Whether a feature passes the active LOCATION_FILTERS
+ * @param {object} props - GeoJSON feature properties
+ * @returns {boolean}
+ */
+function passesLocationFilters(props) {
+    if (LOCATION_FILTERS.canonOnly && !isCanonSource(props?.source)) {
+        return false;
+    }
+    if (LOCATION_FILTERS.wikiLinksOnly && !hasWikiLink(props)) {
+        return false;
+    }
+    return true;
+}
+
 /**
  * Search settlements by name (case-insensitive)
  * @param {array} settlements - Array of settlement objects

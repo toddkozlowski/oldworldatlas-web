@@ -7,7 +7,6 @@ class WoodElfSettlementDataManager {
         this.rawFeatures = [];
         this.filteredFeatures = [];
         this.settlementMap = new Map(); // For quick lookup by name
-        this.publishedCanonOnly = false;
     }
 
     /**
@@ -68,8 +67,8 @@ class WoodElfSettlementDataManager {
             return false;
         }
 
-        // Check Published Canon Only filter
-        if (this.publishedCanonOnly && !isCanonSource(feature.properties.source)) {
+        // Published Canon Only / Wiki Links Only
+        if (!passesLocationFilters(feature.properties)) {
             return false;
         }
 
@@ -77,14 +76,10 @@ class WoodElfSettlementDataManager {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.filterAndIndexSettlements();
-        }
+    applyLocationFilters() {
+        this.filterAndIndexSettlements();
     }
 
     /**

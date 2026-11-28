@@ -103,7 +103,6 @@ class TribeData {
     constructor() {
         this.rawFeatures = [];
         this.olFeatures = [];
-        this.publishedCanonOnly = false;
     }
 
     /**
@@ -136,7 +135,7 @@ class TribeData {
      */
     buildOLFeatures() {
         this.olFeatures = this.rawFeatures
-            .filter(feature => !this.publishedCanonOnly || isCanonSource(feature.properties.source))
+            .filter(feature => passesLocationFilters(feature.properties))
             .map(feature => {
                 const props = feature.properties;
                 const group = TRIBE_GROUPS[props.group];
@@ -158,14 +157,10 @@ class TribeData {
     }
 
     /**
-     * Set Published Canon Only filter state
-     * @param {boolean} enabled
+     * Re-apply the shared location filters (Published Canon Only, Wiki Links Only)
      */
-    setPublishedCanonOnly(enabled) {
-        if (this.publishedCanonOnly !== enabled) {
-            this.publishedCanonOnly = enabled;
-            this.buildOLFeatures();
-        }
+    applyLocationFilters() {
+        this.buildOLFeatures();
     }
 
     getGreenskinTribeFeatures() {
