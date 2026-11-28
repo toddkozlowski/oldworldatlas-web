@@ -543,6 +543,11 @@ function getSettlementDeclutterPriority(feature) {
         return 3;
     }
 
+    if (featureType === 'nehekhara') {
+        // Tomb Cities rank with Great Holds; other sites (monuments, idols) rank lowest
+        return feature.get('nehekharaType') === 'Tomb City' ? 3 : 1;
+    }
+
     const sizeCategory = parseInt(feature.get('sizeCategory'), 10);
     if (sizeCategory >= 6) return 6;
     if (sizeCategory === 5) return 5;
@@ -550,6 +555,34 @@ function getSettlementDeclutterPriority(feature) {
     if (sizeCategory === 3) return 3;
     if (sizeCategory === 2) return 2;
     return 1;
+}
+
+/**
+ * Whether a POI is a generic object (e.g. 'Waystone', 'Cairn') listed by exact name
+ * under styles-config.json `genericPoi`. These are drawn as unlabelled icons only.
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @returns {boolean}
+ */
+function isGenericPOI(feature) {
+    const generic = STYLES_CONFIG && STYLES_CONFIG.genericPoi;
+    return !!(generic && Object.prototype.hasOwnProperty.call(generic, feature.get('name')));
+}
+
+/**
+ * Resolve a POI's style config: poi.default, then its type's overrides, then
+ * its `genericPoi` entry if it is a generic object
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @returns {{config: object, styleKey: string}} styleKey is unique per resolved config, for style caching
+ */
+function getPOIStyleConfig(feature) {
+    const poiType = feature.get('type');
+    const typeOverrides = STYLES_CONFIG.poi[poiType];
+    const config = typeOverrides ? { ...STYLES_CONFIG.poi.default, ...typeOverrides } : STYLES_CONFIG.poi.default;
+    if (isGenericPOI(feature)) {
+        const name = feature.get('name');
+        return { config: { ...config, ...STYLES_CONFIG.genericPoi[name] }, styleKey: `generic_${name}` };
+    }
+    return { config, styleKey: poiType };
 }
 
 /**
@@ -564,9 +597,14 @@ function createPOIStyle(feature, currentResolution) {
         return null;
     }
     
+    // Generic objects (waystones, cairns) get no label and no declutter slot; their
+    // icons are drawn by the always-visible POI marker layer, which also handles clicks
+    if (isGenericPOI(feature)) {
+        return null;
+    }
+
     const poiType = feature.get('type');
-    const typeOverrides = STYLES_CONFIG.poi[poiType];
-    const config = typeOverrides ? { ...STYLES_CONFIG.poi.default, ...typeOverrides } : STYLES_CONFIG.poi.default;
+    const { config } = getPOIStyleConfig(feature);
     const isPeak = poiType === 'Mountain Peak';
 
     // Early exit for performance - don't even check visibility if way out of range
@@ -678,9 +716,7 @@ function createPOIMarkerOnlyStyle(feature, currentResolution) {
         return null;
     }
 
-    const poiType = feature.get('type');
-    const typeOverrides = STYLES_CONFIG.poi[poiType];
-    const config = typeOverrides ? { ...STYLES_CONFIG.poi.default, ...typeOverrides } : STYLES_CONFIG.poi.default;
+    const { config, styleKey } = getPOIStyleConfig(feature);
 
     // POIs without a dedicated icon are drawn (and decluttered) by the combined label layer only
     if (!config.icon) {
@@ -712,7 +748,7 @@ function createPOIMarkerOnlyStyle(feature, currentResolution) {
             })
         });
     } else {
-        const imageCacheKey = `poi_marker_${poiType}_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
+        const imageCacheKey = `poi_marker_${styleKey}_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
         imageStyle = getCachedStyle(STYLE_CACHE.poi, imageCacheKey, () => {
             if (configUsesIcon(config)) {
                 const iconHeight = getInterpolatedIconSize(config, currentResolution);
@@ -1110,19 +1146,15 @@ function createDwarfSettlementStyle(feature, currentResolution) {
 }
 
 /**
- * Create an OpenLayers Style object for a wood elf settlement
+ * Create an OpenLayers Style object (marker/icon + label) for a settlement drawn
+ * from a single style config, as used by wood elf and Nehekhara settlements
  * @param {OL.Feature} feature - OpenLayers feature
  * @param {number} currentResolution - Current map resolution
+ * @param {object} config - Style config entry
+ * @param {string} cacheKeyPrefix - Style cache key prefix, unique per config
  * @returns {OL.style.Style}
  */
-function createWoodElfSettlementStyle(feature, currentResolution) {
-    if (!STYLES_CONFIG) {
-        console.warn('Styles configuration not loaded yet');
-        return null;
-    }
-
-    const config = STYLES_CONFIG.woodElfSettlements['default'];
-
+function createConfiguredSettlementStyle(feature, currentResolution, config, cacheKeyPrefix) {
     if (!config) {
         return null;
     }
@@ -1159,7 +1191,7 @@ function createWoodElfSettlementStyle(feature, currentResolution) {
                 })
             });
         } else {
-            const imageCacheKey = `woodelf_img_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
+            const imageCacheKey = `${cacheKeyPrefix}_img_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
             imageStyle = getCachedStyle(STYLE_CACHE.settlements, imageCacheKey, () => {
                 if (configUsesIcon(config)) {
                     const iconHeight = getInterpolatedIconSize(config, currentResolution);
@@ -1201,6 +1233,47 @@ function createWoodElfSettlementStyle(feature, currentResolution) {
 }
 
 /**
+ * Create an OpenLayers Style object for a wood elf settlement
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @param {number} currentResolution - Current map resolution
+ * @returns {OL.style.Style}
+ */
+function createWoodElfSettlementStyle(feature, currentResolution) {
+    if (!STYLES_CONFIG) {
+        console.warn('Styles configuration not loaded yet');
+        return null;
+    }
+    return createConfiguredSettlementStyle(feature, currentResolution, STYLES_CONFIG.woodElfSettlements['default'], 'woodelf');
+}
+
+/**
+ * Get the style config for a Nehekhara settlement: its type's entry (e.g. 'Tomb City'), else 'default'
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @returns {{config: object, cacheKeyPrefix: string}}
+ */
+function getNehekharaSettlementConfig(feature) {
+    const configs = STYLES_CONFIG.nehekharaSettlements || {};
+    const type = feature.get('nehekharaType');
+    const key = type && configs[type] ? type : 'default';
+    return { config: configs[key], cacheKeyPrefix: `nehekhara_${key}` };
+}
+
+/**
+ * Create an OpenLayers Style object for a Nehekhara settlement
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @param {number} currentResolution - Current map resolution
+ * @returns {OL.style.Style}
+ */
+function createNehekharaSettlementStyle(feature, currentResolution) {
+    if (!STYLES_CONFIG) {
+        console.warn('Styles configuration not loaded yet');
+        return null;
+    }
+    const { config, cacheKeyPrefix } = getNehekharaSettlementConfig(feature);
+    return createConfiguredSettlementStyle(feature, currentResolution, config, cacheKeyPrefix);
+}
+
+/**
  * Create label style for any settlement feature in the combined settlement layer.
  * Routes to the appropriate settlement style function by feature type.
  * @param {OL.Feature} feature - OpenLayers feature
@@ -1226,23 +1299,24 @@ function createUnifiedSettlementStyle(feature, currentResolution) {
         return createWoodElfSettlementStyle(feature, currentResolution);
     }
 
+    if (featureType === 'nehekhara') {
+        return createNehekharaSettlementStyle(feature, currentResolution);
+    }
+
     return createSettlementStyle(feature, currentResolution);
 }
 
 /**
- * Create an OpenLayers Style object for a wood elf settlement marker only (no label)
- * Used for the always-visible marker layer underneath the decluttered label layer
+ * Create an OpenLayers Style object for a settlement marker only (no label), drawn
+ * from a single style config. Used for the always-visible marker layers underneath
+ * the decluttered label layer (wood elf and Nehekhara settlements)
  * @param {OL.Feature} feature - OpenLayers feature
  * @param {number} currentResolution - Current map resolution
+ * @param {object} config - Style config entry
+ * @param {string} cacheKeyPrefix - Style cache key prefix, unique per config
  * @returns {OL.style.Style}
  */
-function createWoodElfSettlementMarkerOnlyStyle(feature, currentResolution) {
-    if (!STYLES_CONFIG) {
-        return null;
-    }
-
-    const config = STYLES_CONFIG.woodElfSettlements['default'];
-
+function createConfiguredSettlementMarkerOnlyStyle(feature, currentResolution, config, cacheKeyPrefix) {
     if (!config) {
         return null;
     }
@@ -1272,7 +1346,7 @@ function createWoodElfSettlementMarkerOnlyStyle(feature, currentResolution) {
             })
         });
     } else {
-        const imageCacheKey = `woodelf_marker_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
+        const imageCacheKey = `${cacheKeyPrefix}_marker_${getVisualOptionsCacheSuffix()}_${currentResolution.toFixed(4)}`;
         imageStyle = getCachedStyle(STYLE_CACHE.settlements, imageCacheKey, () => {
             if (configUsesIcon(config)) {
                 const iconHeight = getInterpolatedIconSize(config, currentResolution);
@@ -1296,6 +1370,33 @@ function createWoodElfSettlementMarkerOnlyStyle(feature, currentResolution) {
         image: imageStyle,
         zIndex: isHighlighted ? 9999 : 0
     });
+}
+
+/**
+ * Create an OpenLayers Style object for a wood elf settlement marker only (no label)
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @param {number} currentResolution - Current map resolution
+ * @returns {OL.style.Style}
+ */
+function createWoodElfSettlementMarkerOnlyStyle(feature, currentResolution) {
+    if (!STYLES_CONFIG) {
+        return null;
+    }
+    return createConfiguredSettlementMarkerOnlyStyle(feature, currentResolution, STYLES_CONFIG.woodElfSettlements['default'], 'woodelf');
+}
+
+/**
+ * Create an OpenLayers Style object for a Nehekhara settlement marker only (no label)
+ * @param {OL.Feature} feature - OpenLayers feature
+ * @param {number} currentResolution - Current map resolution
+ * @returns {OL.style.Style}
+ */
+function createNehekharaSettlementMarkerOnlyStyle(feature, currentResolution) {
+    if (!STYLES_CONFIG) {
+        return null;
+    }
+    const { config, cacheKeyPrefix } = getNehekharaSettlementConfig(feature);
+    return createConfiguredSettlementMarkerOnlyStyle(feature, currentResolution, config, cacheKeyPrefix);
 }
 
 /**

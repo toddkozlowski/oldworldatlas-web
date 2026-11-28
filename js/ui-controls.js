@@ -35,9 +35,9 @@ class UIControls {
             { id: 'settlement-region-albion', value: 'albion', label: 'Albion', kind: 'human' },
             { id: 'settlement-region-araby', value: 'araby', label: 'Araby', kind: 'human' },
             { id: 'settlement-region-dawi-zharr', value: 'dawi-zharr', label: 'Dawi-Zharr', kind: 'human' },
-            { id: 'settlement-region-nehekhara', value: 'nehekhara', label: 'Nehekhara', kind: 'human' },
             { id: 'settlement-region-karaz-ankor', value: 'karaz-ankor', label: 'The Karaz-Ankor', kind: 'dwarf' },
-            { id: 'settlement-region-wood-elf-realms', value: 'wood-elf-realms', label: 'Wood Elf Realms', kind: 'woodelf' }
+            { id: 'settlement-region-wood-elf-realms', value: 'wood-elf-realms', label: 'Wood Elf Realms', kind: 'woodelf' },
+            { id: 'settlement-region-nehekhara', value: 'nehekhara', label: 'Nehekhara', kind: 'nehekhara' }
         ];
     }
 
@@ -207,6 +207,7 @@ class UIControls {
 
         const karazEnabled = !!document.getElementById('settlement-region-karaz-ankor')?.checked;
         const woodElfEnabled = !!document.getElementById('settlement-region-wood-elf-realms')?.checked;
+        const nehekharaEnabled = !!document.getElementById('settlement-region-nehekhara')?.checked;
 
         settlementData.setEnabledSizeCategories(parentEnabled ? selectedSizes : []);
         settlementData.setEnabledRegions(parentEnabled ? selectedHumanRegions : []);
@@ -249,6 +250,21 @@ class UIControls {
             const source = woodElfMarkerLayer.getSource();
             source.clear();
             source.addFeatures(woodElfFeatures);
+        }
+
+        // Nehekhara has no size categories, so (like dwarf holds) only its region toggle applies
+        const nehekharaFeatures = parentEnabled && nehekharaEnabled ? nehekharaSettlementData.getOLFeatures() : [];
+        const nehekharaSource = mapManager.getNehekharaSettlementSource();
+        const nehekharaMarkerLayer = mapManager.getNehekharaSettlementMarkersOnlyLayer();
+        if (nehekharaSource) {
+            nehekharaSource.clear();
+            nehekharaSource.addFeatures(nehekharaFeatures);
+        }
+        if (nehekharaMarkerLayer) {
+            const source = nehekharaMarkerLayer.getSource();
+            source.clear();
+            source.addFeatures(nehekharaFeatures);
+            nehekharaMarkerLayer.setVisible(parentEnabled);
         }
 
         const humanLayer = mapManager.getSettlementLayer();
@@ -456,6 +472,7 @@ class UIControls {
             settlementData.setPublishedCanonOnly(enabled);
             dwarfSettlementData.setPublishedCanonOnly(enabled);
             woodElfSettlementData.setPublishedCanonOnly(enabled);
+            nehekharaSettlementData.setPublishedCanonOnly(enabled);
             poiData.setPublishedCanonOnly(enabled);
             tribeData.setPublishedCanonOnly(enabled);
 
@@ -772,6 +789,25 @@ class UIControls {
 
             html += '</div>';
             
+            this.popupElement.innerHTML = html;
+            this.popupOverlay.setPosition(coordinate);
+            this.popupElement.style.display = 'block';
+            return;
+        }
+
+        // Handle Nehekhara settlement features: type instead of size, and no population
+        if (featureType === 'nehekhara') {
+            const nehekharaType = feature.get('nehekharaType');
+            const subtitle = nehekharaType ? `${nehekharaType} — Nehekhara` : 'Nehekhara';
+            let html = `<div class="settlement-popup">
+                <div class="settlement-popup-header">
+                    <h2 class="settlement-popup-title">${this.escapeHtml(name)}</h2>
+                    <p class="settlement-popup-subtitle">${this.escapeHtml(subtitle)}</p>
+                </div>`;
+            html += this.buildWikiHtml(feature);
+            html += this.buildSourceHtml(feature.get('source'));
+            html += '</div>';
+
             this.popupElement.innerHTML = html;
             this.popupOverlay.setPosition(coordinate);
             this.popupElement.style.display = 'block';

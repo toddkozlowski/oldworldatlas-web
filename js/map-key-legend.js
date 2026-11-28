@@ -99,16 +99,24 @@ function buildMapKeyLegend() {
     }
     sections.push(['Dwarf Holds', dwarfRows]);
 
+    // Nehekhara
+    const tombCityConfig = STYLES_CONFIG.nehekharaSettlements && STYLES_CONFIG.nehekharaSettlements['Tomb City'];
+    if (tombCityConfig) {
+        sections.push(['Nehekhara', [{ label: 'Tomb City', swatch: mapKeySwatchForConfig(tombCityConfig, res) }]]);
+    }
+
     // POI icons
     const poiDefault = STYLES_CONFIG.poi.default;
     const castleConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Fortification'] };
     const chaosConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Chaos Shrine'] };
     const peakConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Mountain Peak'] };
     const monolithConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Ancient Monoliths'] };
+    const waystoneConfig = { ...monolithConfig, ...(STYLES_CONFIG.genericPoi || {})['Waystone'] };
     const poiRows = [
         { label: 'Fort / Castle', swatch: mapKeySwatchForConfig(castleConfig, res) },
         { label: 'Chaos Shrine', swatch: mapKeySwatchForConfig(chaosConfig, res) },
         { label: 'Ancient Monoliths', swatch: mapKeySwatchForConfig(monolithConfig, res) },
+        { label: 'Waystone', swatch: mapKeySwatchForConfig(waystoneConfig, res) },
         {
             label: 'Peak',
             swatch: mapKeyTriangleSwatch(getInterpolatedRadius(peakConfig, res), peakConfig.color, peakConfig.strokeColor, peakConfig.strokeWidth),

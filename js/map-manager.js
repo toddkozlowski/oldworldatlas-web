@@ -21,6 +21,9 @@ class MapManager {
         this.woodElfSettlementSource = null;
         this.woodElfSettlementMarkersOnlyLayer = null;  // Wood Elf marker-only layer
         this.woodElfSettlementMarkersOnlySource = null;
+        this.nehekharaSettlementSource = null;  // Nehekhara settlements (labels drawn by the combined layer)
+        this.nehekharaSettlementMarkersOnlyLayer = null;  // Nehekhara marker-only layer
+        this.nehekharaSettlementMarkersOnlySource = null;
         this.poiVectorLayer = null;
         this.poiSource = null;
         this.poiMarkersOnlyLayer = null;  // POI marker-only layer (no declutter)
@@ -98,6 +101,8 @@ class MapManager {
         this.dwarfSettlementMarkersOnlySource = new ol.source.Vector();  // Dwarf markers only
         this.woodElfSettlementSource = new ol.source.Vector();  // Wood Elf settlements
         this.woodElfSettlementMarkersOnlySource = new ol.source.Vector();  // Wood Elf markers only
+        this.nehekharaSettlementSource = new ol.source.Vector();  // Nehekhara settlements
+        this.nehekharaSettlementMarkersOnlySource = new ol.source.Vector();  // Nehekhara markers only
         this.poiSource = new ol.source.Vector();
         this.poiMarkersOnlySource = new ol.source.Vector();  // Markers only (no labels)
         this.provinceSource = new ol.source.Vector();
@@ -125,6 +130,7 @@ class MapManager {
                 this.createDwarfSettlementLayer(),              // Dwarf labels + markers
                 this.createWoodElfSettlementMarkersOnlyLayer(),  // Wood Elf markers only
                 this.createWoodElfSettlementLayer(),             // Wood Elf labels + markers
+                this.createNehekharaSettlementMarkersOnlyLayer(),  // Nehekhara markers only
                 this.createPOIMarkersOnlyLayer(),  // POI markers only, always visible
                 this.createPOILayer(),
                 this.createSkavendomLayer(),   // rat-mode-only invisible click targets
@@ -151,12 +157,13 @@ class MapManager {
         this.dwarfSettlementVectorLayer = this.map.getLayers().item(7);
         this.woodElfSettlementMarkersOnlyLayer = this.map.getLayers().item(8);
         this.woodElfSettlementVectorLayer = this.map.getLayers().item(9);
-        this.poiMarkersOnlyLayer = this.map.getLayers().item(10);
-        this.poiVectorLayer = this.map.getLayers().item(11);
-        this.skavendomVectorLayer = this.map.getLayers().item(12);
-        this.greenskinTribeVectorLayer = this.map.getLayers().item(13);
-        this.northmenTribeVectorLayer = this.map.getLayers().item(14);
-        this.arabyTribeVectorLayer = this.map.getLayers().item(15);
+        this.nehekharaSettlementMarkersOnlyLayer = this.map.getLayers().item(10);
+        this.poiMarkersOnlyLayer = this.map.getLayers().item(11);
+        this.poiVectorLayer = this.map.getLayers().item(12);
+        this.skavendomVectorLayer = this.map.getLayers().item(13);
+        this.greenskinTribeVectorLayer = this.map.getLayers().item(14);
+        this.northmenTribeVectorLayer = this.map.getLayers().item(15);
+        this.arabyTribeVectorLayer = this.map.getLayers().item(16);
 
         const desktopPOICheckbox = document.getElementById('poi-checkbox');
         const mobilePOICheckbox = document.getElementById('mobile-poi-checkbox');
@@ -332,6 +339,9 @@ class MapManager {
             if (featureType === 'woodelf') {
                 return 3;
             }
+            if (featureType === 'nehekhara') {
+                return feature.get('nehekharaType') === 'Tomb City' ? 3 : 1;
+            }
             if (featureType === 'poi') {
                 return 2.5;
             }
@@ -347,7 +357,7 @@ class MapManager {
 
         const getPopulationTieBreaker = (feature) => {
             const featureType = feature.get('featureType');
-            if (featureType === 'dwarf' || featureType === 'woodelf' || featureType === 'poi') {
+            if (featureType === 'dwarf' || featureType === 'woodelf' || featureType === 'nehekhara' || featureType === 'poi') {
                 return 0;
             }
             return Number(feature.get('population')) || 0;
@@ -444,6 +454,22 @@ class MapManager {
             updateWhileInteracting: false,
             renderBuffer: 100,
             style: (feature) => createWoodElfSettlementMarkerOnlyStyle(feature, this.map.getView().getResolution())
+        });
+    }
+
+    /**
+     * Create Nehekhara settlement marker-only layer
+     * @private
+     * @returns {ol.layer.Vector}
+     */
+    createNehekharaSettlementMarkersOnlyLayer() {
+        return new ol.layer.Vector({
+            title: 'Nehekhara Settlement Markers',
+            source: this.nehekharaSettlementMarkersOnlySource,
+            updateWhileAnimating: false,
+            updateWhileInteracting: false,
+            renderBuffer: 100,
+            style: (feature) => createNehekharaSettlementMarkerOnlyStyle(feature, this.map.getView().getResolution())
         });
     }
 
@@ -629,7 +655,18 @@ class MapManager {
     }
 
     /**
-     * Rebuild combined settlement label source from human, dwarf, and wood elf sources
+     * Add features to the Nehekhara settlement source
+     * @param {array} features - Array of ol.Feature objects
+     */
+    addNehekharaSettlementFeatures(features) {
+        this.nehekharaSettlementSource.addFeatures(features);
+        // Also add to marker-only layer for always-visible markers
+        this.nehekharaSettlementMarkersOnlySource.addFeatures(features);
+        this.refreshCombinedSettlementLabels();
+    }
+
+    /**
+     * Rebuild combined settlement label source from human, dwarf, wood elf, Nehekhara and POI sources
      */
     refreshCombinedSettlementLabels() {
         if (!this.allSettlementLabelsSource) {
@@ -642,6 +679,7 @@ class MapManager {
             ...this.settlementSource.getFeatures(),
             ...this.dwarfSettlementSource.getFeatures(),
             ...this.woodElfSettlementSource.getFeatures(),
+            ...this.nehekharaSettlementSource.getFeatures(),
             ...this.poiSource.getFeatures()
         ];
 
@@ -658,6 +696,9 @@ class MapManager {
             }
             if (featureType === 'woodelf') {
                 return 3;
+            }
+            if (featureType === 'nehekhara') {
+                return feature.get('nehekharaType') === 'Tomb City' ? 3 : 1;
             }
             if (featureType === 'poi') {
                 return 2.5;
@@ -727,6 +768,8 @@ class MapManager {
         this.dwarfSettlementMarkersOnlySource.changed();
         this.woodElfSettlementSource.changed();
         this.woodElfSettlementMarkersOnlySource.changed();
+        this.nehekharaSettlementSource.changed();
+        this.nehekharaSettlementMarkersOnlySource.changed();
         this.poiSource.changed();
         this.poiMarkersOnlySource.changed();
         this.provinceSource.changed();
@@ -876,6 +919,22 @@ class MapManager {
      */
     getWoodElfSettlementMarkersOnlyLayer() {
         return this.woodElfSettlementMarkersOnlyLayer;
+    }
+
+    /**
+     * Get Nehekhara settlement source
+     * @returns {ol.source.Vector}
+     */
+    getNehekharaSettlementSource() {
+        return this.nehekharaSettlementSource;
+    }
+
+    /**
+     * Get Nehekhara settlement markers only layer
+     * @returns {ol.layer.Vector}
+     */
+    getNehekharaSettlementMarkersOnlyLayer() {
+        return this.nehekharaSettlementMarkersOnlyLayer;
     }
     
     /**

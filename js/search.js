@@ -99,10 +99,21 @@ class SearchManager {
             });
         }
 
+        // Nehekhara settlements
+        const nehekharaSettlementSource = mapManager.getNehekharaSettlementSource();
+        if (nehekharaSettlementSource) {
+            nehekharaSettlementSource.getFeatures().forEach(f => {
+                const type = f.get('nehekharaType');
+                push(f, f.get('name'), type ? `Nehekhara — ${type}` : 'Nehekhara', f.getGeometry().getCoordinates());
+            });
+        }
+
         // POIs
         const poiSource = mapManager.getPOISource();
         if (poiSource) {
             poiSource.getFeatures().forEach(f => {
+                // Generic objects (e.g. dozens of identical 'Waystone's) aren't individually searchable
+                if (isGenericPOI(f)) return;
                 const name = f.get('name');
                 push(f, name, `POI — ${f.get('type') || 'Point of Interest'}`, f.getGeometry().getCoordinates());
             });
@@ -272,6 +283,7 @@ class SearchManager {
         const dwarfSettlementMarkersLayer = mapManager.getDwarfSettlementMarkersOnlyLayer();
         const woodElfSettlementLayer = mapManager.getWoodElfSettlementLayer();
         const woodElfSettlementMarkersLayer = mapManager.getWoodElfSettlementMarkersOnlyLayer();
+        const nehekharaSettlementMarkersLayer = mapManager.getNehekharaSettlementMarkersOnlyLayer();
         const poiLayer = mapManager.getPOILayer();
         const poiMarkersLayer = mapManager.getPOIMarkersOnlyLayer();
 
@@ -281,6 +293,7 @@ class SearchManager {
         if (dwarfSettlementMarkersLayer) dwarfSettlementMarkersLayer.changed();
         if (woodElfSettlementLayer) woodElfSettlementLayer.changed();
         if (woodElfSettlementMarkersLayer) woodElfSettlementMarkersLayer.changed();
+        if (nehekharaSettlementMarkersLayer) nehekharaSettlementMarkersLayer.changed();
         if (poiLayer) poiLayer.changed();
         if (poiMarkersLayer) poiMarkersLayer.changed();
         
@@ -306,11 +319,13 @@ class SearchManager {
             // Refresh layers
             const settlementLayer = mapManager.getSettlementLayer();
             const settlementMarkersLayer = mapManager.getSettlementMarkersOnlyLayer();
+            const nehekharaSettlementMarkersLayer = mapManager.getNehekharaSettlementMarkersOnlyLayer();
             const poiLayer = mapManager.getPOILayer();
             const poiMarkersLayer = mapManager.getPOIMarkersOnlyLayer();
 
             if (settlementLayer) settlementLayer.changed();
             if (settlementMarkersLayer) settlementMarkersLayer.changed();
+            if (nehekharaSettlementMarkersLayer) nehekharaSettlementMarkersLayer.changed();
             if (poiLayer) poiLayer.changed();
             if (poiMarkersLayer) poiMarkersLayer.changed();
 

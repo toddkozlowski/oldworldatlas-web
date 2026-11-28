@@ -25,7 +25,6 @@ async function initializeApp() {
             'data/settlements_empire.geojson',
             'data/settlements_estalia.geojson',
             'data/settlements_kislev.geojson',
-            'data/settlements_nehekhara.geojson',
             'data/settlements_norsca.geojson',
             'data/settlements_tilea.geojson',
             'data/settlements_westerland.geojson',
@@ -51,6 +50,11 @@ async function initializeApp() {
         // Add wood elf settlements to map
         const olWoodElfFeatures = woodElfSettlementData.getOLFeatures();
         mapManager.addWoodElfSettlementFeatures(olWoodElfFeatures);
+
+        // Load Nehekhara settlements (shown by type with icons, like dwarf holds)
+        const nehekharaFeatures = await nehekharaSettlementData.loadNehekharaSettlements('data/settlements_nehekhara.geojson');
+        console.log(`Loaded ${nehekharaFeatures.length} Nehekhara settlements`);
+        mapManager.addNehekharaSettlementFeatures(nehekharaSettlementData.getOLFeatures());
 
         // Load POI data
         const poiFeatures = await poiData.loadPOIs('data/points_of_interest.geojson');

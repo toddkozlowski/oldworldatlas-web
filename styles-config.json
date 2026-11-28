@@ -348,6 +348,66 @@
       "iconMaxZoom": 0.00005
     }
   },
+  "nehekharaSettlements": {
+    "Tomb City": {
+      "label": "Tomb City",
+      "color": "rgba(176, 138, 58, 1)",
+      "strokeColor": "rgba(255, 255, 255, 1)",
+      "strokeWidth": 1.5,
+      "zIndex": 4,
+      "textFont": "Arial, sans-serif",
+      "textFillColor": "#7A5C12",
+      "textStrokeColor": "#fff",
+      "textStrokeWidth": 4,
+      "textOffsetY": -12,
+      "enableDecluttering": true,
+      "minFontSize": 9,
+      "maxFontSize": 16,
+      "minFontZoom": 0.03,
+      "maxFontZoom": 0.0005,
+      "minZoomLevel": 0.03,
+      "maxZoomLevel": 0.00001,
+      "marker": {
+        "type": "circle",
+        "minRadius": 2,
+        "maxRadius": 6,
+        "minRadiusZoom": 0.05,
+        "maxRadiusZoom": 0.0005
+      },
+      "icon": "images/icons/tomb_city.png",
+      "iconHeight": 220,
+      "iconMinSize": 8,
+      "iconMaxSize": 36,
+      "iconMinZoom": 0.005,
+      "iconMaxZoom": 0.00005
+    },
+    "default": {
+      "label": "Nehekharan Site",
+      "color": "rgba(176, 138, 58, 1)",
+      "strokeColor": "rgba(255, 255, 255, 1)",
+      "strokeWidth": 1,
+      "zIndex": 2,
+      "textFont": "Arial, sans-serif",
+      "textFillColor": "#7A5C12",
+      "textStrokeColor": "#fff",
+      "textStrokeWidth": 3,
+      "textOffsetY": -12,
+      "enableDecluttering": true,
+      "minFontSize": 6,
+      "maxFontSize": 12,
+      "minFontZoom": 0.01,
+      "maxFontZoom": 0.0005,
+      "minZoomLevel": 0.01,
+      "maxZoomLevel": 0.00001,
+      "marker": {
+        "type": "circle",
+        "minRadius": 2,
+        "maxRadius": 4,
+        "minRadiusZoom": 0.01,
+        "maxRadiusZoom": 0.0005
+      }
+    }
+  },
   "poi": {
     "default": {
       "color": "rgba(148, 0, 211, 0.7)",
@@ -409,6 +469,20 @@
       "iconMaxSize": 26,
       "iconMinZoom": 0.005,
       "iconMaxZoom": 0.00005
+    }
+  },
+  "genericPoi": {
+    "Waystone": {
+      "icon": "images/icons/waystone.png",
+      "iconHeight": 146
+    },
+    "Cairn": {
+      "icon": "images/icons/ancient_monoliths.png",
+      "iconHeight": 216
+    },
+    "Cairns": {
+      "icon": "images/icons/ancient_monoliths.png",
+      "iconHeight": 216
     }
   },
   "provinces": {

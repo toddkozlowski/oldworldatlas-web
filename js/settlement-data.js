@@ -15,8 +15,7 @@ const SETTLEMENT_REGION_KEYS = {
     'Albion': 'albion',
     'Westerland': 'albion',
     'Araby': 'araby',
-    'Dawi-Zharr': 'dawi-zharr',
-    'Nehekhara': 'nehekhara'
+    'Dawi-Zharr': 'dawi-zharr'
 };
 
 class SettlementDataManager {
@@ -36,8 +35,7 @@ class SettlementDataManager {
             'border-princes',
             'albion',
             'araby',
-            'dawi-zharr',
-            'nehekhara'
+            'dawi-zharr'
         ]);
     }
 
