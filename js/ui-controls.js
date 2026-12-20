@@ -56,6 +56,7 @@ class UIControls {
         this.initializeNorthmenTribeToggle();
         this.initializeArabyTribeToggle();
         this.initializeWaterToggle();
+        this.initializeRiverToggle();
         this.initializeLocationFilterToggle('published-canon-only-checkbox', 'mobile-published-canon-only-checkbox', 'canonOnly');
         this.initializeLocationFilterToggle('wiki-links-only-checkbox', 'mobile-wiki-links-only-checkbox', 'wikiLinksOnly');
         this.updateFilterCounts();
@@ -403,6 +404,20 @@ class UIControls {
     }
 
     /**
+     * Initialize rivers toggle checkbox
+     * @private
+     */
+    initializeRiverToggle() {
+        const cb = document.getElementById('rivers-checkbox');
+        if (cb) {
+            cb.addEventListener('change', (e) => {
+                const layer = mapManager.getRiverLayer();
+                if (layer) layer.setVisible(e.target.checked);
+            });
+        }
+    }
+
+    /**
      * Initialize water toggle checkbox
      * @private
      */
@@ -526,6 +541,7 @@ class UIControls {
         // Large geographic features are labelled more than once; count each name/type once
         const geoLabels = new Set(waterData.getWaterLabels().map(w => `${w.name}|${w.waterbodyType}`)).size;
         const settlementTotal = human.length + dwarf + woodElf + nehekhara;
+        const rivers = riverData.getOLFeatures().length;
 
         const counts = {
             'settlement-checkbox': settlementTotal,
@@ -541,7 +557,9 @@ class UIControls {
             'northmen-tribes-checkbox': tribesByGroup.get('Northmen') || 0,
             'araby-tribes-checkbox': tribesByGroup.get('Araby') || 0,
             'water-checkbox': geoLabels,
-            'mobile-water-checkbox': geoLabels
+            'mobile-water-checkbox': geoLabels,
+            'rivers-checkbox': rivers,
+            'mobile-rivers-checkbox': rivers
         };
         this.settlementSizeConfig.forEach(item => {
             counts[item.id] = bySize.get(item.value) || 0;
@@ -831,6 +849,9 @@ class UIControls {
     showSettlementPopup(feature, coordinate) {
         const name = feature.get('name');
         const featureType = feature.get('featureType');
+
+        // A river stays highlighted while its card is open
+        mapManager.setHighlightedRiver(featureType === 'river' ? feature : null);
         
         // Handle skavendom features
         if (featureType === 'skavendom') {
@@ -969,6 +990,19 @@ class UIControls {
             html += this.buildWikiHtml(feature);
             html += '</div>';
             this.popupElement.innerHTML = html;
+            this.popupOverlay.setPosition(coordinate);
+            this.popupElement.style.display = 'block';
+            return;
+        }
+
+        // Handle rivers
+        if (featureType === 'river') {
+            this.popupElement.innerHTML = `<div class="settlement-popup">
+                <div class="settlement-popup-header">
+                    <h2 class="settlement-popup-title">${this.escapeHtml(name)}</h2>
+                    <p class="settlement-popup-subtitle">River</p>
+                </div>
+            </div>`;
             this.popupOverlay.setPosition(coordinate);
             this.popupElement.style.display = 'block';
             return;
@@ -1121,6 +1155,7 @@ class UIControls {
      */
     hidePopup() {
         this.popupElement.style.display = 'none';
+        mapManager.setHighlightedRiver(null);
     }
 
     /**

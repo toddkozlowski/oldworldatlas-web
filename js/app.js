@@ -85,6 +85,11 @@ async function initializeApp() {
         const olWaterFeatures = waterData.getOLFeatures();
         mapManager.addWaterFeatures(olWaterFeatures);
 
+        // Load rivers (labels along their course; lines invisible but clickable)
+        const riverFeatures = await riverData.loadRivers('data/rivers.geojson');
+        mapManager.addRiverFeatures(riverFeatures);
+        console.log(`Loaded ${riverFeatures.length} rivers`);
+
         // Load skavendom settlement data (layer stays invisible until rat mode enabled)
         const skavendomResponse = await fetch('data/settlements_skavendom.geojson');
         const skavendomGeoJSON = await skavendomResponse.json();

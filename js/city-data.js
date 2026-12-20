@@ -67,7 +67,9 @@ const CITY_OVERLAYS_CONFIG = [
         id: 'ubersreik',
         name: 'Übersreik',
         image: 'cities/ubersreik/ubersreik.webp',
-        extent: [-0.3372440490651792, 49.24673860220528, -0.316426377174819, 49.26272315075471],
+        // Same size as derived above, but re-centred by hand on [-0.320, 49.256]
+        // rather than on the settlement's atlas coordinate
+        extent: [-0.3304088359451801, 49.24800772572529, -0.3095911640548199, 49.26399227427471],
         nativeResolution: 0.000006293129350169365,
     },
     {

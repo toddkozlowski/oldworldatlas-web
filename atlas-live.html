@@ -2135,6 +2135,12 @@
         </div>
         <div class="mobile-dropdown-item">
             <div class="toggle-item">
+                <input type="checkbox" id="mobile-rivers-checkbox" checked>
+                <label for="mobile-rivers-checkbox">Rivers</label>
+            </div>
+        </div>
+        <div class="mobile-dropdown-item">
+            <div class="toggle-item">
                 <input type="checkbox" id="mobile-published-canon-only-checkbox">
                 <label for="mobile-published-canon-only-checkbox">Published Canon Only</label>
             </div>
@@ -2326,6 +2332,10 @@
             <div class="toggle-item">
                 <input type="checkbox" id="water-checkbox" checked>
                 <label for="water-checkbox">Geographic Labels</label>
+            </div>
+            <div class="toggle-item">
+                <input type="checkbox" id="rivers-checkbox" checked>
+                <label for="rivers-checkbox">Rivers</label>
             </div>
             <div class="toggle-item">
                 <input type="checkbox" id="published-canon-only-checkbox">
@@ -2533,29 +2543,30 @@
     </div>
 
     <!-- Load scripts in order -->
-    <script src="js/utils.js?v=26"></script>
-    <script src="js/styling.js?v=26"></script>
-    <script src="js/map-key-legend.js?v=26"></script>
-    <script src="js/visual-options.js?v=26"></script>
-    <script src="js/search.js?v=26"></script>
-    <script src="js/settlement-data.js?v=26"></script>
-    <script src="js/dwarf-settlement-data.js?v=26"></script>
-    <script src="js/wood-elf-settlement-data.js?v=26"></script>
-    <script src="js/nehekhara-settlement-data.js?v=26"></script>
-    <script src="js/poi-data.js?v=26"></script>
-    <script src="js/province-data.js?v=26"></script>
-    <script src="js/water-data.js?v=26"></script>
-    <script src="js/grid-overlay.js?v=26"></script>
-    <script src="js/map-manager.js?v=26"></script>
-    <script src="js/city-data.js?v=26"></script>
-    <script src="js/measurement-tool.js?v=26"></script>
-    <script src="js/scale-control.js?v=26"></script>
-    <script src="js/ui-controls.js?v=26"></script>
-    <script src="js/about-modal.js?v=26"></script>
-    <script src="js/feedback-modal.js?v=26"></script>
-    <!-- <script src="js/new-user-popup.js?v=26"></script> -->
-    <script src="js/changelog-dropdown.js?v=26"></script>
-    <script src="js/app.js?v=26"></script>
+    <script src="js/utils.js?v=29"></script>
+    <script src="js/styling.js?v=29"></script>
+    <script src="js/map-key-legend.js?v=29"></script>
+    <script src="js/visual-options.js?v=29"></script>
+    <script src="js/search.js?v=29"></script>
+    <script src="js/settlement-data.js?v=29"></script>
+    <script src="js/dwarf-settlement-data.js?v=29"></script>
+    <script src="js/wood-elf-settlement-data.js?v=29"></script>
+    <script src="js/nehekhara-settlement-data.js?v=29"></script>
+    <script src="js/poi-data.js?v=29"></script>
+    <script src="js/province-data.js?v=29"></script>
+    <script src="js/water-data.js?v=29"></script>
+    <script src="js/river-data.js?v=29"></script>
+    <script src="js/grid-overlay.js?v=29"></script>
+    <script src="js/map-manager.js?v=29"></script>
+    <script src="js/city-data.js?v=29"></script>
+    <script src="js/measurement-tool.js?v=29"></script>
+    <script src="js/scale-control.js?v=29"></script>
+    <script src="js/ui-controls.js?v=29"></script>
+    <script src="js/about-modal.js?v=29"></script>
+    <script src="js/feedback-modal.js?v=29"></script>
+    <!-- <script src="js/new-user-popup.js?v=29"></script> -->
+    <script src="js/changelog-dropdown.js?v=29"></script>
+    <script src="js/app.js?v=29"></script>
 
     <!-- Test-only features (cache-busted on every load) -->
     <script>
@@ -2634,6 +2645,21 @@
                     
                     desktopWater.addEventListener('change', function() {
                         mobileWater.checked = this.checked;
+                    });
+                }
+
+                // Sync river checkboxes
+                const desktopRivers = document.getElementById('rivers-checkbox');
+                const mobileRivers = document.getElementById('mobile-rivers-checkbox');
+
+                if (mobileRivers && desktopRivers) {
+                    mobileRivers.addEventListener('change', function() {
+                        desktopRivers.checked = this.checked;
+                        desktopRivers.dispatchEvent(new Event('change'));
+                    });
+
+                    desktopRivers.addEventListener('change', function() {
+                        mobileRivers.checked = this.checked;
                     });
                 }
                 
@@ -3068,6 +3094,7 @@
                     karaz:    !!getCb('settlement-region-karaz-ankor')?.checked,
                     poi:    !!getCb('poi-checkbox')?.checked,
                     water:  !!getCb('water-checkbox')?.checked,
+                    rivers: !!getCb('rivers-checkbox')?.checked,
                     region: !!getCb('region-checkbox')?.checked
                 };
             }
@@ -3091,6 +3118,9 @@
 
                 var waterCb = getCb('water-checkbox');
                 if (waterCb) { waterCb.checked = false; waterCb.dispatchEvent(new Event('change')); }
+
+                var riversCb = getCb('rivers-checkbox');
+                if (riversCb) { riversCb.checked = false; riversCb.dispatchEvent(new Event('change')); }
 
                 var regionCb = getCb('region-checkbox');
                 if (regionCb) { regionCb.checked = false; regionCb.dispatchEvent(new Event('change')); }
@@ -3118,6 +3148,9 @@
 
                 var waterCb = getCb('water-checkbox');
                 if (waterCb) { waterCb.checked = s.water; waterCb.dispatchEvent(new Event('change')); }
+
+                var riversCb = getCb('rivers-checkbox');
+                if (riversCb) { riversCb.checked = s.rivers; riversCb.dispatchEvent(new Event('change')); }
 
                 var regionCb = getCb('region-checkbox');
                 if (regionCb) { regionCb.checked = s.region; regionCb.dispatchEvent(new Event('change')); }

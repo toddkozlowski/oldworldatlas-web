@@ -609,6 +609,33 @@
       "textStrokeWidth": 0
     }
   },
+  "rivers": {
+    "hitStrokeColor": "rgba(0, 0, 0, 0.01)",
+    "hitStrokeWidth": 8,
+    "textFont": "italic Arial, sans-serif",
+    "textFillColor": "#1f5fa8",
+    "textStrokeColor": "rgba(255, 255, 255, 0.9)",
+    "textStrokeWidth": 3,
+    "maxAngleDegrees": 30,
+    "detailResolution": 0.0005,
+    "labelSpacingPx": [800, 400],
+    "highlight": {
+      "color": "#1565c0",
+      "width": 4,
+      "casingColor": "rgba(255, 255, 255, 0.9)",
+      "casingWidth": 7,
+      "shadowColor": "rgba(0, 0, 0, 0.45)",
+      "shadowBlur": 6,
+      "shadowOffsetY": 2,
+      "labelColor": "#0d47a1"
+    },
+    "tiers": [
+      { "minMiles": 400, "labelMaxResolution": 0.015, "lineMaxResolution": null, "fontSize": [11, 18] },
+      { "minMiles": 150, "labelMaxResolution": 0.007, "lineMaxResolution": 0.03, "fontSize": [10, 16] },
+      { "minMiles": 50, "labelMaxResolution": 0.0035, "lineMaxResolution": 0.012, "fontSize": [9, 14] },
+      { "minMiles": 0, "labelMaxResolution": 0.0018, "lineMaxResolution": 0.006, "fontSize": [8, 13] }
+    ]
+  },
   "water": {
     "Ocean": {
       "minFontSize": 28,

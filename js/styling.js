@@ -14,7 +14,8 @@ const STYLE_CACHE = {
     settlements: new Map(),
     poi: new Map(),
     provinces: new Map(),
-    water: new Map()
+    water: new Map(),
+    rivers: new Map()
 };
 
 // Cache size limits to prevent memory issues
@@ -28,6 +29,7 @@ function clearStyleCaches() {
     STYLE_CACHE.poi.clear();
     STYLE_CACHE.provinces.clear();
     STYLE_CACHE.water.clear();
+    STYLE_CACHE.rivers.clear();
 }
 
 /**
@@ -197,16 +199,16 @@ function constructFontString(fontConfig, fontSize) {
     let fontWeight = 'normal';
     let fontFamily = fontConfig;
     
-    // Check for font-style keywords
-    if (parts[0] === 'italic' || parts[0] === 'oblique') {
-        fontStyle = parts[0];
-        parts.shift();
-    }
-    
-    // Check for font-weight keywords
-    if (parts.length > 0 && (parts[0] === 'bold' || parts[0] === 'bolder' || parts[0] === 'lighter' || /^[1-9]00$/.test(parts[0]))) {
-        fontWeight = parts[0];
-        parts.shift();
+    // Leading font-style / font-weight keywords, in either order (highlighted labels
+    // prefix 'bold ' to configs that may start with 'italic')
+    while (parts.length > 0) {
+        if (parts[0] === 'italic' || parts[0] === 'oblique') {
+            fontStyle = parts.shift();
+        } else if (parts[0] === 'bold' || parts[0] === 'bolder' || parts[0] === 'lighter' || /^[1-9]00$/.test(parts[0])) {
+            fontWeight = parts.shift();
+        } else {
+            break;
+        }
     }
     
     // Remaining parts are the font family
@@ -1043,6 +1045,163 @@ function createWaterStyle(feature, currentResolution) {
             stroke: buildTextStroke(getEffectiveTextStrokeColor(config), config.textStrokeWidth)
         })
     });
+}
+
+// Current view extent (set by MapManager before each frame) so off-screen river
+// label pieces aren't drawn - zoomed in, a long river has hundreds of them.
+let RIVER_VIEW_EXTENT = null;
+
+/**
+ * Record the view extent for the next frame's river labels
+ * @param {number[]} extent
+ */
+function setRiverViewExtent(extent) {
+    RIVER_VIEW_EXTENT = extent;
+}
+
+/**
+ * Create the styles for a river: an invisible line (so the river can still be
+ * clicked) plus labels running along its course.
+ *
+ * OpenLayers 7.0 has no Text `repeat` option, so to repeat labels along long
+ * rivers each river is cut, per half zoom step, into pieces about
+ * labelSpacingPx screen pixels long, and each piece is labelled at its middle
+ * ('line' placement keeps text upright; maxAngle/overflow skip tight bends and
+ * pieces too short for the name). The river layer is decluttered and sits below
+ * the other label layers, so settlement, region and POI labels win collisions.
+ * Prominence comes from the river's length tier (rivers.tiers in styles-config.json).
+ * @param {OL.Feature} feature - River feature (see RiverData)
+ * @param {number} currentResolution - Current map resolution
+ * @returns {OL.style.Style[]}
+ */
+function createRiverStyle(feature, currentResolution) {
+    if (!STYLES_CONFIG || !STYLES_CONFIG.rivers) {
+        return null;
+    }
+    const config = STYLES_CONFIG.rivers;
+    const tier = config.tiers[feature.get('riverTier')];
+    const styles = [];
+
+    // Invisible but hit-detectable line (a fully transparent stroke isn't clickable)
+    const lineMax = tier.lineMaxResolution === null ? Infinity : tier.lineMaxResolution;
+    if (currentResolution <= lineMax) {
+        styles.push(getCachedStyle(STYLE_CACHE.rivers, 'river_hit_line', () => new ol.style.Style({
+            stroke: new ol.style.Stroke({ color: config.hitStrokeColor, width: config.hitStrokeWidth })
+        })));
+    }
+
+    if (currentResolution > tier.labelMaxResolution) {
+        return styles;
+    }
+
+    const step = Math.round(Math.log2(currentResolution) * 2);
+    const stepResolution = Math.pow(2, step / 2);
+    // 0 where the tier's labels first appear, 1 at detailResolution (log scale)
+    const t = Math.min(1, Math.max(0,
+        Math.log(tier.labelMaxResolution / stepResolution) / Math.log(tier.labelMaxResolution / config.detailResolution)));
+    const fontSize = Math.round(tier.fontSize[0] + (tier.fontSize[1] - tier.fontSize[0]) * t);
+    const spacingPx = config.labelSpacingPx[0] + (config.labelSpacingPx[1] - config.labelSpacingPx[0]) * t;
+
+    // The selected river's labels are bold and darker, and placed first among river labels
+    const isHighlighted = feature.get('highlighted') === true;
+    const text = new ol.style.Text({
+        text: feature.get('name'),
+        placement: 'line',
+        maxAngle: (config.maxAngleDegrees * Math.PI) / 180,
+        overflow: false,
+        font: constructFontString(isHighlighted ? 'bold ' + config.textFont : config.textFont, fontSize),
+        fill: new ol.style.Fill({ color: isHighlighted ? config.highlight.labelColor : getEffectiveTextFillColor(config) }),
+        stroke: buildTextStroke(getEffectiveTextStrokeColor(config), config.textStrokeWidth)
+    });
+
+    for (const piece of getRiverLabelPieces(feature, step, spacingPx * stepResolution)) {
+        if (RIVER_VIEW_EXTENT) {
+            // Keep pieces within the view plus a margin of half its size (covers small
+            // pans, and more than the layer's render buffer)
+            const [minX, minY, maxX, maxY] = RIVER_VIEW_EXTENT;
+            const marginX = (maxX - minX) / 2;
+            const marginY = (maxY - minY) / 2;
+            const e = piece.extent;
+            if (e[2] < minX - marginX || e[0] > maxX + marginX || e[3] < minY - marginY || e[1] > maxY + marginY) {
+                continue;
+            }
+        }
+        styles.push(new ol.style.Style({ geometry: piece.geometry, text, zIndex: isHighlighted ? 9999 : 0 }));
+    }
+    return styles;
+}
+
+/**
+ * Style for the selected river's visible line (MapManager's river highlight layer,
+ * which adds a canvas drop shadow): a coloured line on a white casing.
+ * @returns {OL.style.Style[]}
+ */
+function createRiverHighlightStyle() {
+    if (!STYLES_CONFIG || !STYLES_CONFIG.rivers || !STYLES_CONFIG.rivers.highlight) {
+        return null;
+    }
+    const highlight = STYLES_CONFIG.rivers.highlight;
+    return getCachedStyle(STYLE_CACHE.rivers, 'river_highlight_line', () => [
+        new ol.style.Style({
+            stroke: new ol.style.Stroke({ color: highlight.casingColor, width: highlight.casingWidth, lineCap: 'round', lineJoin: 'round' })
+        }),
+        new ol.style.Style({
+            stroke: new ol.style.Stroke({ color: highlight.color, width: highlight.width, lineCap: 'round', lineJoin: 'round' })
+        })
+    ]);
+}
+
+/**
+ * A river's label pieces for a zoom step, cut once and cached on the feature
+ * @param {OL.Feature} feature - River feature
+ * @param {number} step - Half zoom step (round(log2(resolution) * 2))
+ * @param {number} pieceLength - Piece length in map units
+ * @returns {{geometry: ol.geom.LineString, extent: number[]}[]}
+ */
+function getRiverLabelPieces(feature, step, pieceLength) {
+    const cache = feature.get('labelPieces');
+    if (!cache.has(step)) {
+        const pieces = splitRiverLine(feature.getGeometry().getCoordinates(), pieceLength).map(coordinates => {
+            const geometry = new ol.geom.LineString(coordinates);
+            return { geometry, extent: geometry.getExtent() };
+        });
+        cache.set(step, pieces);
+    }
+    return cache.get(step);
+}
+
+/**
+ * Cut a line into consecutive pieces of (at most) pieceLength map units
+ * @param {number[][]} coordinates
+ * @param {number} pieceLength
+ * @returns {number[][][]}
+ */
+function splitRiverLine(coordinates, pieceLength) {
+    const pieces = [];
+    let current = [coordinates[0]];
+    let remaining = pieceLength;
+    for (let i = 1; i < coordinates.length; i++) {
+        let [x0, y0] = coordinates[i - 1];
+        const [x1, y1] = coordinates[i];
+        let segment = Math.hypot(x1 - x0, y1 - y0);
+        while (segment > remaining) {
+            const f = remaining / segment;
+            const cut = [x0 + (x1 - x0) * f, y0 + (y1 - y0) * f];
+            current.push(cut);
+            pieces.push(current);
+            current = [cut];
+            x0 = cut[0];
+            y0 = cut[1];
+            segment -= remaining;
+            remaining = pieceLength;
+        }
+        current.push(coordinates[i]);
+        remaining -= segment;
+    }
+    if (current.length > 1) {
+        pieces.push(current);
+    }
+    return pieces;
 }
 
 /**

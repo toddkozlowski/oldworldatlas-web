@@ -31,6 +31,11 @@ class MapManager {
         this.provinceVectorLayer = null;
         this.provinceSource = null;
         this.waterVectorLayer = null;
+        this.riverVectorLayer = null;  // River labels (lines invisible but clickable)
+        this.riverSource = null;
+        this.riverHighlightLayer = null;  // The selected river's visible line, with a drop shadow
+        this.riverHighlightSource = null;
+        this.highlightedRiver = null;
         this.waterSource = null;
         this.skavendomVectorLayer = null;
         this.skavendomSource = null;
@@ -107,6 +112,8 @@ class MapManager {
         this.poiMarkersOnlySource = new ol.source.Vector();  // Markers only (no labels)
         this.provinceSource = new ol.source.Vector();
         this.waterSource = new ol.source.Vector();
+        this.riverSource = new ol.source.Vector();
+        this.riverHighlightSource = new ol.source.Vector();
         this.greenskinTribeSource = new ol.source.Vector();
         this.northmenTribeSource = new ol.source.Vector();
         this.arabyTribeSource = new ol.source.Vector();
@@ -122,6 +129,8 @@ class MapManager {
                     ]
                 }),
                 this.createGridLayer(),                        // Grid overlay (above basemap, below everything else)
+                this.createRiverHighlightLayer(),              // Selected river's line, under its labels
+                this.createRiverLayer(),                       // River labels, below every other label layer
                 this.createProvinceLayer(),
                 this.createWaterLayer(),
                 this.createSettlementMarkersOnlyLayer(),  // Markers only, always visible
@@ -147,23 +156,29 @@ class MapManager {
 
         this.bindResolutionListener();
 
+        // River labels only draw pieces near the view; this fires before any layer
+        // builds its styles for the frame
+        this.map.on('precompose', (event) => setRiverViewExtent(event.frameState.extent));
+
         // Store references to layers for visibility control
         this.gridVectorLayer = this.map.getLayers().item(1);
-        this.provinceVectorLayer = this.map.getLayers().item(2);
-        this.waterVectorLayer = this.map.getLayers().item(3);
-        this.settlementMarkersOnlyLayer = this.map.getLayers().item(4);
-        this.settlementVectorLayer = this.map.getLayers().item(5);
-        this.dwarfSettlementMarkersOnlyLayer = this.map.getLayers().item(6);
-        this.dwarfSettlementVectorLayer = this.map.getLayers().item(7);
-        this.woodElfSettlementMarkersOnlyLayer = this.map.getLayers().item(8);
-        this.woodElfSettlementVectorLayer = this.map.getLayers().item(9);
-        this.nehekharaSettlementMarkersOnlyLayer = this.map.getLayers().item(10);
-        this.poiMarkersOnlyLayer = this.map.getLayers().item(11);
-        this.poiVectorLayer = this.map.getLayers().item(12);
-        this.skavendomVectorLayer = this.map.getLayers().item(13);
-        this.greenskinTribeVectorLayer = this.map.getLayers().item(14);
-        this.northmenTribeVectorLayer = this.map.getLayers().item(15);
-        this.arabyTribeVectorLayer = this.map.getLayers().item(16);
+        this.riverHighlightLayer = this.map.getLayers().item(2);
+        this.riverVectorLayer = this.map.getLayers().item(3);
+        this.provinceVectorLayer = this.map.getLayers().item(4);
+        this.waterVectorLayer = this.map.getLayers().item(5);
+        this.settlementMarkersOnlyLayer = this.map.getLayers().item(6);
+        this.settlementVectorLayer = this.map.getLayers().item(7);
+        this.dwarfSettlementMarkersOnlyLayer = this.map.getLayers().item(8);
+        this.dwarfSettlementVectorLayer = this.map.getLayers().item(9);
+        this.woodElfSettlementMarkersOnlyLayer = this.map.getLayers().item(10);
+        this.woodElfSettlementVectorLayer = this.map.getLayers().item(11);
+        this.nehekharaSettlementMarkersOnlyLayer = this.map.getLayers().item(12);
+        this.poiMarkersOnlyLayer = this.map.getLayers().item(13);
+        this.poiVectorLayer = this.map.getLayers().item(14);
+        this.skavendomVectorLayer = this.map.getLayers().item(15);
+        this.greenskinTribeVectorLayer = this.map.getLayers().item(16);
+        this.northmenTribeVectorLayer = this.map.getLayers().item(17);
+        this.arabyTribeVectorLayer = this.map.getLayers().item(18);
 
         const desktopPOICheckbox = document.getElementById('poi-checkbox');
         const mobilePOICheckbox = document.getElementById('mobile-poi-checkbox');
@@ -607,6 +622,72 @@ class MapManager {
     }
 
     /**
+     * Create the river layer: invisible (but clickable) lines with labels along
+     * their course. Decluttered, and below the other label layers so their
+     * labels take priority.
+     * @private
+     * @returns {ol.layer.Vector}
+     */
+    createRiverLayer() {
+        return new ol.layer.Vector({
+            title: 'Rivers',
+            source: this.riverSource,
+            declutter: true,
+            updateWhileAnimating: false,
+            updateWhileInteracting: false,
+            style: (feature, resolution) => createRiverStyle(feature, resolution)
+        });
+    }
+
+    /**
+     * Create the layer showing the selected river's line. A canvas drop shadow is
+     * set just for this layer's drawing (OpenLayers styles have no shadow option).
+     * It holds the same feature as the river layer, so clicking the line still
+     * selects that river.
+     * @private
+     * @returns {ol.layer.Vector}
+     */
+    createRiverHighlightLayer() {
+        const layer = new ol.layer.Vector({
+            title: 'River Highlight',
+            source: this.riverHighlightSource,
+            style: () => createRiverHighlightStyle()
+        });
+        layer.on('prerender', (event) => {
+            const highlight = STYLES_CONFIG && STYLES_CONFIG.rivers && STYLES_CONFIG.rivers.highlight;
+            const ctx = event.context;
+            const pixelRatio = event.frameState.pixelRatio;
+            ctx.save();
+            if (highlight) {
+                ctx.shadowColor = highlight.shadowColor;
+                ctx.shadowBlur = highlight.shadowBlur * pixelRatio;
+                ctx.shadowOffsetY = highlight.shadowOffsetY * pixelRatio;
+            }
+        });
+        layer.on('postrender', (event) => event.context.restore());
+        return layer;
+    }
+
+    /**
+     * Highlight a river (show its line, bold its labels), or clear the highlight
+     * @param {ol.Feature|null} feature - River feature, or null to clear
+     */
+    setHighlightedRiver(feature) {
+        if (this.highlightedRiver === feature) {
+            return;
+        }
+        if (this.highlightedRiver) {
+            this.highlightedRiver.set('highlighted', false);
+        }
+        this.highlightedRiver = feature || null;
+        this.riverHighlightSource.clear();
+        if (this.highlightedRiver) {
+            this.highlightedRiver.set('highlighted', true);
+            this.riverHighlightSource.addFeature(this.highlightedRiver);
+        }
+    }
+
+    /**
      * Create grid overlay vector layer
      * @private
      * @returns {ol.layer.Vector}
@@ -738,6 +819,14 @@ class MapManager {
     }
 
     /**
+     * Add features to the river layer
+     * @param {array} features - Array of ol.Feature objects
+     */
+    addRiverFeatures(features) {
+        this.riverSource.addFeatures(features);
+    }
+
+    /**
      * Add features to water layer
      * @param {array} features - Array of ol.Feature objects
      */
@@ -774,6 +863,7 @@ class MapManager {
         this.poiMarkersOnlySource.changed();
         this.provinceSource.changed();
         this.waterSource.changed();
+        this.riverSource.changed();
         this.greenskinTribeSource.changed();
         this.northmenTribeSource.changed();
         this.arabyTribeSource.changed();
@@ -865,6 +955,14 @@ class MapManager {
         return this.provinceVectorLayer;
     }
     
+    /**
+     * Get river layer
+     * @returns {ol.layer.Vector}
+     */
+    getRiverLayer() {
+        return this.riverVectorLayer;
+    }
+
     /**
      * Get water layer
      * @returns {ol.layer.Vector}
