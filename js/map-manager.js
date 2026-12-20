@@ -883,6 +883,16 @@ class MapManager {
      */
     zoomToFeature(feature, zoomLevel = 0.005) {
         const geometry = feature.getGeometry();
+        if (geometry.getType() !== 'Point') {
+            // Lines (rivers): fit the whole course on screen, but zoom in no further
+            // than zoomLevel, which also keeps even short rivers' labels showing
+            this.map.getView().fit(geometry.getExtent(), {
+                padding: [80, 80, 80, 80],
+                minResolution: zoomLevel,
+                duration: 1000
+            });
+            return;
+        }
         const coordinates = geometry.getCoordinates();
         this.map.getView().animate({
             center: coordinates,

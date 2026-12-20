@@ -38,6 +38,7 @@ class RiverData {
                         featureType: 'river'
                     });
                     feature.set('riverTier', this.getTierIndex(this.getLengthMiles(coordinates)), true);
+                    feature.set('midpoint', this.getMidpoint(coordinates), true);  // where search opens its card
                     feature.set('labelPieces', new Map(), true);  // label pieces per zoom step (styling.js)
                     return feature;
                 });
@@ -60,6 +61,27 @@ class RiverData {
             length += Math.hypot(coordinates[i][0] - coordinates[i - 1][0], coordinates[i][1] - coordinates[i - 1][1]);
         }
         return length * RIVER_MILES_PER_MAP_UNIT;
+    }
+
+    /**
+     * The point halfway along a line
+     * @param {number[][]} coordinates
+     * @returns {number[]}
+     */
+    getMidpoint(coordinates) {
+        const half = this.getLengthMiles(coordinates) / RIVER_MILES_PER_MAP_UNIT / 2;
+        let walked = 0;
+        for (let i = 1; i < coordinates.length; i++) {
+            const [x0, y0] = coordinates[i - 1];
+            const [x1, y1] = coordinates[i];
+            const segment = Math.hypot(x1 - x0, y1 - y0);
+            if (walked + segment >= half && segment > 0) {
+                const f = (half - walked) / segment;
+                return [x0 + (x1 - x0) * f, y0 + (y1 - y0) * f];
+            }
+            walked += segment;
+        }
+        return coordinates[coordinates.length - 1];
     }
 
     /**

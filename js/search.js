@@ -142,6 +142,14 @@ class SearchManager {
             });
         }
 
+        // Rivers (opened at their halfway point; selecting one highlights it like a click)
+        const riverLayer = mapManager.getRiverLayer();
+        if (riverLayer) {
+            riverLayer.getSource().getFeatures().forEach(f => {
+                push(f, f.get('name'), 'River', f.get('midpoint'));
+            });
+        }
+
         // Tribe labels
         [
             mapManager.getGreenskinTribeLayer(),
@@ -315,6 +323,10 @@ class SearchManager {
     clearSelection() {
         if (this.selectedFeature) {
             this.selectedFeature.set('highlighted', false);
+            // A searched river's line highlight belongs to MapManager; clear it too
+            if (this.selectedFeature.get('featureType') === 'river') {
+                mapManager.setHighlightedRiver(null);
+            }
             
             // Refresh layers
             const settlementLayer = mapManager.getSettlementLayer();
