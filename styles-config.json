@@ -469,6 +469,22 @@
       "iconMaxSize": 26,
       "iconMinZoom": 0.005,
       "iconMaxZoom": 0.00005
+    },
+    "Obelisk": {
+      "icon": "images/icons/obelisk.png",
+      "iconHeight": 435,
+      "iconMinSize": 8,
+      "iconMaxSize": 34,
+      "iconMinZoom": 0.005,
+      "iconMaxZoom": 0.00005
+    },
+    "Pyramid": {
+      "icon": "images/icons/pyramid.png",
+      "iconHeight": 294,
+      "iconMinSize": 12,
+      "iconMaxSize": 48,
+      "iconMinZoom": 0.005,
+      "iconMaxZoom": 0.00005
     }
   },
   "genericPoi": {

@@ -23612,6 +23612,92 @@
     },
     {
       "type": "Feature",
+      "id": "text1681",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.742513,
+          44.373495
+        ]
+      },
+      "properties": {
+        "id": "text1681",
+        "name": "Dakarheim",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Wissenland",
+        "estate": null,
+        "population": 69,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Wissenland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1683",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.467774,
+          42.996135
+        ]
+      },
+      "properties": {
+        "id": "text1683",
+        "name": "Salsburg",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Wissenland",
+        "estate": null,
+        "population": 481,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "White Dwarf 201",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Wissenland"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_8889",
       "geometry": {
         "type": "Point",
@@ -39137,6 +39223,92 @@
     },
     {
       "type": "Feature",
+      "id": "text1680",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.591879,
+          52.623414
+        ]
+      },
+      "properties": {
+        "id": "text1680",
+        "name": "Glunhof",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "estate": null,
+        "population": 212,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Orcs & Goblins (8th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Talabecland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1682",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615234,
+          52.244147
+        ]
+      },
+      "properties": {
+        "id": "text1682",
+        "name": "Geistheim",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "estate": null,
+        "population": 471,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "White Dwarf 250",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Talabecland"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_9229",
       "geometry": {
         "type": "Point",
@@ -43699,8 +43871,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.120501,
-          50.211582
+          10.116185,
+          50.201511
         ]
       },
       "properties": {
@@ -67401,16 +67573,16 @@
         "name": "Ausreik",
         "category": "settlement",
         "dataset": "empire",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Empire",
         "province": "Reikland",
         "estate": "Duchy of Drakenburg",
-        "population": 138,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 512,
+        "population_estimated": false,
+        "size_category": 2,
         "trade": null,
-        "source": null,
+        "source": "Citadel Journal 31",
         "tags": [],
         "notes": [],
         "history": {
@@ -71391,8 +71563,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.326835,
-          49.254731
+          -0.321622,
+          49.255621
         ]
       },
       "properties": {
@@ -80206,7 +80378,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.451176,
+          -0.453334,
           51.26264
         ]
       },
@@ -80421,7 +80593,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.463007,
+          -0.463727,
           51.310437
         ]
       },
@@ -85194,8 +85366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.326489,
-          53.479494
+          9.314261,
+          53.502512
         ]
       },
       "properties": {
@@ -90870,8 +91042,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.275889,
-          53.817561
+          8.285044,
+          53.820613
         ]
       },
       "properties": {
@@ -91085,8 +91257,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.796437,
-          52.747917
+          9.803631,
+          52.680302
         ]
       },
       "properties": {
@@ -91128,8 +91300,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.774101,
-          52.817645
+          9.798558,
+          52.748591
         ]
       },
       "properties": {
@@ -91300,8 +91472,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.908688,
-          53.530326
+          8.903653,
+          53.529607
         ]
       },
       "properties": {
@@ -102093,8 +102265,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.126551,
-          57.393085
+          4.209991,
+          57.383014
         ]
       },
       "properties": {
@@ -106393,8 +106565,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.821529,
-          56.872943
+          3.819371,
+          56.872224
         ]
       },
       "properties": {
@@ -108643,9 +108815,9 @@
         "region": "Empire",
         "province": "Ostland",
         "estate": null,
-        "population": 124,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 644,
+        "population_estimated": false,
+        "size_category": 2,
         "trade": null,
         "source": "White Dwarf 243",
         "tags": [],
@@ -108949,6 +109121,178 @@
         "size_category": 1,
         "trade": null,
         "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1675",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.977271,
+          55.03074
+        ]
+      },
+      "properties": {
+        "id": "text1675",
+        "name": "Eska",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 718,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer: End Times - Nagash",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1676",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.827655,
+          55.078212
+        ]
+      },
+      "properties": {
+        "id": "text1676",
+        "name": "Akkerheim",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 192,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer: End Times - Nagash",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1846",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.156151,
+          57.405168
+        ]
+      },
+      "properties": {
+        "id": "text1846",
+        "name": "Orlsheim",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 176,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Ostland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1849",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.733919,
+          57.254833
+        ]
+      },
+      "properties": {
+        "id": "text1849",
+        "name": "Lindhof",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Ostland",
+        "estate": null,
+        "population": 112,
+        "population_estimated": false,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Temple of Spite",
         "tags": [],
         "notes": [],
         "history": {
@@ -159044,6 +159388,49 @@
         "size_category": 2,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 3e: The Enemy Within",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Empire/Averland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1679",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.239262,
+          45.82218
+        ]
+      },
+      "properties": {
+        "id": "text1679",
+        "name": "Grolbech",
+        "category": "settlement",
+        "dataset": "empire",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Empire",
+        "province": "Averland",
+        "estate": null,
+        "population": 94,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer: End Times - Nagash",
         "tags": [],
         "notes": [],
         "history": {

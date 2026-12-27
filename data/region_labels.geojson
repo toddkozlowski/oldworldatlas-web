@@ -1895,6 +1895,36 @@
     },
     {
       "type": "Feature",
+      "id": "text3050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.414441,
+          19.975593
+        ]
+      },
+      "properties": {
+        "id": "text3050",
+        "name": "KUST",
+        "label": "KUST",
+        "category": "region",
+        "in_gazetteer": false,
+        "type": null,
+        "local_category": "Province",
+        "formal_title": null,
+        "part_of": null,
+        "population": null,
+        "svg_layer": "Provinces",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3002",
       "geometry": {
         "type": "Point",

@@ -1917,7 +1917,7 @@
         "notes": [],
         "names": {
           "de": "Der Silberpool",
-          "fr": "La Piscine D'Argent",
+          "fr": "La Piscine Argentée",
           "pl": "Srebrny Basen"
         },
         "wiki": {
@@ -4390,7 +4390,7 @@
       },
       "properties": {
         "id": "text81",
-        "name": "Everpeak",
+        "name": "Karag Grong (Mount Anvil)",
         "category": "poi",
         "dataset": null,
         "in_gazetteer": false,
@@ -7565,181 +7565,6 @@
     },
     {
       "type": "Feature",
-      "id": "text16992",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -11.000476,
-          25.404914
-        ]
-      },
-      "properties": {
-        "id": "text16992",
-        "name": "Monument of Qu'aph",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
-        "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text16994",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.042142,
-          27.748662
-        ]
-      },
-      "properties": {
-        "id": "text16994",
-        "name": "Obelisk of Ualatp",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
-        "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text16995",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.377154,
-          26.904991
-        ]
-      },
-      "properties": {
-        "id": "text16995",
-        "name": "Djaf's Column",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
-        "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text16996",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.576276,
-          25.851694
-        ]
-      },
-      "properties": {
-        "id": "text16996",
-        "name": "Obelisk of Phakth",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
-        "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text16997",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.78668,
-          25.044462
-        ]
-      },
-      "properties": {
-        "id": "text16997",
-        "name": "Sokth's Needle",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
-        "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text489",
       "geometry": {
         "type": "Point",
@@ -10575,6 +10400,41 @@
     },
     {
       "type": "Feature",
+      "id": "text1847",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.741003,
+          57.389777
+        ]
+      },
+      "properties": {
+        "id": "text1847",
+        "name": "Ruins of Haugrvik",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": "Empire",
+        "province": "Ostland",
+        "source": "Warhammer Fantasy Roleplay 4e: Temple of Spite",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text1380",
       "geometry": {
         "type": "Point",
@@ -11811,7 +11671,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Starter Set - Guide to Ubersreik",
         "notes": [],
         "names": {
-          "de": "Gesegnetes Kloster Saal",
+          "de": "Gesegnetes Saal-Kloster",
           "fr": "Monastère De Saal",
           "pl": "Błogosławiony Klasztor Saal"
         },
@@ -16555,7 +16415,7 @@
         "notes": [],
         "names": {
           "de": "Tempel Des Gesegneten Warrik",
-          "fr": "Temple De Warrik Le Bienheureux",
+          "fr": "Temple De Warrik Le Béni",
           "pl": "Świątynia Błogosławionego Warrika"
         },
         "wiki": {
@@ -18608,7 +18468,7 @@
           "Chapterhouse"
         ],
         "names": {
-          "de": "Kapitelhaus Des Ordens Von Aegis",
+          "de": "Kapitelhaus Des Ordens Der Aegis",
           "fr": "Chapitre De L'Ordre De L'Égide",
           "pl": "Kapituła Zakonu Egidy"
         },
@@ -19012,6 +18872,43 @@
           "de": "Kapitelhaus Des Ordens Des Tieres",
           "fr": "Chapitre De L'Ordre De La Bête",
           "pl": "Kapitularz Zakonu Bestii"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1845",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.085551,
+          57.403444
+        ]
+      },
+      "properties": {
+        "id": "text1845",
+        "name": "Monastery of Orlsheim",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Religious Site",
+        "svg_type": "Religious Site",
+        "region": "Empire",
+        "province": "Ostland",
+        "source": "Warhammer Fantasy Roleplay 4e: Temple of Spite",
+        "notes": [
+          "Sigmarite"
+        ],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -20044,7 +19941,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.60043,
+          6.600429,
           51.280951
         ]
       },
@@ -22665,7 +22562,7 @@
         "names": {
           "de": "Messingbehälter",
           "fr": "Garde En Laiton",
-          "pl": "Donżon Z Mosiądzu"
+          "pl": "Donżon Mosiężny"
         },
         "wiki": {
           "title": "Brass Keep",
@@ -23993,7 +23890,7 @@
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "notes": [],
         "names": {
-          "de": "Grasgar Castle",
+          "de": "Schloss Grasgar",
           "fr": "Château De Grasgar",
           "pl": "Zamek Grasgar"
         },
@@ -27865,8 +27762,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.815566,
-          42.334142
+          -5.935602,
+          42.389074
         ]
       },
       "properties": {
@@ -27883,7 +27780,7 @@
         "notes": [],
         "names": {
           "de": "Drachenfälle",
-          "fr": "Chutes Du Dragon",
+          "fr": "Les Chutes Du Dragon",
           "pl": "Wodospady Smoka"
         },
         "wiki": {
@@ -29145,7 +29042,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
         "notes": [],
         "names": {
-          "de": "Sudengard-Festung",
+          "de": "Sudengard Keep",
           "fr": "Donjon De Sudengard",
           "pl": "Twierdza Sudengard"
         },
@@ -33859,6 +33756,146 @@
     },
     {
       "type": "Feature",
+      "id": "text1677",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.132003,
+          54.84204
+        ]
+      },
+      "properties": {
+        "id": "text1677",
+        "name": "Castle Skarlan",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Ostland",
+        "source": "Warhammer: Nagash",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1848",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.23085,
+          57.450199
+        ]
+      },
+      "properties": {
+        "id": "text1848",
+        "name": "Wolfila's Watch",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": "Empire",
+        "province": "Ostland",
+        "source": "Warhammer Fantasy Roleplay 4e: Temple of Spite",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1663",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.96008,
+          52.515732
+        ]
+      },
+      "properties": {
+        "id": "text1663",
+        "name": "Château Aiguefolles",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1666",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.053667,
+          52.77208
+        ]
+      },
+      "properties": {
+        "id": "text1666",
+        "name": "The Mourning Chapel",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Fortification",
+        "svg_type": "Fortification",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "copy_text_15263",
       "geometry": {
         "type": "Point",
@@ -34178,8 +34215,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.134414,
-          51.267424
+          -0.136572,
+          51.268144
         ]
       },
       "properties": {
@@ -34370,7 +34407,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
         "notes": [],
         "names": {
-          "de": "Fell Und Stamm",
+          "de": "Fell Und Rüssel",
           "fr": "La Peau Et Le Tronc",
           "pl": "Skóra I Pień"
         },
@@ -44205,7 +44242,7 @@
         "source": "Warhammer Armies: Vampire Counts (8th Edition)",
         "notes": [],
         "names": {
-          "de": "Narrenruhe",
+          "de": "Fool'S Rest",
           "fr": "Le Repos Des Fous",
           "pl": "Spokój Głupca"
         },
@@ -53318,6 +53355,601 @@
           "de": "Tor Des Flüsterers",
           "fr": "Porte Des Chuchoteurs",
           "pl": "Brama Szeptów"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.559579,
+          10.187694
+        ]
+      },
+      "properties": {
+        "id": "text7167",
+        "name": "Monument of Basth",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.618718,
+          9.300122
+        ]
+      },
+      "properties": {
+        "id": "text7168",
+        "name": "Idol of Shapesh",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.154039,
+          12.588908
+        ]
+      },
+      "properties": {
+        "id": "text7171",
+        "name": "Obelisk of Geheb",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.666667,
+          15.172812
+        ]
+      },
+      "properties": {
+        "id": "text7172",
+        "name": "Idol of Ptra",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0,
+          18.620729
+        ]
+      },
+      "properties": {
+        "id": "text7173",
+        "name": "Khsar's Column",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.375,
+          22.079059
+        ]
+      },
+      "properties": {
+        "id": "text7174",
+        "name": "Sekhmet's Needle",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2950",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.465787,
+          8.288869
+        ]
+      },
+      "properties": {
+        "id": "text2950",
+        "name": "Monument of Tahoth",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2951",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.877245,
+          7.794078
+        ]
+      },
+      "properties": {
+        "id": "text2951",
+        "name": "Eye of Usirian",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2953",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.68011,
+          11.591095
+        ]
+      },
+      "properties": {
+        "id": "text2953",
+        "name": "Idol of Neru",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text8903",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.869883,
+          19.472391
+        ]
+      },
+      "properties": {
+        "id": "text8903",
+        "name": "Idol of Asaph",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16992",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.000476,
+          25.404914
+        ]
+      },
+      "properties": {
+        "id": "text16992",
+        "name": "Monument of Qu'aph",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16994",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.042142,
+          27.748662
+        ]
+      },
+      "properties": {
+        "id": "text16994",
+        "name": "Obelisk of Ualatp",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16995",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.377154,
+          26.904991
+        ]
+      },
+      "properties": {
+        "id": "text16995",
+        "name": "Djaf's Column",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16996",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.576276,
+          25.851694
+        ]
+      },
+      "properties": {
+        "id": "text16996",
+        "name": "Obelisk of Phakth",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16997",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.78668,
+          25.044462
+        ]
+      },
+      "properties": {
+        "id": "text16997",
+        "name": "Sokth's Needle",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Obelisk",
+        "svg_type": "Obelisk",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.899424,
+          19.289009
+        ]
+      },
+      "properties": {
+        "id": "text7164",
+        "name": "Great Pyramid of Settra",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.223642,
+          19.445178
+        ]
+      },
+      "properties": {
+        "id": "text7165",
+        "name": "Black Pyramid of Nagash",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,

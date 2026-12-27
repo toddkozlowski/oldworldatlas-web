@@ -17681,8 +17681,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.413021,
-          59.083108
+          7.407267,
+          59.075915
         ]
       },
       "properties": {
@@ -20321,6 +20321,49 @@
         "province": null,
         "estate": null,
         "population": 211,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Kislev"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1684",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.582927,
+          58.933696
+        ]
+      },
+      "properties": {
+        "id": "text1684",
+        "name": "Stravtrosgrad",
+        "category": "settlement",
+        "dataset": "kislev",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Kislev",
+        "province": null,
+        "estate": null,
+        "population": 177,
         "population_estimated": true,
         "size_category": 1,
         "trade": null,

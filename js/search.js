@@ -146,7 +146,7 @@ class SearchManager {
         const riverLayer = mapManager.getRiverLayer();
         if (riverLayer) {
             riverLayer.getSource().getFeatures().forEach(f => {
-                push(f, f.get('name'), 'River', f.get('midpoint'));
+                push(f, f.get('name'), f.get('riverType') || 'River', f.get('midpoint'));
             });
         }
 

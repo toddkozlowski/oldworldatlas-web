@@ -14936,8 +14936,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -10.887177,
-          21.268636
+          -11.338838,
+          8.685572
         ]
       },
       "properties": {
@@ -14954,7 +14954,7 @@
         "population_estimated": false,
         "size_category": 3,
         "trade": null,
-        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "source": "Fanatic Online 96 (Mordheim)",
         "tags": [],
         "notes": [],
         "history": {

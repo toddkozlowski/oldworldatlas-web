@@ -271,17 +271,17 @@
       },
       "properties": {
         "id": "text4678-9",
-        "name": "Glanzsee",
+        "name": "Steinsee",
         "category": "geographic_feature",
-        "in_gazetteer": true,
+        "in_gazetteer": false,
         "type": "Lake",
         "svg_type": "Lake",
         "source": null,
         "tags": [],
         "names": {
-          "de": "Glanzsee",
-          "fr": "Glanzsee",
-          "pl": "Glanzsee"
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -1765,6 +1765,198 @@
     },
     {
       "type": "Feature",
+      "id": "text1850",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.043855,
+          41.418334
+        ]
+      },
+      "properties": {
+        "id": "text1850",
+        "name": "Lago di Novalone",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.654125,
+          40.267385
+        ]
+      },
+      "properties": {
+        "id": "text1851",
+        "name": "Lago di Barbutti",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1852",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.103669,
+          40.289764
+        ]
+      },
+      "properties": {
+        "id": "text1852",
+        "name": "Lago del Mefino",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1853",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.622387,
+          41.353811
+        ]
+      },
+      "properties": {
+        "id": "text1853",
+        "name": "Lago Monticchio",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.566205,
+          37.666373
+        ]
+      },
+      "properties": {
+        "id": "text1854",
+        "name": "L'acqua Verde",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1855",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.172488,
+          37.207593
+        ]
+      },
+      "properties": {
+        "id": "text1855",
+        "name": "Lago d'Esmero",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lake",
+        "svg_type": "Lake",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3124",
       "geometry": {
         "type": "Point",
@@ -2117,6 +2309,38 @@
     },
     {
       "type": "Feature",
+      "id": "text1843",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.958907,
+          30.520837
+        ]
+      },
+      "properties": {
+        "id": "text1843",
+        "name": "Fallow Marsh",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Large Marsh",
+        "svg_type": "Large Marsh",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3128",
       "geometry": {
         "type": "Point",
@@ -2360,7 +2584,7 @@
         "tags": [],
         "names": {
           "de": "Grootscher-Sumpf",
-          "fr": "Marais De Grootscher",
+          "fr": "Grootscher Marsh",
           "pl": "Bagna Grootscher"
         },
         "wiki": {
@@ -3557,6 +3781,102 @@
     },
     {
       "type": "Feature",
+      "id": "text1833",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.674064,
+          34.702063
+        ]
+      },
+      "properties": {
+        "id": "text1833",
+        "name": "Seawatch Sound",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Sea",
+        "svg_type": "Minor Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1834",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.846697,
+          35.055961
+        ]
+      },
+      "properties": {
+        "id": "text1834",
+        "name": "Alberth's Cove",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Sea",
+        "svg_type": "Minor Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1839",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.265131,
+          32.435624
+        ]
+      },
+      "properties": {
+        "id": "text1839",
+        "name": "Echo Sound",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Sea",
+        "svg_type": "Minor Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3112",
       "geometry": {
         "type": "Point",
@@ -4153,7 +4473,7 @@
         "names": {
           "de": "Drachenmaul",
           "fr": "Guêpe Du Dragon",
-          "pl": "Smocza Papza"
+          "pl": "Papryka Smoka"
         },
         "wiki": {
           "title": "Dragon's Maw",
@@ -4759,7 +5079,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Golfo Di Miragliano",
+          "de": "Golf Von Miragliano",
           "fr": "Golfe De Miragliano",
           "pl": "Zatoka Miragliano"
         },
@@ -5509,6 +5829,166 @@
     },
     {
       "type": "Feature",
+      "id": "text1640",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.684371,
+          39.045252
+        ]
+      },
+      "properties": {
+        "id": "text1640",
+        "name": "Whitereach Bay",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Medium Sea",
+        "svg_type": "Medium Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1641",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.414963,
+          23.071459
+        ]
+      },
+      "properties": {
+        "id": "text1641",
+        "name": "Dragonette Cove",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Medium Sea",
+        "svg_type": "Medium Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1645",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.11697,
+          33.304969
+        ]
+      },
+      "properties": {
+        "id": "text1645",
+        "name": "Elrost Bay",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Medium Sea",
+        "svg_type": "Medium Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1646",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.485786,
+          35.315062
+        ]
+      },
+      "properties": {
+        "id": "text1646",
+        "name": "Elendro Mere",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Medium Sea",
+        "svg_type": "Medium Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1844",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.752318,
+          25.677556
+        ]
+      },
+      "properties": {
+        "id": "text1844",
+        "name": "Sea of Eataine",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Medium Sea",
+        "svg_type": "Medium Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3109",
       "geometry": {
         "type": "Point",
@@ -6117,6 +6597,70 @@
     },
     {
       "type": "Feature",
+      "id": "text1692",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.038504,
+          53.901923
+        ]
+      },
+      "properties": {
+        "id": "text1692",
+        "name": "Gulf of Naggarond",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Large Sea",
+        "svg_type": "Large Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1693",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.57564,
+          58.528501
+        ]
+      },
+      "properties": {
+        "id": "text1693",
+        "name": "Devdorer's Bay",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Large Sea",
+        "svg_type": "Large Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3062",
       "geometry": {
         "type": "Point",
@@ -6232,7 +6776,7 @@
         "tags": [],
         "names": {
           "de": "Golf Von Medes",
-          "fr": "Golfe Des Médies",
+          "fr": "Golfe Des Médis",
           "pl": "Zatoka Medyjska"
         },
         "wiki": {
@@ -6336,6 +6880,38 @@
           "url": "https://warhammerfantasy.fandom.com/wiki/Sea_of_Chaos",
           "description": "The Sea of Chaos is a Chaos -corrupted and near-frozen sea that forms a natural barrier between the northern peninsula of Norsca and the Chaos Wastes. It consists of the western region of the ocean adjacent to the Frozen Sea, which occupies the waters off Norsca's eastern coast. There are many reasons not to make the journey to the lands of the Norscans.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/14/Sea_of_Chaos_Map.png/revision/latest?cb=20180610232716"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1694",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.253064,
+          3.662868
+        ]
+      },
+      "properties": {
+        "id": "text1694",
+        "name": "Sea of Serpents",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Major Sea",
+        "svg_type": "Major Sea",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
         }
       }
     },
@@ -7321,7 +7897,7 @@
         "names": {
           "de": "Shard Woods",
           "fr": "Bois De Shard",
-          "pl": "Shard Woods"
+          "pl": "Lasy Odłamkowe"
         },
         "wiki": {
           "title": null,
@@ -7863,7 +8439,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Askreved Forest",
+          "de": "Askreved-Wald",
           "fr": "Forêt D'Askreved",
           "pl": "Las Askreved"
         },
@@ -8463,38 +9039,6 @@
       },
       "properties": {
         "id": "text8795",
-        "name": "The Withered Forest",
-        "category": "geographic_feature",
-        "in_gazetteer": true,
-        "type": "Forest",
-        "svg_type": "Forest",
-        "source": null,
-        "tags": [],
-        "names": {
-          "de": "Der Verdorrte Wald",
-          "fr": "La Forêt Desséchée",
-          "pl": "Zwiędły Las"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text8731",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.749612,
-          59.711158
-        ]
-      },
-      "properties": {
-        "id": "text8731",
         "name": "The Withered Forest",
         "category": "geographic_feature",
         "in_gazetteer": true,
@@ -9936,6 +10480,422 @@
       "properties": {
         "id": "text1364",
         "name": "Haselwald",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.316932,
+          36.639996
+        ]
+      },
+      "properties": {
+        "id": "text1633",
+        "name": "Starwood Groves",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1634",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.242122,
+          37.716077
+        ]
+      },
+      "properties": {
+        "id": "text1634",
+        "name": "Forest of Cothique",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1635",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.42754,
+          38.72886
+        ]
+      },
+      "properties": {
+        "id": "text1635",
+        "name": "The Burned Glades",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1636",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.904499,
+          40.633584
+        ]
+      },
+      "properties": {
+        "id": "text1636",
+        "name": "Blighted Woods",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1637",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.364854,
+          36.047288
+        ]
+      },
+      "properties": {
+        "id": "text1637",
+        "name": "Mirror Woods",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1638",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.327737,
+          32.962903
+        ]
+      },
+      "properties": {
+        "id": "text1638",
+        "name": "Night Wood",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1639",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.013878,
+          31.081198
+        ]
+      },
+      "properties": {
+        "id": "text1639",
+        "name": "Athel Tamarha",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1673",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.499758,
+          35.604193
+        ]
+      },
+      "properties": {
+        "id": "text1673",
+        "name": "Ethermark",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1674",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.361928,
+          35.20907
+        ]
+      },
+      "properties": {
+        "id": "text1674",
+        "name": "Dark Wood",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1686",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.957176,
+          38.629376
+        ]
+      },
+      "properties": {
+        "id": "text1686",
+        "name": "Gloomridge Copse",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1763",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.555125,
+          36.254808
+        ]
+      },
+      "properties": {
+        "id": "text1763",
+        "name": "Silverglen",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1837",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.928424,
+          34.326765
+        ]
+      },
+      "properties": {
+        "id": "text1837",
+        "name": "Seamist Forest",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Forest",
+        "svg_type": "Forest",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1838",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.906043,
+          32.518089
+        ]
+      },
+      "properties": {
+        "id": "text1838",
+        "name": "Dewdrop Forest",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Forest",
@@ -11992,7 +12952,7 @@
         "tags": [],
         "names": {
           "de": "Wut Pass",
-          "fr": "Que Passer",
+          "fr": "Wut Pass",
           "pl": "Przełęcz Wut"
         },
         "wiki": {
@@ -12184,7 +13144,7 @@
         "tags": [],
         "names": {
           "de": "Charnal-Tal",
-          "fr": "Vallée Carnal",
+          "fr": "Carnal Valley",
           "pl": "Dolina Cielesna"
         },
         "wiki": {
@@ -14328,7 +15288,7 @@
         "tags": [],
         "names": {
           "de": "Ursuns Barsch",
-          "fr": "Perchoir D'Ursun",
+          "fr": "Le Perchoir D'Ursun",
           "pl": "Okoń Ursuna"
         },
         "wiki": {
@@ -14360,7 +15320,7 @@
         "tags": [],
         "names": {
           "de": "Zamak Spayenya",
-          "fr": "Château De Spayenya",
+          "fr": "Écluse Spayenya",
           "pl": "Zamek Spayenya"
         },
         "wiki": {
@@ -15224,7 +16184,7 @@
         "tags": [],
         "names": {
           "de": "Hügel",
-          "fr": "Collines De Barrow",
+          "fr": "Barrow Hills",
           "pl": "Wzgórza Barrow"
         },
         "wiki": {
@@ -17221,6 +18181,102 @@
     },
     {
       "type": "Feature",
+      "id": "text1667",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.638001,
+          38.340401
+        ]
+      },
+      "properties": {
+        "id": "text1667",
+        "name": "Hills of Adran",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Major Hills",
+        "svg_type": "Major Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1785",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.191085,
+          39.74161
+        ]
+      },
+      "properties": {
+        "id": "text1785",
+        "name": "Lion Fang Hills",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Major Hills",
+        "svg_type": "Major Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1841",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.717429,
+          35.5043
+        ]
+      },
+      "properties": {
+        "id": "text1841",
+        "name": "Pyradon Hills",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Major Hills",
+        "svg_type": "Major Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text309",
       "geometry": {
         "type": "Point",
@@ -18199,7 +19255,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Everthunder-Tal",
+          "de": "Everthunder Valley",
           "fr": "Vallée D'Everthunder",
           "pl": "Dolina Everthunder"
         },
@@ -18729,8 +19785,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.591661,
-          40.992912
+          2.56216,
+          41.288932
         ]
       },
       "properties": {
@@ -19449,7 +20505,7 @@
         "names": {
           "de": "Warten Downs",
           "fr": "Attentes",
-          "pl": "Czekając Na Spadki"
+          "pl": "Czekając Na Dół"
         },
         "wiki": {
           "title": null,
@@ -19888,6 +20944,166 @@
       "properties": {
         "id": "text1256",
         "name": "Vale of Cobwebs",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1678",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.766636,
+          32.571594
+        ]
+      },
+      "properties": {
+        "id": "text1678",
+        "name": "Finuval Plain",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1690",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.981482,
+          31.288351
+        ]
+      },
+      "properties": {
+        "id": "text1690",
+        "name": "Yvraine Plain",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1789",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.743079,
+          28.671095
+        ]
+      },
+      "properties": {
+        "id": "text1789",
+        "name": "Thanon Plain",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1840",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.790723,
+          34.744448
+        ]
+      },
+      "properties": {
+        "id": "text1840",
+        "name": "Windrider Plain",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1842",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.921911,
+          33.763814
+        ]
+      },
+      "properties": {
+        "id": "text1842",
+        "name": "Shining Meadow",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Lowland",

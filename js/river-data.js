@@ -1,7 +1,8 @@
 /**
  * River data management for Old World Atlas.
  *
- * Rivers are LineStrings from data/rivers.geojson. Their lines are drawn
+ * Rivers are LineStrings or MultiLineStrings (a river in several parts, e.g. the
+ * Reik's main course plus branches) from data/rivers.geojson. Their lines are drawn
  * invisibly (still clickable) and their names are labelled along their course
  * (see createRiverStyle in styling.js).
  */
@@ -29,16 +30,29 @@ class RiverData {
             const data = await response.json();
 
             this.olFeatures = data.features
-                .filter(f => f.geometry && f.geometry.type === 'LineString' && f.properties && f.properties.name)
+                .filter(f => f.geometry && (f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString')
+                    && f.properties && f.properties.name)
                 .map(f => {
-                    const coordinates = f.geometry.coordinates;
+                    const props = f.properties;
+                    const isMulti = f.geometry.type === 'MultiLineString';
+                    const parts = isMulti ? f.geometry.coordinates : [f.geometry.coordinates];
+                    const wiki = props.wiki || {};
                     const feature = new ol.Feature({
-                        geometry: new ol.geom.LineString(coordinates),
-                        name: f.properties.name,
-                        featureType: 'river'
+                        geometry: isMulti ? new ol.geom.MultiLineString(parts) : new ol.geom.LineString(parts[0]),
+                        name: props.name,
+                        featureType: 'river',
+                        riverType: props.type || 'River',  // 'River' or 'Canal'
+                        source: props.source || null,
+                        wikiTitle: wiki.title,
+                        wikiUrl: wiki.url,
+                        wikiDescription: wiki.description,
+                        wikiImage: wiki.image
                     });
-                    feature.set('riverTier', this.getTierIndex(this.getLengthMiles(coordinates)), true);
-                    feature.set('midpoint', this.getMidpoint(coordinates), true);  // where search opens its card
+                    const totalMiles = parts.reduce((sum, part) => sum + this.getLengthMiles(part), 0);
+                    feature.set('riverTier', this.getTierIndex(totalMiles), true);
+                    // Where search opens its card: halfway along the longest part (the main course)
+                    const longest = parts.reduce((a, b) => (this.getLengthMiles(b) > this.getLengthMiles(a) ? b : a));
+                    feature.set('midpoint', this.getMidpoint(longest), true);
                     feature.set('labelPieces', new Map(), true);  // label pieces per zoom step (styling.js)
                     return feature;
                 });

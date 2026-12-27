@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Route finder parity test</title>
+    <style>
+        body { margin: 20px; font: 14px/1.45 "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: #222; }
+        h1 { font-size: 20px; margin: 0 0 4px; }
+        .meta { color: #666; margin-bottom: 14px; }
+        .summary { font-size: 16px; font-weight: bold; margin: 10px 0 14px; }
+        .summary.ok { color: #1e7d32; }
+        .summary.bad { color: #b3261e; }
+        table { border-collapse: collapse; width: 100%; max-width: 1100px; }
+        th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
+        th { background: #f5f5f5; }
+        .pass { color: #1e7d32; font-weight: bold; }
+        .fail { color: #b3261e; font-weight: bold; }
+        .ms { text-align: right; color: #666; white-space: nowrap; }
+        pre { margin: 4px 0 0; white-space: pre-wrap; font-size: 12px; color: #8a1c13; }
+    </style>
+</head>
+<body>
+    <h1>Route finder parity test</h1>
+    <div class="meta">js/travel-router.js against the reference router's results in data/travel/travel_test_routes.json</div>
+    <div class="summary" id="summary">Loading travel data…</div>
+    <table>
+        <thead><tr><th>Result</th><th>Case</th><th class="ms">Route time</th></tr></thead>
+        <tbody id="results"></tbody>
+    </table>
+
+    <script src="../js/travel-router.js?t=0"></script>
+    <script src="route-finder-parity.js?t=0"></script>
+    <script>
+        (async function () {
+            const summary = document.getElementById('summary');
+            const tbody = document.getElementById('results');
+            const escape = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+            try {
+                const t0 = performance.now();
+                const [graph, tests] = await Promise.all([
+                    fetch('../data/travel/travel_graph_web.json').then(r => r.json()),
+                    fetch('../data/travel/travel_test_routes.json').then(r => r.json())
+                ]);
+                const t1 = performance.now();
+                const router = new TravelRouting.TravelRouter(graph);
+                const t2 = performance.now();
+                const results = RouteFinderParity.runParity(router, tests);
+                const passed = results.filter(r => !r.problems.length).length;
+                summary.textContent = `${passed}/${results.length} passed · data fetched and parsed in ${(t1 - t0).toFixed(0)} ms, `
+                    + `graph set up in ${(t2 - t1).toFixed(0)} ms · routing rules v${graph.routing_rules_version} `
+                    + `(this port: v${TravelRouting.ROUTING_RULES_VERSION})`;
+                summary.className = 'summary ' + (passed === results.length ? 'ok' : 'bad');
+                tbody.innerHTML = results.map(r => `<tr>
+                    <td class="${r.problems.length ? 'fail' : 'pass'}">${r.problems.length ? 'FAIL' : 'pass'}</td>
+                    <td>${escape(r.title)}${r.problems.length ? `<pre>${escape(r.problems.join('\n'))}</pre>` : ''}</td>
+                    <td class="ms">${r.ms.toFixed(0)} ms</td></tr>`).join('');
+            } catch (error) {
+                summary.textContent = `Could not run the test: ${error.message}`;
+                summary.className = 'summary bad';
+                console.error(error);
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -997,12 +997,15 @@ class UIControls {
 
         // Handle rivers
         if (featureType === 'river') {
-            this.popupElement.innerHTML = `<div class="settlement-popup">
+            let html = `<div class="settlement-popup">
                 <div class="settlement-popup-header">
                     <h2 class="settlement-popup-title">${this.escapeHtml(name)}</h2>
-                    <p class="settlement-popup-subtitle">River</p>
-                </div>
-            </div>`;
+                    <p class="settlement-popup-subtitle">${this.escapeHtml(feature.get('riverType') || 'River')}</p>
+                </div>`;
+            html += this.buildWikiHtml(feature);
+            html += this.buildSourceHtml(feature.get('source'));
+            html += '</div>';
+            this.popupElement.innerHTML = html;
             this.popupOverlay.setPosition(coordinate);
             this.popupElement.style.display = 'block';
             return;

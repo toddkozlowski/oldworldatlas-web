@@ -95,8 +95,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.884996,
-          45.058867
+          0.848311,
+          45.007796
         ]
       },
       "properties": {
@@ -3909,8 +3909,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.423273,
-          66.603877
+          17.88778,
+          65.110597
         ]
       },
       "properties": {
@@ -9986,7 +9986,9 @@
         "trade": null,
         "source": "Total War: Warhammer",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "fallen"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -10721,7 +10723,10 @@
         "trade": null,
         "source": "Thanquol and Boneripper: Thanquol's Doom (Novel) by C.L Werner",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "fallen",
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -11801,7 +11806,7 @@
         "name": "Dringorackaz",
         "category": "settlement",
         "dataset": "karaz_ankor",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": "Khazid (Town)",
         "region": "Karaz Ankor",
         "province": null,
@@ -11810,7 +11815,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "tags": [],
         "notes": [],
         "history": {
@@ -11844,7 +11849,7 @@
         "name": "Kradtommen",
         "category": "settlement",
         "dataset": "karaz_ankor",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": "Khazid (Town)",
         "region": "Karaz Ankor",
         "province": null,
@@ -11853,7 +11858,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "tags": [],
         "notes": [],
         "history": {
@@ -11970,11 +11975,11 @@
       },
       "properties": {
         "id": "text436",
-        "name": "Karak Agilwutraz",
+        "name": "Karag Agilwutraz",
         "category": "settlement",
         "dataset": "karaz_ankor",
-        "in_gazetteer": false,
-        "type": "Karak (Great Hold)",
+        "in_gazetteer": true,
+        "type": "Grung (Mining Settlement)",
         "region": "Karaz Ankor",
         "province": null,
         "estate": null,
@@ -11982,9 +11987,12 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 1e: Dwarfs - Stone and Steel",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "fallen",
+          "greenskins, also known as Mount Grimfang"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -11993,8 +12001,8 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
+          "title": "Karag Agilwutraz",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Karag_Agilwutraz",
           "description": null,
           "image": null
         },
@@ -12573,8 +12581,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.123796,
-          67.590856
+          19.816877,
+          62.434869
         ]
       },
       "properties": {
@@ -12705,8 +12713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.724733,
-          55.256603
+          2.230348,
+          54.518078
         ]
       },
       "properties": {
@@ -13348,6 +13356,227 @@
           "title": "Kazad Mingol",
           "url": "https://warhammerfantasy.fandom.com/wiki/Kazad_Mingol",
           "description": "Not to be confused with Gronti Mingol Kazad Mingol, meaning \" City of Watchtowers \" in Khazalid, was a Dwarf hold of the Skarrenawi -- the Hill Dwarfs -- and by extension was under the sovereignty of their hill kings.",
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3355",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.651862,
+          59.902638
+        ]
+      },
+      "properties": {
+        "id": "text3355",
+        "name": "Mingol-a-Elgal",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": false,
+        "type": "Khazid (Town)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 89,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1302",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.39972,
+          51.185781
+        ]
+      },
+      "properties": {
+        "id": "text1302",
+        "name": "Kazrad Hain",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Khazid (Town)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 176,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Advanced Heroquest: The Quest for Sonneklinge",
+        "tags": [],
+        "notes": [
+          "fallen"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1304",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.987872,
+          37.894404
+        ]
+      },
+      "properties": {
+        "id": "text1304",
+        "name": "Karak Palik",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Karak (Great Hold)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 169,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Online: Age of Reckoning",
+        "tags": [],
+        "notes": [
+          "fallen"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1305",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.357362,
+          57.810282
+        ]
+      },
+      "properties": {
+        "id": "text1305",
+        "name": "Karak Kurak",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Karak (Great Hold)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 437,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warahmmer Fantasy (8th Edition): Storm of Magic",
+        "tags": [],
+        "notes": [
+          "fallen"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.886194,
+          45.061572
+        ]
+      },
+      "properties": {
+        "id": "text1398",
+        "name": "Elgidokund",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Waystation",
+        "region": "Karaz Ankor",
+        "province": "Karak Norn",
+        "estate": null,
+        "population": 132,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
           "image": null
         },
         "svg_layer": "Dwarf Holds"

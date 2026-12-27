@@ -44987,8 +44987,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.918802,
-          49.283405
+          -3.919521,
+          49.299948
         ]
       },
       "properties": {
@@ -49975,8 +49975,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.717764,
-          49.159071
+          -3.503165,
+          49.68906
         ]
       },
       "properties": {
@@ -49984,16 +49984,16 @@
         "name": "Viefin",
         "category": "settlement",
         "dataset": "bretonnia",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Bretonnia",
         "province": "Quenelles",
         "estate": null,
-        "population": 206,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 612,
+        "population_estimated": false,
+        "size_category": 2,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
         "notes": [],
         "history": {
@@ -55710,9 +55710,9 @@
         "region": "Bretonnia",
         "province": "Quenelles",
         "estate": null,
-        "population": 291,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 1716,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Warhammer Armies: Daemons of Chaos (7th Edition)",
         "tags": [],
@@ -60043,7 +60043,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.922762,
+          -9.90406,
           44.494936
         ]
       },

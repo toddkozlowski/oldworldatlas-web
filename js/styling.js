@@ -1161,9 +1161,12 @@ function createRiverHighlightStyle() {
 function getRiverLabelPieces(feature, step, pieceLength) {
     const cache = feature.get('labelPieces');
     if (!cache.has(step)) {
-        const pieces = splitRiverLine(feature.getGeometry().getCoordinates(), pieceLength).map(coordinates => {
-            const geometry = new ol.geom.LineString(coordinates);
-            return { geometry, extent: geometry.getExtent() };
+        const geometry = feature.getGeometry();
+        // A MultiLineString river is labelled along each of its parts
+        const parts = geometry.getType() === 'MultiLineString' ? geometry.getCoordinates() : [geometry.getCoordinates()];
+        const pieces = parts.flatMap(part => splitRiverLine(part, pieceLength)).map(coordinates => {
+            const pieceGeometry = new ol.geom.LineString(coordinates);
+            return { geometry: pieceGeometry, extent: pieceGeometry.getExtent() };
         });
         cache.set(step, pieces);
     }

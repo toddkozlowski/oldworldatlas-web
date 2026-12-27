@@ -1805,6 +1805,96 @@
     },
     {
       "type": "Feature",
+      "id": "text1405",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.185968,
+          27.512964
+        ]
+      },
+      "properties": {
+        "id": "text1405",
+        "name": "Copher",
+        "label": "COPHER",
+        "category": "region",
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Sultanate",
+        "formal_title": "Sultanate of Copher",
+        "part_of": "Araby",
+        "population": null,
+        "svg_layer": "Provinces",
+        "wiki": {
+          "title": "Copher",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Copher",
+          "description": "Copher, called the \" City of Spice,\" is one of the four great cities of Araby. Its surrounding lands form an independent principality ruled over by a monarch known simply as the \" Sultan of Copher \". Copher is located to the west of Al-Haikk, on the north coast of the Bay of Corsairs.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/00/Copher_map.png/revision/latest?cb=20211006175926"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1539",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -29.384168,
+          22.742524
+        ]
+      },
+      "properties": {
+        "id": "text1539",
+        "name": "Lashiek",
+        "label": "LASHIEK",
+        "category": "region",
+        "in_gazetteer": true,
+        "type": "Major Division",
+        "local_category": "Sultanate",
+        "formal_title": "Sultanate of Lashiek",
+        "part_of": "Araby",
+        "population": null,
+        "svg_layer": "Provinces",
+        "wiki": {
+          "title": "Lashiek",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Lashiek",
+          "description": "Lashiek, also spelled Lasheik, known as the \" City of Corsairs,\" is one of the four great cities of Araby. Its surrounding lands forms an independent principality ruled over by a sultan who lives in unimaginable luxury.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/00/Copher_map.png/revision/latest?cb=20211006175926"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1541",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.610598,
+          22.19713
+        ]
+      },
+      "properties": {
+        "id": "text1541",
+        "name": "LAHMIA",
+        "label": "LAHMIA",
+        "category": "region",
+        "in_gazetteer": false,
+        "type": null,
+        "local_category": "Province",
+        "formal_title": null,
+        "part_of": null,
+        "population": null,
+        "svg_layer": "Provinces",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text3002",
       "geometry": {
         "type": "Point",
@@ -2199,8 +2289,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -26.540811,
-          25.293023
+          -25.336385,
+          23.730523
         ]
       },
       "properties": {
@@ -2280,6 +2370,66 @@
           "url": "https://warhammerfantasy.fandom.com/wiki/Dark_Lands",
           "description": "The Dark Lands are a stark and cheerless place in the Far East of the Known World beyond the boundaries of the Old World where nature has rent the ground and burst the mountains apart. Amongst the peaks volcanoes spew black smoke into the filthy sky. In the plains the stench of tar pits and oil pools hangs heavily in the air. Steaming lava from beneath the earth's crust covers the ash wastes with a blanket of bubbling magma.",
           "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3375",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.436426,
+          65.69791
+        ]
+      },
+      "properties": {
+        "id": "text3375",
+        "name": "HOBGOBLA KHANATE",
+        "label": "HOBGOBLA KHANATE",
+        "category": "region",
+        "in_gazetteer": false,
+        "type": null,
+        "local_category": "Nation-State",
+        "formal_title": null,
+        "part_of": null,
+        "population": null,
+        "svg_layer": "Nation-States",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1540",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.368935,
+          19.010471
+        ]
+      },
+      "properties": {
+        "id": "text1540",
+        "name": "Nehekhara",
+        "label": "NEHEKHARA",
+        "category": "region",
+        "in_gazetteer": true,
+        "type": "Nation",
+        "local_category": "Region",
+        "formal_title": "Nehekhara, Land of the Dead",
+        "part_of": null,
+        "population": null,
+        "svg_layer": "Nation-States",
+        "wiki": {
+          "title": "Nehekhara",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Nehekhara",
+          "description": "Nehekhara, which translates from the ancient language of High Nehekharan as the \" Great Land \", once also known as the \" Kingdoms of the Sun \" and the \" Blessed Land \", yet now and forever after known as the \" Land of the Dead \" and the \" Kingdom of the Dead \" by the people and scholars of the Old World, Tar Uritharhain by the High Elves, and Grimaz-Ankor by the Dwarfs, was a mighty and far-flung ancient civilisation of Men and is the current homeland of the Undead Tomb Kings. Located far to the south of the Old World, Nehekhara stretches across the expanses of the lands and valleys between the Great Desert of Araby to the west, the Bitter Sea to the east, the rugged arid plains of the Badlands to the north, and the steaming jungles of the Southlands. Long before the birth of Sigmar and the formation of the Empire of Man, the great civilisation of Nehekhara dominated the Old World.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b0/Warhammer_Nehekhara.png/revision/latest?cb=20161118212114"
         }
       }
     },
@@ -3309,8 +3459,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.384676,
-          27.549607
+          -52.292605,
+          27.687713
         ]
       },
       "properties": {
@@ -3759,7 +3909,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.447578,
+          -0.447579,
           56.798287
         ]
       },

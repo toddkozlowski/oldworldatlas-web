@@ -261,8 +261,35 @@ const PreciseCoordinates = {
     }
 };
 
+/**
+ * Load a test-only script (cache-busted like this file)
+ * @param {string} src
+ * @returns {Promise<void>}
+ */
+function loadTestScript(src) {
+    return new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = `${src}?t=${Date.now()}`;
+        script.onload = () => resolve();
+        script.onerror = () => reject(new Error(`could not load ${src}`));
+        document.body.appendChild(script);
+    });
+}
+
+// Route finder (beta): js/travel-router.js (routing core) and js/route-finder.js (panel)
+const routeFinderScripts = loadTestScript('js/travel-router.js')
+    .then(() => loadTestScript('js/route-finder.js'))
+    .catch((error) => console.error('Route finder unavailable:', error));
+
 whenAtlasReady((map) => {
-    MobileCardSheet.initialize(map);
-    PreciseCoordinates.initialize(map);
-    console.log('Atlas test build loaded');
+    routeFinderScripts.finally(() => {
+        // The route finder adds its card buttons before MobileCardSheet wraps the
+        // cards, so the buttons also appear in the mobile sheet
+        if (typeof RouteFinder !== 'undefined' && typeof TravelRouting !== 'undefined') {
+            RouteFinder.initialize(map);
+        }
+        MobileCardSheet.initialize(map);
+        PreciseCoordinates.initialize(map);
+        console.log('Atlas test build loaded');
+    });
 });

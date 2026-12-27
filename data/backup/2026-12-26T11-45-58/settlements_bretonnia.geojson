@@ -16650,8 +16650,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -12.262859,
-          55.969444
+          -12.266456,
+          55.968725
         ]
       },
       "properties": {
@@ -16742,7 +16742,7 @@
       },
       "properties": {
         "id": "copy_text_13399",
-        "name": "Bergerac",
+        "name": "Bergerac-du-Nord",
         "category": "settlement",
         "dataset": "bretonnia",
         "in_gazetteer": false,
@@ -24734,8 +24734,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -12.024835,
-          56.224102
+          -12.028432,
+          56.229856
         ]
       },
       "properties": {
@@ -32225,14 +32225,57 @@
         "name": "Bergerac",
         "category": "settlement",
         "dataset": "bretonnia",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Bretonnia",
+        "province": "Bordeleaux",
+        "estate": null,
+        "population": 1774,
+        "population_estimated": false,
+        "size_category": 3,
+        "trade": null,
+        "source": "White Dwarf 204",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Bergerac",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bergerac",
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Bretonnia/Bordeleaux"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1316",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.631193,
+          49.407843
+        ]
+      },
+      "properties": {
+        "id": "text1316",
+        "name": "Finisterre",
+        "category": "settlement",
+        "dataset": "bretonnia",
         "in_gazetteer": false,
         "type": null,
         "region": "Bretonnia",
         "province": "Bordeleaux",
         "estate": null,
-        "population": 302,
+        "population": 119,
         "population_estimated": true,
-        "size_category": 2,
+        "size_category": 1,
         "trade": null,
         "source": null,
         "tags": [],
@@ -37075,8 +37118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.323301,
-          49.518238
+          -8.39667,
+          49.552766
         ]
       },
       "properties": {
@@ -40921,6 +40964,49 @@
         "size_category": 1,
         "trade": null,
         "source": "Le Supplément Descartes (unofficial)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Bretonnia/Parravon"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1317",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.516133,
+          48.932458
+        ]
+      },
+      "properties": {
+        "id": "text1317",
+        "name": "Dijah-Montaigne",
+        "category": "settlement",
+        "dataset": "bretonnia",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Bretonnia",
+        "province": "Parravon",
+        "estate": null,
+        "population": 429,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": null,
         "tags": [],
         "notes": [],
         "history": {
@@ -47094,8 +47180,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.039103,
-          49.326871
+          -4.112472,
+          49.403117
         ]
       },
       "properties": {
@@ -47223,8 +47309,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.71526,
-          49.575633
+          -3.676417,
+          49.634616
         ]
       },
       "properties": {
@@ -47629,6 +47715,49 @@
         "size_category": 1,
         "trade": null,
         "source": "Inferno! Magazine #12",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Bretonnia/Montfort"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1310",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.713976,
+          49.572873
+        ]
+      },
+      "properties": {
+        "id": "text1310",
+        "name": "Pont A'Liess Emns",
+        "category": "settlement",
+        "dataset": "bretonnia",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Bretonnia",
+        "province": "Montfort",
+        "estate": null,
+        "population": 377,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warmaster Magazine 21",
         "tags": [],
         "notes": [],
         "history": {
@@ -55610,7 +55739,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.055449,
+          -4.056168,
           49.297867
         ]
       },
@@ -66106,8 +66235,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.740678,
-          41.816131
+          -0.809731,
+          41.901009
         ]
       },
       "properties": {

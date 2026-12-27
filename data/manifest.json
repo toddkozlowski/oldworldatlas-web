@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated": "2026-11-27T18:40:17",
+  "generated": "2026-12-26T11:45:54",
   "files": {
     "settlements_empire.geojson": {
-      "features": 3701,
-      "in_gazetteer": 1472
+      "features": 3710,
+      "in_gazetteer": 1480
     },
     "settlements_bretonnia.geojson": {
       "features": 1570,
-      "in_gazetteer": 165
+      "in_gazetteer": 166
     },
     "settlements_kislev.geojson": {
-      "features": 472,
+      "features": 473,
       "in_gazetteer": 90
     },
     "settlements_norsca.geojson": {
@@ -20,7 +20,7 @@
     },
     "settlements_westerland.geojson": {
       "features": 119,
-      "in_gazetteer": 30
+      "in_gazetteer": 29
     },
     "settlements_araby.geojson": {
       "features": 348,
@@ -51,7 +51,7 @@
       "in_gazetteer": 81
     },
     "settlements_nehekhara.geojson": {
-      "features": 29,
+      "features": 17,
       "in_gazetteer": 11
     },
     "settlements_dawi_zharr.geojson": {
@@ -63,11 +63,11 @@
       "in_gazetteer": 22
     },
     "points_of_interest.geojson": {
-      "features": 1519,
-      "in_gazetteer": 657
+      "features": 1537,
+      "in_gazetteer": 661
     },
     "region_labels.geojson": {
-      "features": 134,
+      "features": 135,
       "in_gazetteer": 101
     },
     "tribes.geojson": {
@@ -75,8 +75,12 @@
       "in_gazetteer": 183
     },
     "geographic_features.geojson": {
-      "features": 654,
-      "in_gazetteer": 561
+      "features": 692,
+      "in_gazetteer": 559
+    },
+    "rivers.geojson": {
+      "features": 296,
+      "in_gazetteer": 296
     }
   }
 }

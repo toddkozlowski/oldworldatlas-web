@@ -121,8 +121,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.544168,
-          48.433225
+          1.566466,
+          48.505875
         ]
       },
       "properties": {
@@ -1965,6 +1965,34 @@
     },
     {
       "type": "Feature",
+      "id": "text1307",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.383138,
+          48.865598
+        ]
+      },
+      "properties": {
+        "id": "text1307",
+        "name": "Scarlet Moon Night Goblins",
+        "category": "tribe",
+        "dataset": "greenskin_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Greenskins",
+        "size": "Minor",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text611",
       "geometry": {
         "type": "Point",
@@ -2035,7 +2063,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Goblin",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
@@ -2150,7 +2178,7 @@
         "type": "Night Goblins",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -2174,8 +2202,8 @@
         "name": "Skull-takerz Tribe",
         "category": "tribe",
         "dataset": "greenskin_tribes",
-        "in_gazetteer": true,
-        "type": "Orcs",
+        "in_gazetteer": false,
+        "type": null,
         "group": "Greenskins",
         "size": "Major",
         "source": null,
@@ -2203,10 +2231,10 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Goblin",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -2258,11 +2286,11 @@
         "name": "Da Howlaz Tribe",
         "category": "tribe",
         "dataset": "greenskin_tribes",
-        "in_gazetteer": false,
-        "type": null,
+        "in_gazetteer": true,
+        "type": "Goblin",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -2399,7 +2427,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Goblin",
+        "type": "Wolf Rider Goblins",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer: Nagash pg. 139",
@@ -2427,10 +2455,10 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Orcs",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -2486,7 +2514,7 @@
         "type": "Orcs",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -2706,11 +2734,11 @@
         "name": "Bad Axes Tribe",
         "category": "tribe",
         "dataset": "greenskin_tribes",
-        "in_gazetteer": false,
-        "type": null,
+        "in_gazetteer": true,
+        "type": "Orcs",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -3155,10 +3183,10 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Night Goblins",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -3183,7 +3211,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Orcs",
+        "type": "Black Orcs",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
@@ -3406,11 +3434,11 @@
         "name": "Steel Fangz Tribe",
         "category": "tribe",
         "dataset": "greenskin_tribes",
-        "in_gazetteer": false,
-        "type": null,
+        "in_gazetteer": true,
+        "type": "Black Orcs",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -3519,7 +3547,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Goblin",
+        "type": "Night Goblins",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Armies: Orcs & Goblins (6th Edition), pg. 5",
@@ -3631,7 +3659,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Orcs",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
@@ -3855,7 +3883,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Orcs",
+        "type": "Black Orcs",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Rulebook (6th Edition), pg. 175",
@@ -3910,11 +3938,11 @@
         "name": "Stone Axe Tribe",
         "category": "tribe",
         "dataset": "greenskin_tribes",
-        "in_gazetteer": false,
-        "type": null,
+        "in_gazetteer": true,
+        "type": "Savage Orcs",
         "group": "Greenskins",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "wiki": {
           "title": null,
           "url": null,
@@ -3967,7 +3995,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Orcs",
+        "type": "Black Orcs",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
@@ -3995,7 +4023,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": null,
+        "type": "Forest Goblin",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
@@ -4135,7 +4163,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Orcs",
+        "type": "Black Orcs",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Rulebook (6th Edition), pg. 175",
@@ -4387,7 +4415,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Goblin",
+        "type": "Night Goblins",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Armies: Orcs & Goblins (6th Edition), pg. 5",
@@ -4415,7 +4443,7 @@
         "category": "tribe",
         "dataset": "greenskin_tribes",
         "in_gazetteer": true,
-        "type": "Goblin",
+        "type": "Night Goblins",
         "group": "Greenskins",
         "size": "Major",
         "source": "Warhammer Armies: Orcs & Goblins (6th Edition), pg. 5",
@@ -4933,6 +4961,62 @@
     },
     {
       "type": "Feature",
+      "id": "text1306",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.883996,
+          57.927191
+        ]
+      },
+      "properties": {
+        "id": "text1306",
+        "name": "Weird Moonz Night Goblins",
+        "category": "tribe",
+        "dataset": "greenskin_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Greenskins",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1319",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.468099,
+          30.605023
+        ]
+      },
+      "properties": {
+        "id": "text1319",
+        "name": "Piratical Orcs of Soqotra",
+        "category": "tribe",
+        "dataset": "greenskin_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Greenskins",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text1467",
       "geometry": {
         "type": "Point",
@@ -5105,8 +5189,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.440652,
-          65.943324
+          -5.8419,
+          64.795863
         ]
       },
       "properties": {
@@ -5185,68 +5269,12 @@
     },
     {
       "type": "Feature",
-      "id": "text877",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.749595,
-          61.852283
-        ]
-      },
-      "properties": {
-        "id": "text877",
-        "name": "Ursfjordings",
-        "category": "tribe",
-        "dataset": "norscan_tribes",
-        "in_gazetteer": true,
-        "type": "Norscan",
-        "group": "Northmen",
-        "size": "Minor",
-        "source": null,
-        "wiki": {
-          "title": "Bearmen of Urslo",
-          "url": "https://warhammerfantasy.fandom.com/wiki/Bearmen_of_Urslo",
-          "description": "The Bearmen of Urslo, also known as the Tribe of the Bear by those they kill, is a band of specialised Norscan warriors called Marauder Bearmen who often sell themselves out as mercenaries. They are led by Beorg Bearstruck, known also as Beorg, Son of Bran, who is a mighty Chaos Champion and Marauder Chieftain of the Norscan tribe called the Ursfjordings.",
-          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a7/Warhammer_Tribe_of_the_Bear.png/revision/latest?cb=20260503051211"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1086",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.955482,
-          61.414945
-        ]
-      },
-      "properties": {
-        "id": "text1086",
-        "name": "Goromadny",
-        "category": "tribe",
-        "dataset": "norscan_tribes",
-        "in_gazetteer": true,
-        "type": "Norscan",
-        "group": "Northmen",
-        "size": "Minor",
-        "source": null,
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1087",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.557324,
-          64.068627
+          0.435254,
+          63.698347
         ]
       },
       "properties": {
@@ -5301,8 +5329,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.375514,
-          64.108908
+          -5.352496,
+          63.694588
         ]
       },
       "properties": {
@@ -5325,12 +5353,96 @@
     },
     {
       "type": "Feature",
+      "id": "text3297",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.001783,
+          65.350616
+        ]
+      },
+      "properties": {
+        "id": "text3297",
+        "name": "Wyrmkins",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Northmen",
+        "size": "Minor",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3298",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.306985,
+          64.05011
+        ]
+      },
+      "properties": {
+        "id": "text3298",
+        "name": "Brennuns",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Northmen",
+        "size": "Minor",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.604286,
+          62.637393
+        ]
+      },
+      "properties": {
+        "id": "text1326",
+        "name": "Bearmen of Urslo",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Norscan",
+        "group": "Northmen",
+        "size": "Minor",
+        "source": null,
+        "wiki": {
+          "title": "Bearmen of Urslo",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bearmen_of_Urslo",
+          "description": "The Bearmen of Urslo, also known as the Tribe of the Bear by those they kill, is a band of specialised Norscan warriors called Marauder Bearmen who often sell themselves out as mercenaries. They are led by Beorg Bearstruck, known also as Beorg, Son of Bran, who is a mighty Chaos Champion and Marauder Chieftain of the Norscan tribe called the Ursfjordings.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a7/Warhammer_Tribe_of_the_Bear.png/revision/latest?cb=20260503051211"
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text1437",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.946592,
-          61.090382
+          -10.475563,
+          61.155487
         ]
       },
       "properties": {
@@ -5357,8 +5469,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.505209,
-          65.042602
+          -7.76766,
+          65.09143
         ]
       },
       "properties": {
@@ -5385,8 +5497,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.760417,
-          65.485311
+          -1.396612,
+          66.026228
         ]
       },
       "properties": {
@@ -5441,8 +5553,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.286458,
-          62.370726
+          1.52653,
+          62.14693
         ]
       },
       "properties": {
@@ -5615,7 +5727,7 @@
       },
       "properties": {
         "id": "text1465",
-        "name": "Dolgans",
+        "name": "Dolgams",
         "category": "tribe",
         "dataset": "norscan_tribes",
         "in_gazetteer": true,
@@ -5624,10 +5736,10 @@
         "size": "Major",
         "source": null,
         "wiki": {
-          "title": "Dolgan",
-          "url": "https://warhammerfantasy.fandom.com/wiki/Dolgan",
-          "description": "The Dolgan, also spelled Dolgam, are one of the largest and most powerful of all the tribes of the Kurgan people, renowned for their fractious nature and insular hatred of other Northmen. Such is their location at the very borders of the civilised lands of Mallus that it puts them in conflicts with marauding Chaos armies seeking to plunder the lands of the Old World for wealth, glory and sacrifices, killing anyone that stands in their way, whether they be civilised men or their fellow barbarians. During Archaon 's ascension as the thirteenth Everchosen of Chaos Undivided, the Dolgan were led by a gypsy queen who cursed the enemies of the tribe with misfortune and used an army of her inbred Chaos Marauders, who were also her lovers, to challenge Archaon.",
-          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/aa/Dolgan.webp/revision/latest?cb=20230901145850"
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
         }
       }
     },
@@ -5913,12 +6025,460 @@
     },
     {
       "type": "Feature",
+      "id": "text3374",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.95536,
+          67.509752
+        ]
+      },
+      "properties": {
+        "id": "text3374",
+        "name": "Kul",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Kurgan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": "Kul",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Kul",
+          "description": "The Kul are among the greatest of the Kurgan tribes. They stake their claim on the lands of the Eastern Steppes and the Chaos Wastes above the Worlds Edge Mountains and to the east of the Sea of Chaos, from where they launch brutal raids on their neighbouring tribes, sometimes travelling as far as Grand Cathay or the Empire in their quest for plunder. Approximately to the north of them are the draghar tribe.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a2/Kul.webp/revision/latest?cb=20230901150028"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3376",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.322426,
+          67.539276
+        ]
+      },
+      "properties": {
+        "id": "text3376",
+        "name": "Yusak",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Kurgan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3377",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.895267,
+          63.193914
+        ]
+      },
+      "properties": {
+        "id": "text3377",
+        "name": "Ungols",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text877",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.749595,
+          61.852283
+        ]
+      },
+      "properties": {
+        "id": "text877",
+        "name": "Ursfjordings",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Norscan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": "Bearmen of Urslo",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bearmen_of_Urslo",
+          "description": "The Bearmen of Urslo, also known as the Tribe of the Bear by those they kill, is a band of specialised Norscan warriors called Marauder Bearmen who often sell themselves out as mercenaries. They are led by Beorg Bearstruck, known also as Beorg, Son of Bran, who is a mighty Chaos Champion and Marauder Chieftain of the Norscan tribe called the Ursfjordings.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a7/Warhammer_Tribe_of_the_Bear.png/revision/latest?cb=20260503051211"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1086",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.40178,
+          62.007653
+        ]
+      },
+      "properties": {
+        "id": "text1086",
+        "name": "Goromadny",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Norscan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1550",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.152983,
+          72.54534
+        ]
+      },
+      "properties": {
+        "id": "text1550",
+        "name": "Mung",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1551",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.116524,
+          67.820544
+        ]
+      },
+      "properties": {
+        "id": "text1551",
+        "name": "Chi-An",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.429029,
+          71.33617
+        ]
+      },
+      "properties": {
+        "id": "text1552",
+        "name": "Chi-An",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1553",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -128.729812,
+          63.133044
+        ]
+      },
+      "properties": {
+        "id": "text1553",
+        "name": "Yin",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": "Grand Cathay",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Grand_Cathay",
+          "description": "Grand Cathay, often simply called Cathay and also known as Imperial Cathay, the \" Silk Lands \", the Empire of the Celestial Dragon, the Kingdom of the Dragon, Great Cathay, the \" Eastern Empire \", the Grand Empire of Cathay and the Celestial Empire, is a populous empire of Men ruled by a family of immortal Cathayan Dragons located in the Far East of the Known World, beyond the Dark Lands and the Mountains of Mourn. Grand Cathay is the largest, most populous, most powerful and most important of the nations of Men in the Far East, and possibly in the entire world. Yet despite its strength, Grand Cathay is a land under constant threat of attack from the forces of ruin and destruction.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/71/BannerofDragonEmperor.jpg/revision/latest?cb=20230517135845"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1554",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.927695,
+          69.529272
+        ]
+      },
+      "properties": {
+        "id": "text1554",
+        "name": "Tu-Ka",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1555",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.269456,
+          73.656371
+        ]
+      },
+      "properties": {
+        "id": "text1555",
+        "name": "Wei-Tu",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1556",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.305297,
+          69.766362
+        ]
+      },
+      "properties": {
+        "id": "text1556",
+        "name": "Man-Chu",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1557",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.067477,
+          61.479954
+        ]
+      },
+      "properties": {
+        "id": "text1557",
+        "name": "Dreaded Wo",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1558",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.336045,
+          65.761265
+        ]
+      },
+      "properties": {
+        "id": "text1558",
+        "name": "Kuj",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Hung",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1559",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.583752,
+          63.660944
+        ]
+      },
+      "properties": {
+        "id": "text1559",
+        "name": "Khazags",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Kurgan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": "Khazags",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Khazags",
+          "description": "The Khazags, also called Kharzags, were one of the larger tribes of the Kurgan people of the northern Eastern Steppes, known for being the first to tame the mighty War Mammoths to their service. Though the Kurgan are considered by the peoples of the south to be amongst the most significant of the Chaos Gods ' servants, due to their numbers and willingness with which they are known to prosecute the unholy crusade of the Dark Gods, it is also true that various tribes of Kurgan have not always been counted among the slaves to darkness. In ancient days, the Khazag tribe knew and cared little of the wars and gods of the outside world.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/89/Kislev_Ruins.png/revision/latest?cb=20140619205458"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1560",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.684013,
+          61.919407
+        ]
+      },
+      "properties": {
+        "id": "text1560",
+        "name": "Tokmars",
+        "category": "tribe",
+        "dataset": "norscan_tribes",
+        "in_gazetteer": true,
+        "type": "Kurgan",
+        "group": "Northmen",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": "Tokmars",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Tokmars",
+          "description": "The Tokmars are one of the tribes of the Kurgan people, fierce Chaos -worshipping horsemen of the Eastern Steppes. In the days before the Great War Against Chaos began in 2301 IC, many Tokmars, along with the Dolgan, lived among the Ungols, fighting as mercenaries alongside their Kislevite cousins when not fighting against them in the name of the Ruinous Powers.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text7179",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.293825,
-          7.516555
+          -5.204307,
+          8.379188
         ]
       },
       "properties": {
@@ -5951,14 +6511,14 @@
       },
       "properties": {
         "id": "text7180",
-        "name": "TURJUK",
+        "name": "Turjuk",
         "category": "tribe",
         "dataset": "araby_tribes",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "group": "Araby",
         "size": "Major",
-        "source": null,
+        "source": "Kingdom of the Shifting Sands (unofficial)",
         "wiki": {
           "title": null,
           "url": null,
@@ -5979,14 +6539,14 @@
       },
       "properties": {
         "id": "text7181",
-        "name": "KHALID",
+        "name": "Kaheid",
         "category": "tribe",
         "dataset": "araby_tribes",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "group": "Araby",
         "size": "Major",
-        "source": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
         "wiki": {
           "title": null,
           "url": null,
@@ -6113,8 +6673,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -20.492458,
-          26.884688
+          -19.49962,
+          26.135989
         ]
       },
       "properties": {
@@ -6141,8 +6701,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -31.213,
-          10.801001
+          -35.81912,
+          11.940324
         ]
       },
       "properties": {
@@ -6187,6 +6747,342 @@
           "title": "Qu'rashi",
           "url": "https://warhammerfantasy.fandom.com/wiki/Qu%27rashi",
           "description": "The Qu'rashi are a nomadic tribe of Arabyans from the southern reaches of the mortal world near the former empire of Nehekhara. Some tales tell of how they have saved the necromancer Nagash from certain death. The Strigany Rumanyik bloodline traces their ancestors back to the original Qu'rashi nomads.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.295601,
+          22.056713
+        ]
+      },
+      "properties": {
+        "id": "text1140",
+        "name": "BEDOUIN",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": false,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": null,
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.981148,
+          27.273187
+        ]
+      },
+      "properties": {
+        "id": "text1141",
+        "name": "Asad",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.122992,
+          28.520429
+        ]
+      },
+      "properties": {
+        "id": "text1142",
+        "name": "Bakr",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.18061,
+          19.690678
+        ]
+      },
+      "properties": {
+        "id": "text1143",
+        "name": "Dhi'b",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.136338,
+          22.001872
+        ]
+      },
+      "properties": {
+        "id": "text1144",
+        "name": "Nasr",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.449815,
+          21.830973
+        ]
+      },
+      "properties": {
+        "id": "text1145",
+        "name": "Muzil",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.58564,
+          20.730217
+        ]
+      },
+      "properties": {
+        "id": "text1146",
+        "name": "Ghutani",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.391481,
+          5.69364
+        ]
+      },
+      "properties": {
+        "id": "text1147",
+        "name": "Tayif",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -32.808052,
+          14.772354
+        ]
+      },
+      "properties": {
+        "id": "text1020",
+        "name": "Al'Rahem",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Town Cryer 20",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1054",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.810329,
+          17.466041
+        ]
+      },
+      "properties": {
+        "id": "text1054",
+        "name": "Dervishes",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Town Cryer 20",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1067",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.055935,
+          26.485924
+        ]
+      },
+      "properties": {
+        "id": "text1067",
+        "name": "Medgidal",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Gotrek and Felix: Two Crowns of Ras Karim (Novel) by Nathan Long",
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1206",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.839788,
+          24.419018
+        ]
+      },
+      "properties": {
+        "id": "text1206",
+        "name": "Scythans",
+        "category": "tribe",
+        "dataset": "araby_tribes",
+        "in_gazetteer": true,
+        "type": null,
+        "group": "Araby",
+        "size": "Major",
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "wiki": {
+          "title": "Scythans",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Scythans",
+          "description": "Not to be confused with the Scythians, a nomadic tribe hailing from the Eastern Steppes. The Scythans were once a nomadic tribe of Men who came to the city of Numas in Nehekhara to worship their god. They believed that the Prince of Numas was a manifestation of their god and so dedicated themselves to his service.",
           "image": null
         }
       }

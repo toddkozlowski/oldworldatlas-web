@@ -613,7 +613,7 @@
         "source": "Warhammer Armies: Skaven (4th Edition)",
         "tags": [],
         "notes": [
-          "Eshin"
+          "Eshin, Gnaw"
         ],
         "history": {
           "province_2512": null,
@@ -1129,7 +1129,7 @@
         "name": "Skullreach Cavern",
         "category": "settlement",
         "dataset": "skavendom",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Skavendom",
         "province": null,
@@ -1138,9 +1138,11 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "WFRP4e Lords of Stone and Steel",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "Mordkin"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -1215,7 +1217,7 @@
         "name": "Clan Volkn Lair",
         "category": "settlement",
         "dataset": "skavendom",
-        "in_gazetteer": false,
+        "in_gazetteer": true,
         "type": null,
         "region": "Skavendom",
         "province": null,
@@ -1224,9 +1226,11 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "WFRP4e Lords of Stone and Steel",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "Volkn"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,

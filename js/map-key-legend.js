@@ -112,11 +112,15 @@ function buildMapKeyLegend() {
     const peakConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Mountain Peak'] };
     const monolithConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Ancient Monoliths'] };
     const waystoneConfig = { ...monolithConfig, ...(STYLES_CONFIG.genericPoi || {})['Waystone'] };
+    const obeliskConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Obelisk'] };
+    const pyramidConfig = { ...poiDefault, ...STYLES_CONFIG.poi['Pyramid'] };
     const poiRows = [
         { label: 'Fort / Castle', swatch: mapKeySwatchForConfig(castleConfig, res) },
         { label: 'Chaos Shrine', swatch: mapKeySwatchForConfig(chaosConfig, res) },
         { label: 'Ancient Monoliths', swatch: mapKeySwatchForConfig(monolithConfig, res) },
         { label: 'Waystone', swatch: mapKeySwatchForConfig(waystoneConfig, res) },
+        { label: 'Obelisk', swatch: mapKeySwatchForConfig(obeliskConfig, res) },
+        { label: 'Pyramid', swatch: mapKeySwatchForConfig(pyramidConfig, res) },
         {
             label: 'Peak',
             swatch: mapKeyTriangleSwatch(getInterpolatedRadius(peakConfig, res), peakConfig.color, peakConfig.strokeColor, peakConfig.strokeWidth),
