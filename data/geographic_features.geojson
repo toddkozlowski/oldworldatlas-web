@@ -2584,7 +2584,7 @@
         "tags": [],
         "names": {
           "de": "Grootscher-Sumpf",
-          "fr": "Grootscher Marsh",
+          "fr": "Marais De Grootscher",
           "pl": "Bagna Grootscher"
         },
         "wiki": {
@@ -4248,7 +4248,7 @@
         "tags": [],
         "names": {
           "de": "Fjærgårdfjord",
-          "fr": "Fjärgardfjord",
+          "fr": "Fjärgård",
           "pl": "Fjaergardfjord"
         },
         "wiki": {
@@ -4473,7 +4473,7 @@
         "names": {
           "de": "Drachenmaul",
           "fr": "Guêpe Du Dragon",
-          "pl": "Papryka Smoka"
+          "pl": "Smocza Papza"
         },
         "wiki": {
           "title": "Dragon's Maw",
@@ -7321,7 +7321,7 @@
         "names": {
           "de": "Wald Von Arden",
           "fr": "Forêt D'Arden",
-          "pl": "Las Ardenów"
+          "pl": "Las Arden"
         },
         "wiki": {
           "title": "Forest of Arden",
@@ -7417,7 +7417,7 @@
         "names": {
           "de": "Blutkiefernwald",
           "fr": "Bois De Pins Rouges",
-          "pl": "Las Krwawych Sosen"
+          "pl": "Krwawy Las Sosnowy"
         },
         "wiki": {
           "title": "Bloodpine Woods",
@@ -10039,7 +10039,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Schläfriger Wald",
+          "de": "Schlafender Wald",
           "fr": "Bois Endormi",
           "pl": "Senny Las"
         },
@@ -12343,7 +12343,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Teufelsrückgrat",
+          "de": "Rückgrat Des Teufels",
           "fr": "Épine Dorsale Du Diable",
           "pl": "Kręgosłup Diabła"
         },
@@ -12921,7 +12921,7 @@
         "names": {
           "de": "Aesir-Pass",
           "fr": "Col D'Aesir",
-          "pl": "Przełęcz Asir"
+          "pl": "Przełęcz Aesir"
         },
         "wiki": {
           "title": null,
@@ -14551,7 +14551,7 @@
         "source": null,
         "tags": [],
         "names": {
-          "de": "Felszorn",
+          "de": "Cragwrath",
           "fr": "Cragwrath",
           "pl": "Cragwrath"
         },
@@ -15288,7 +15288,7 @@
         "tags": [],
         "names": {
           "de": "Ursuns Barsch",
-          "fr": "Le Perchoir D'Ursun",
+          "fr": "Perchoir D'Ursun",
           "pl": "Okoń Ursuna"
         },
         "wiki": {
@@ -15320,7 +15320,7 @@
         "tags": [],
         "names": {
           "de": "Zamak Spayenya",
-          "fr": "Écluse Spayenya",
+          "fr": "Château De Spayenya",
           "pl": "Zamek Spayenya"
         },
         "wiki": {
@@ -15888,6 +15888,38 @@
       "properties": {
         "id": "text1363",
         "name": "Büchel Hills",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Minor Hills",
+        "svg_type": "Minor Hills",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3422",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.55951,
+          39.060859
+        ]
+      },
+      "properties": {
+        "id": "text3422",
+        "name": "Troll Zags",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Minor Hills",
@@ -18936,7 +18968,7 @@
         "tags": [],
         "names": {
           "de": "Tal Der Blinden",
-          "fr": "Vallée Des Aveugles",
+          "fr": "La Vallée Des Aveugles",
           "pl": "Dolina Ślepców"
         },
         "wiki": {
@@ -21104,6 +21136,102 @@
       "properties": {
         "id": "text1842",
         "name": "Shining Meadow",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3419",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.858314,
+          53.973347
+        ]
+      },
+      "properties": {
+        "id": "text3419",
+        "name": "Blasted Vale",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3421",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.92747,
+          33.109366
+        ]
+      },
+      "properties": {
+        "id": "text3421",
+        "name": "Grimmaz Drakk (Dragon Wastes)",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3424",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.123759,
+          30.562164
+        ]
+      },
+      "properties": {
+        "id": "text3424",
+        "name": "Desolation of Nagash",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Lowland",

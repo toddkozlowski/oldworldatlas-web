@@ -1121,7 +1121,7 @@
         "wiki": {
           "title": "Karak Khazarak",
           "url": "https://warhammerfantasy.fandom.com/wiki/Karak_Kazarak",
-          "description": null,
+          "description": "Karak Kazarak is the only known hold which had stake a claim within the slopes of the Middle Mountains during the time of the primeval Empire. Not much is known about it, other than the fact that the hold was overrun by Orcs and Goblins in -200 IC, with the survivors banding together with the local Teutogen tribesmen. Together, they helped build Middenheim to the grand city it would one day become.",
           "image": null
         },
         "svg_layer": "Dwarf Holds"
@@ -1154,7 +1154,6 @@
         "source": "Warhammer Fantasy Roleplay 1e: Dwarfs - Stone and Steel",
         "tags": [],
         "notes": [
-          "Contested",
           "skaven"
         ],
         "history": {
@@ -1244,7 +1243,7 @@
         "tags": [],
         "notes": [
           "fallen",
-          "greenskins"
+          "greenskins, skaven"
         ],
         "history": {
           "province_2512": null,
@@ -1256,7 +1255,7 @@
         "wiki": {
           "title": "Red Eye Mountain",
           "url": "https://warhammerfantasy.fandom.com/wiki/Red_Eye_Mountain",
-          "description": "Red Eye Mountain, formerly known as Karak Ungor, is a massive fortress-city of the Night Goblins of the Red Eye Tribe, which was conquered during the onset of the Goblin Wars. At its height, Karak Ungor (meaning \"Delving Hold\" in Khazalid ) had the deepest and richest mines in Karaz Ankor. In –1500 IC, earthquakes and volcanic eruptions ripped through the Worlds Edge Mountains as Dwarfs celebrated the final departure of the High Elves ' armies from the Old World, creating many fissures and weakening the integrity of the mine tunnels.",
+          "description": "Red Eye Mountain, formerly known as Karak Ungor, is a massive fortress-city of the Night Goblins of the Red Eye Tribe, which was conquered during the onset of the Goblin Wars. At its height, Karak Ungor (meaning \"Delving Hold\" in Khazalid) had the deepest and richest mines in Karaz Ankor. In –1500 IC, earthquakes and volcanic eruptions ripped through the Worlds Edge Mountains as Dwarfs celebrated the final departure of the High Elves' armies from the Old World, creating many fissures and weakening the integrity of the mine tunnels. Red Eye Night Goblins poured through these fissures at a time when the Karak Ungor Dwarf army had not yet returned from the \"Pointy-ear\" war. When the army did return, it was defeated by the hold's defences.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5a/Red_Eye_Mountain.jpg/revision/latest?cb=20150717203918"
         },
         "svg_layer": "Dwarf Holds"
@@ -2020,8 +2019,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "tags": [],
         "notes": [
-          "Contested",
-          "greenskins and skaven"
+          "greenskins, skaven \"The City of Pillars"
         ],
         "history": {
           "province_2512": null,
@@ -2067,7 +2065,7 @@
         "tags": [],
         "notes": [
           "fallen",
-          "greenskins"
+          "greenskins, skaven"
         ],
         "history": {
           "province_2512": null,
@@ -2079,8 +2077,8 @@
         "wiki": {
           "title": "Karak Drazh",
           "url": "https://warhammerfantasy.fandom.com/wiki/Karak_Drazh",
-          "description": null,
-          "image": null
+          "description": "Black Crag is a Greenskin stronghold of the southern Worlds Edge Mountains, located at the western end of Death Pass. It was taken from the Dwarfs, who called it Karak Drazh (\"Black Hold\" in Khazalid ), during the Goblin Wars.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/6f/Black_Craig.jpg/revision/latest?cb=20151002021936"
         },
         "svg_layer": "Dwarf Holds"
       }
@@ -2122,8 +2120,8 @@
         "wiki": {
           "title": "Keep of the First Slayer",
           "url": "https://warhammerfantasy.fandom.com/wiki/Keep_of_the_First_Slayer",
-          "description": null,
-          "image": null
+          "description": "Karaz Ghumzul was a short lived Dwarf realm in the Middle Mountains during their Golden Age.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/9/98/Middle_Mountains.png/revision/latest?cb=20150527000745"
         },
         "svg_layer": "Dwarf Holds"
       }
@@ -2521,8 +2519,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.447446,
-          44.29113
+          13.489886,
+          44.294007
         ]
       },
       "properties": {
@@ -2672,7 +2670,7 @@
         "tags": [],
         "notes": [
           "fallen",
-          "greenskins"
+          "greenskins, skaven"
         ],
         "history": {
           "province_2512": null,
@@ -2761,7 +2759,7 @@
         "tags": [],
         "notes": [
           "fallen",
-          "greenskins, Skaven"
+          "greenskins, skaven"
         ],
         "history": {
           "province_2512": null,
@@ -6303,7 +6301,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "White Dwarf Issue 375",
         "tags": [],
         "notes": [
           "fallen"
@@ -6606,7 +6604,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "tags": [],
         "notes": [
           "fallen"
@@ -11807,7 +11805,7 @@
         "category": "settlement",
         "dataset": "karaz_ankor",
         "in_gazetteer": true,
-        "type": "Khazid (Town)",
+        "type": "Kazad (Fortress)",
         "region": "Karaz Ankor",
         "province": null,
         "estate": null,
@@ -11850,7 +11848,7 @@
         "category": "settlement",
         "dataset": "karaz_ankor",
         "in_gazetteer": true,
-        "type": "Khazid (Town)",
+        "type": "Kazad (Fortress)",
         "region": "Karaz Ankor",
         "province": null,
         "estate": null,
@@ -11991,7 +11989,7 @@
         "tags": [],
         "notes": [
           "fallen",
-          "greenskins, also known as Mount Grimfang"
+          "greenskins"
         ],
         "history": {
           "province_2512": null,
@@ -12003,7 +12001,7 @@
         "wiki": {
           "title": "Karag Agilwutraz",
           "url": "https://warhammerfantasy.fandom.com/wiki/Karag_Agilwutraz",
-          "description": null,
+          "description": "Mount Grimfang, originally known as Mount Silverspear or Karag Agilwutraz in Khazalid, was once one of the richest mines of the Dwarf empire of Karaz Ankor and one of the easternmost outposts of that realm in the Worlds Edge Mountains.",
           "image": null
         },
         "svg_layer": "Dwarf Holds"
@@ -12473,49 +12471,6 @@
           "fallen",
           "skaven"
         ],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Dwarf Holds"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text816",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.695304,
-          33.084823
-        ]
-      },
-      "properties": {
-        "id": "text816",
-        "name": "Grimmaz Drakk",
-        "category": "settlement",
-        "dataset": "karaz_ankor",
-        "in_gazetteer": false,
-        "type": "Khazid (Town)",
-        "region": "Karaz Ankor",
-        "province": null,
-        "estate": null,
-        "population": 74,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -13566,6 +13521,96 @@
         "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "tags": [],
         "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3423",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.07487,
+          30.811483
+        ]
+      },
+      "properties": {
+        "id": "text3423",
+        "name": "Durdak's Folly",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Kazad (Fortress)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 223,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "fallen"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Dwarf Holds"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3444",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.021991,
+          60.281676
+        ]
+      },
+      "properties": {
+        "id": "text3444",
+        "name": "Zwar Uzgul",
+        "category": "settlement",
+        "dataset": "karaz_ankor",
+        "in_gazetteer": true,
+        "type": "Kazad (Fortress)",
+        "region": "Karaz Ankor",
+        "province": null,
+        "estate": null,
+        "population": 69,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "fallen"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,

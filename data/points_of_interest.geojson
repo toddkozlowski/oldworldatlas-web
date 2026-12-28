@@ -2397,13 +2397,13 @@
         "id": "text545",
         "name": "Crooked Fang Fort",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2537,13 +2537,13 @@
         "id": "text608",
         "name": "Deff Gorge",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Other",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2572,13 +2572,13 @@
         "id": "text727",
         "name": "Mork's Klub",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2607,13 +2607,13 @@
         "id": "text728",
         "name": "Gribbletown",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2642,13 +2642,13 @@
         "id": "text729",
         "name": "Piffer Town",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2677,13 +2677,13 @@
         "id": "text730",
         "name": "Da Lost Idol",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2747,13 +2747,13 @@
         "id": "text732",
         "name": "Mount Gunbad",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2761,10 +2761,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Mount Gunbad",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mount_Gunbad",
+          "description": "Mount Gunbad, also simply called Gunbad, was the greatest and wealthiest mine of the mortal world, though Ekrund may have been the richest mine beyond the Worlds Edge Mountains. Only the biggest fortresses of the Dwarfs ' Karaz Ankor have produced more riches. Located on the eastern slopes of the Worlds Edge Mountains, Mount Gunbad was, and still is, the only source of brynduraz (\"shining stone\" in Khazalid ), a blue gem much valued by Dwarf jewellers.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/4d/69310.png/revision/latest?cb=20261215004520"
         }
       }
     },
@@ -2782,13 +2782,13 @@
         "id": "text733",
         "name": "Grom Peak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2852,13 +2852,13 @@
         "id": "text736",
         "name": "Red-Eye Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Armies: Dwarfs (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -2957,13 +2957,13 @@
         "id": "text740",
         "name": "Mount Squighorn",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -2992,13 +2992,13 @@
         "id": "text741",
         "name": "Iron Rock Fort",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -3202,13 +3202,13 @@
         "id": "text808",
         "name": "Boggart Holes",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -3237,48 +3237,13 @@
         "id": "text809",
         "name": "The Pillar of Bones",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Greenskin Landmark",
         "svg_type": "Greenskin Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text814",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.02643,
-          39.293112
-        ]
-      },
-      "properties": {
-        "id": "text814",
-        "name": "Troll Zags",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Greenskin Landmark",
-        "svg_type": "Greenskin Landmark",
-        "region": null,
-        "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -3377,13 +3342,13 @@
         "id": "copy_text_15964",
         "name": "Talshunar",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "High Elf Colony",
         "svg_type": "High Elf Colony",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -3391,10 +3356,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Talshunar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Talshunar",
+          "description": "Talshunar, also called the Lighthouse of Talshunar, is a lighthouse tower on an desolate island near the Bay of Wrecks in the Border Princes. This settlement was active in ca. 2276 IC during the Anarchy. At this time Talnushar was a High Elf outpost.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/6d/Talshunar.png/revision/latest?cb=20250304173235"
         }
       }
     },
@@ -3412,13 +3377,13 @@
         "id": "copy_text_15965",
         "name": "Tor Anrok",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "High Elf Colony",
         "svg_type": "High Elf Colony",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -3426,10 +3391,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Tor Anrok",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Tor_Anrok",
+          "description": "Not to be confused with Tor Anroc. Tor Anrok, also known as the Tower of Tor Anrok, is an ancient High Elf fortress built in the Border Princes. The tower was named after the sunken city of Tor Anroc, the ancient capital of Tiranoc, destroyed during the civil war of the Sundering at Ulthuan.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/9/9d/Border_prince_Map_General_Compendium.png/revision/latest?cb=20210925092913"
         }
       }
     },
@@ -3657,13 +3622,13 @@
         "id": "text807",
         "name": "Hanging Rock",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Other Geographic Landmark",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Greenskin Landmark",
         "svg_type": "Other Geographic Landmark",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -3671,9 +3636,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Hanging Rock",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Hanging_Rock",
+          "description": "There are many dark places in the world, and the jutting stone shelf known as Hanging Rock is one such place. A battle was fought here, long ago. At the height of the battle, the hired mercenaries turned on their employers in a grand act of treachery.",
           "image": null
         }
       }
@@ -3797,13 +3762,13 @@
         "id": "text2165-8",
         "name": "Black Falls",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Waterfall",
         "svg_type": "Waterfall",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4007,13 +3972,13 @@
         "id": "copy_text_15929",
         "name": "Karagril (Silverhorn)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4042,13 +4007,13 @@
         "id": "copy_text_15930",
         "name": "Karag Lhune (Crescent Mountain)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4112,13 +4077,13 @@
         "id": "copy_text_15932",
         "name": "Karag Yar (Sunset Mountain)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4147,13 +4112,13 @@
         "id": "copy_text_15933",
         "name": "Karag Rhyn (Mount Redstone)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4182,13 +4147,13 @@
         "id": "copy_text_15934",
         "name": "Kvinn-Wyr (White Lady)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4217,13 +4182,13 @@
         "id": "copy_text_15935",
         "name": "Karag Nar (Sunrise Mountain)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4357,13 +4322,13 @@
         "id": "text80",
         "name": "Blood Peak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4392,13 +4357,13 @@
         "id": "text81",
         "name": "Karag Grong (Mount Anvil)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 1e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -4427,13 +4392,13 @@
         "id": "text81-2",
         "name": "Kurak Peak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Battles: Storm of Chaos (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -4567,13 +4532,13 @@
         "id": "text56",
         "name": "Mount Helspire",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -4602,13 +4567,13 @@
         "id": "text56-3",
         "name": "Icehorn Peak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The End Times Vol II: Glottkin (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -4616,10 +4581,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Icehorn Peak",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Icehorn_Peak",
+          "description": "Icehorn Peak is situated in the far north of the Old World, on the penumbra of the Realm of Chaos, and the Icehorn Tribe that eke out a living from the Chaos God -touched wilderness are well used to seeing the shimmering landscape disgorge entire hosts of Daemons. It is the stronghold of Orghotts Daemonspew and his Maggoth Riders. The Icehorn Marauders -- a warband of Daemon-blooded Chaos Warriors -- hail from this region.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5f/Warhammer_Icehorn_Peak.png/revision/latest?cb=20170803062928"
         }
       }
     },
@@ -4672,13 +4637,13 @@
         "id": "text62",
         "name": "Lonely Ogben",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -4777,13 +4742,13 @@
         "id": "text677",
         "name": "Mount Grimfang (Mount Silverspear)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -4791,9 +4756,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Mount Grimfang",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mount_Grimfang",
+          "description": "Mount Grimfang, originally known as Mount Silverspear or Karag Agilwutraz in Khazalid, was once one of the richest mines of the Dwarf empire of Karaz Ankor and one of the easternmost outposts of that realm in the Worlds Edge Mountains.",
           "image": null
         }
       }
@@ -4847,11 +4812,11 @@
         "id": "text679",
         "name": "Crookback Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "darklands_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Darklands",
         "province": null,
         "source": null,
         "notes": [],
@@ -4861,10 +4826,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Crookback Mountain",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Crookback_Mountain",
+          "description": "Crookback Mountain is the largest Skaven stronghold within the Dark Lands. The mountain lies at the eastern end of Mad Dog Pass, a great spire of black rock thrusting up out of the dusty plain. Crookback Mountain is currently held by Lord of Decay Kratch Doomclaw, leader of one of the most powerful Warlord Clans, Clan Rictus.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0d/Warhammer_Crookback_Mountain.png/revision/latest?cb=20170408223412"
         }
       }
     },
@@ -4987,13 +4952,13 @@
         "id": "text5409",
         "name": "Cripple Peak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -5001,9 +4966,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Cripple Peak",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Cripple_Peak",
+          "description": "Cripple Peak is a mountain within the southern range of the Worlds Edge Mountains, near the shores of the Sour Sea. It is infamous for housing Nagashizzar, the fortress of the Great Necromancer and Liche Lord Nagash that was built within it. In ages past, the mountain was called Ur-Haamash, \"the Hearth-stone\", by the nomadic herders of Men that took shelter on its eastern slope during the winter.",
           "image": null
         }
       }
@@ -5022,13 +4987,13 @@
         "id": "text5410",
         "name": "Misty Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -5036,10 +5001,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Misty Mountain",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Misty_Mountain",
+          "description": "The Misty Mountain is a large mountain located west of the Sour Sea in the Southern World's Edge Mountains. The infamous Grom the Paunch and his Broken Axe Tribe hail from the region. South-east of the Sour Sea, a solitary peak known as Misty Mountain towers above the Worlds Edge Mountains, facing the cursed pit of Nagashizzar on the northern shore of the great inland lake.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/db/Warhammer_Misty_Mountains.png/revision/latest?cb=20200507151140"
         }
       }
     },
@@ -5092,11 +5057,11 @@
         "id": "text5416",
         "name": "Mount Greyhag",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "darklands_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Darklands",
         "province": null,
         "source": null,
         "notes": [],
@@ -5127,13 +5092,13 @@
         "id": "text430",
         "name": "Mount Bloodhorn",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -5141,10 +5106,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Mount Bloodhorn",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mount_Bloodhorn",
+          "description": "The mightiest mountain in the Dragonback Mountains is known as Mount Bloodhorn, a Greenskin stronghold swarming with Orcs that exerts its influence over the whole mountain chain and deep into the south of the Badlands. Before the coming of the Orcs, the mountain was mined by the Dwarfs from the settlement of Ekrund, nestled into the mountainside. The Dwarfs dug deep into the rock, creating a tunnel network that joined with naturally occurring caves, which the Orcs would later use to turn the mountain into a fortress.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Mount_Bloodhorn.png/revision/latest?cb=20220626081556"
         }
       }
     },
@@ -5302,13 +5267,13 @@
         "id": "text510",
         "name": "Snowy Peak (Wyrspithaz)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -5337,13 +5302,13 @@
         "id": "text511",
         "name": "Windy Peak (Ziflinspithaz)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -5372,13 +5337,13 @@
         "id": "text512",
         "name": "Slatehorn (Skapengornaz)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -5407,13 +5372,13 @@
         "id": "text513",
         "name": "Sunrise Peak (Narspithaz)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -5477,13 +5442,13 @@
         "id": "text515",
         "name": "Redstone Peak (Rhynspithaz)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -5652,13 +5617,13 @@
         "id": "text1372",
         "name": "Mount Taurig",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Citadel Journal 31",
         "notes": [],
         "names": {
           "de": null,
@@ -5792,13 +5757,13 @@
         "id": "text794",
         "name": "Karag Dar",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Brunner the Bounty Hunter - Omnibus (Novel) by C. L. Werner",
         "notes": [],
         "names": {
           "de": null,
@@ -5932,13 +5897,13 @@
         "id": "text2687",
         "name": "Dordengornaz",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 1e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -6142,11 +6107,11 @@
         "id": "text3022",
         "name": "Drageberg",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
         "source": null,
         "notes": [],
@@ -6247,13 +6212,13 @@
         "id": "text817",
         "name": "Fallen King Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -6282,13 +6247,13 @@
         "id": "text1527",
         "name": "Moonstone Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: Thanquol (Book 1)",
         "notes": [],
         "names": {
           "de": null,
@@ -6352,11 +6317,11 @@
         "id": "text2935",
         "name": "Karag Barak",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
         "source": null,
         "notes": [],
@@ -6387,13 +6352,13 @@
         "id": "text2942",
         "name": "Nordberg",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Armies: Beasts of Chaos (6th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -6422,13 +6387,13 @@
         "id": "text2943",
         "name": "Flamespire Mount",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Armies: The Empire (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -6457,11 +6422,11 @@
         "id": "text2944",
         "name": "Sonneberg",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
         "source": null,
         "notes": [],
@@ -6527,13 +6492,13 @@
         "id": "text7203",
         "name": "Doom Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -6562,13 +6527,13 @@
         "id": "text7204",
         "name": "Mount Arachnos",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Armies: Tomb Kings (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -6597,18 +6562,18 @@
         "id": "text1376",
         "name": "Griffon Peak",
         "category": "poi",
-        "dataset": "bretonnia_POI",
+        "dataset": "badlands_and_mountains_POI",
         "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": "Bretonnia",
+        "region": "Badlands & Mountains",
         "province": null,
         "source": null,
         "notes": [],
         "names": {
-          "de": "Griffon Peak",
-          "fr": "Pic Du Griffon",
-          "pl": "Szczyt Gryfa"
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -6632,18 +6597,18 @@
         "id": "text1377",
         "name": "Mont d'Or",
         "category": "poi",
-        "dataset": "bretonnia_POI",
+        "dataset": "badlands_and_mountains_POI",
         "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": "Bretonnia",
+        "region": "Badlands & Mountains",
         "province": null,
         "source": null,
         "notes": [],
         "names": {
-          "de": "Mont D'Or",
-          "fr": "Mont D'Or",
-          "pl": "Mont D'Or"
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -6702,13 +6667,13 @@
         "id": "text491",
         "name": "Kronfjall",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Sea of Claws",
         "notes": [],
         "names": {
           "de": null,
@@ -6772,13 +6737,13 @@
         "id": "text897",
         "name": "Vulture Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Citadel Journal 43",
         "notes": [],
         "names": {
           "de": null,
@@ -6807,13 +6772,13 @@
         "id": "text898",
         "name": "Eunuch Mountain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Citadel Journal 43",
         "notes": [],
         "names": {
           "de": null,
@@ -6842,13 +6807,13 @@
         "id": "text899",
         "name": "Eye of the Panther",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Citadel Journal 43",
         "notes": [],
         "names": {
           "de": null,
@@ -7087,13 +7052,13 @@
         "id": "copy_text_15944",
         "name": "Karag Mhonar (Shadow Mountain)",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Mountain Peak",
         "svg_type": "Mountain Peak",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -7234,6 +7199,41 @@
         "region": "Chaos Wastes",
         "province": null,
         "source": "Total War: Warhammer III",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3399",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.815593,
+          53.623373
+        ]
+      },
+      "properties": {
+        "id": "text3399",
+        "name": "Les Grandes Titons",
+        "category": "poi",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": "Badlands & Mountains",
+        "province": null,
+        "source": "Warmaster Magazine Issue 18",
         "notes": [],
         "names": {
           "de": null,
@@ -7752,13 +7752,13 @@
         "id": "text499",
         "name": "Oeragor",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Ruins",
         "svg_type": "Ruins",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Tribes and Tribulations",
         "notes": [],
         "names": {
           "de": null,
@@ -7766,9 +7766,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Oeragor",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Oeragor",
+          "description": "Oeragor was once the easternmost outpost of the Asur in the Old World. It was levelled during the War of Vengeance. The sigil of the city had been a rampant black griffon on an argent field.",
           "image": null
         }
       }
@@ -8942,13 +8942,13 @@
         "id": "text6865",
         "name": "Mourkain",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Ruins",
         "svg_type": "Ruins",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -8956,10 +8956,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Morgheim",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Morgheim",
+          "description": "At the heart of the Marshes of Madness in the Badlands lies the ruined necropolis now called Morgheim, originally known as the city of Mourkain or Morghum. \"Mourkain\" means \"the Dead City\" in the Strigany tongue. Once the capital of the kingdom of Strygos, Mourkain was founded by the necromancer Kadon shortly after he fell under the dominion of the Great Necromancer Nagash 's Crown of Sorcery. At one point the Strigoi realm reached as far as the Black Gulf, all controlled from Mourkain.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f7/Marshes_of_Madness.jpg/revision/latest?cb=20170905220010"
         }
       }
     },
@@ -9362,13 +9362,13 @@
         "id": "text1167",
         "name": "Da Green Idol",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ruins",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Greenskin Landmark",
         "svg_type": "Ruins",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Battles: Storm of Chaos (6th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -10419,6 +10419,76 @@
         "region": "Empire",
         "province": "Ostland",
         "source": "Warhammer Fantasy Roleplay 4e: Temple of Spite",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3290",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.927281,
+          46.856032
+        ]
+      },
+      "properties": {
+        "id": "text3290",
+        "name": "Waldwacht Ruins",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3378",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.842522,
+          48.459996
+        ]
+      },
+      "properties": {
+        "id": "text3378",
+        "name": "Moldberg Ruins",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": null,
+        "province": null,
+        "source": null,
         "notes": [],
         "names": {
           "de": null,
@@ -16415,7 +16485,7 @@
         "notes": [],
         "names": {
           "de": "Tempel Des Gesegneten Warrik",
-          "fr": "Temple De Warrik Le Béni",
+          "fr": "Temple De Warrik Le Bienheureux",
           "pl": "Świątynia Błogosławionego Warrika"
         },
         "wiki": {
@@ -16652,13 +16722,13 @@
         "id": "copy_text_15677-6",
         "name": "Holy Monastery of the Divine Origo",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "araby_POI",
+        "in_gazetteer": true,
         "type": "Religious Site",
         "svg_type": "Religious Site",
-        "region": null,
+        "region": "Araby",
         "province": null,
-        "source": null,
+        "source": "Total War: Warhammer II",
         "notes": [],
         "names": {
           "de": null,
@@ -17987,13 +18057,13 @@
         "id": "text3284",
         "name": "Holy Abbey of the Lady",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "bretonnia_POI",
+        "in_gazetteer": true,
         "type": "Religious Site",
         "svg_type": "Religious Site",
-        "region": null,
+        "region": "Bretonnia",
         "province": null,
-        "source": null,
+        "source": "Knight of the Realm (Novel) by Anthony Reynolds",
         "notes": [],
         "names": {
           "de": null,
@@ -20031,6 +20101,111 @@
           "de": "Bergwerk Rotterdam",
           "fr": "Mine De Roterstein",
           "pl": "Kopalnia Roterstein"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3441",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.347901,
+          48.501506
+        ]
+      },
+      "properties": {
+        "id": "text3441",
+        "name": "Allergrube Mines",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3442",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.843302,
+          47.318442
+        ]
+      },
+      "properties": {
+        "id": "text3442",
+        "name": "Grauen Mines",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3443",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.102661,
+          45.667441
+        ]
+      },
+      "properties": {
+        "id": "text3443",
+        "name": "Lormstadt Mine",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mine",
+        "svg_type": "Mine",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
         },
         "wiki": {
           "title": null,
@@ -22562,7 +22737,7 @@
         "names": {
           "de": "Messingbehälter",
           "fr": "Garde En Laiton",
-          "pl": "Donżon Mosiężny"
+          "pl": "Donżon Z Mosiądzu"
         },
         "wiki": {
           "title": "Brass Keep",
@@ -23297,7 +23472,7 @@
         "names": {
           "de": "Schloss",
           "fr": "Château De Schluessel",
-          "pl": "Zamek"
+          "pl": "Zamek Schlüsselschloss"
         },
         "wiki": {
           "title": "Schluesselschloss",
@@ -23890,7 +24065,7 @@
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "notes": [],
         "names": {
-          "de": "Schloss Grasgar",
+          "de": "Grasgar Castle",
           "fr": "Château De Grasgar",
           "pl": "Zamek Grasgar"
         },
@@ -26261,11 +26436,11 @@
         "id": "copy_text_15864",
         "name": "Fort Dwarrslav",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "darklands_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Darklands",
         "province": null,
         "source": null,
         "notes": [],
@@ -26296,11 +26471,11 @@
         "id": "copy_text_15865",
         "name": "Fort Dorznye-Vort",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "darklands_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Darklands",
         "province": null,
         "source": null,
         "notes": [],
@@ -27068,13 +27243,13 @@
         "id": "copy_text_15888",
         "name": "Tower of Llenog",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Fortification",
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -27138,13 +27313,13 @@
         "id": "copy_text_15890",
         "name": "High Spear",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27173,13 +27348,13 @@
         "id": "copy_text_15891",
         "name": "Ghoulstone Keep",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27208,13 +27383,13 @@
         "id": "copy_text_15892",
         "name": "High Hall",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27278,13 +27453,13 @@
         "id": "copy_text_15894",
         "name": "Citadelle Bouclia",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27313,13 +27488,13 @@
         "id": "copy_text_15895",
         "name": "Citadel of Gazul",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27348,13 +27523,13 @@
         "id": "copy_text_15896",
         "name": "Greyspire Fortress",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27383,13 +27558,13 @@
         "id": "copy_text_15897",
         "name": "Aegis Castle",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27418,13 +27593,13 @@
         "id": "copy_text_15898",
         "name": "Citadel of Myrmidia",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27432,10 +27607,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Citadel of Myrmidia",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Citadel_of_Myrmidia",
+          "description": "The Citadel of Myrmidia was the southernmost settlement active in the Border Princes in ca. 2276 IC. It was located right on the border of the Badlands along the Zandri Road. The Citadel of Myrmidia marked the last safe haven of Humanity on the edge of the Badlands.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/7b/Tor_Anrok_location.png/revision/latest?cb=20240501211856"
         }
       }
     },
@@ -27453,13 +27628,13 @@
         "id": "copy_text_15899",
         "name": "Reaver's Keep",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27486,15 +27661,15 @@
       },
       "properties": {
         "id": "copy_text_15900",
-        "name": "Chateau de Morsuil",
+        "name": "Château de Morsuil",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -27780,7 +27955,7 @@
         "notes": [],
         "names": {
           "de": "Drachenfälle",
-          "fr": "Les Chutes Du Dragon",
+          "fr": "Chutes Du Dragon",
           "pl": "Wodospady Smoka"
         },
         "wiki": {
@@ -29042,7 +29217,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
         "notes": [],
         "names": {
-          "de": "Sudengard Keep",
+          "de": "Sudengard-Festung",
           "fr": "Donjon De Sudengard",
           "pl": "Twierdza Sudengard"
         },
@@ -29663,13 +29838,13 @@
         "id": "text439",
         "name": "Nagashizzar",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -29677,10 +29852,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Nagashizzar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Nagashizzar",
+          "description": "Nagashizzar, which means \"Glory of Nagash\" in High Nehekharan, known also as the \"Cursed Pit,\" is one of the mightiest fortresses the world of Mallus has ever seen, built by the Great Necromancer, the Liche Lord Nagash. Built by the tireless labour of countless Undead, the castle rises nearly half a mile over the desert. It was excavated from the living rock of Cripple Peak in the southern Worlds Edge Mountains and the mountain top is its highest spire.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/46/Warhammer_Nagashizzar.jpg/revision/latest?cb=20170422215454"
         }
       }
     },
@@ -29698,13 +29873,13 @@
         "id": "text2167",
         "name": "Tower of Shadows",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -29733,13 +29908,13 @@
         "id": "text2169",
         "name": "Castle Sollandspeir",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -29768,13 +29943,13 @@
         "id": "text2170",
         "name": "Karlsburg Keep",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -29803,13 +29978,13 @@
         "id": "text2171",
         "name": "Castle Drakweir",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Fortification",
         "svg_type": "Fortification",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -34407,7 +34582,7 @@
         "source": "Warhammer Fantasy Roleplay 4e: Enemy in Shadows",
         "notes": [],
         "names": {
-          "de": "Fell Und Rüssel",
+          "de": "Fell Und Stamm",
           "fr": "La Peau Et Le Tronc",
           "pl": "Skóra I Pień"
         },
@@ -35774,7 +35949,7 @@
         "names": {
           "de": "Das Storchennest",
           "fr": "Le Nid De La Cigogne",
-          "pl": "Gniazdo Bocianie"
+          "pl": "Gniazdo Bociana"
         },
         "wiki": {
           "title": null,
@@ -37260,8 +37435,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.740929,
-          48.121134
+          4.739911,
+          48.120117
         ]
       },
       "properties": {
@@ -42983,7 +43158,7 @@
         "notes": [],
         "names": {
           "de": "Alle Schatten Flohen",
-          "fr": "Toutes Les Ombres S'Enfuirent",
+          "fr": "Toutes Les Ombres Ont Fui",
           "pl": "Wszystkie Cienie Uciekły"
         },
         "wiki": {
@@ -45201,6 +45376,566 @@
     },
     {
       "type": "Feature",
+      "id": "text3425",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.460775,
+          54.037395
+        ]
+      },
+      "properties": {
+        "id": "text3425",
+        "name": "The Hanged Man's Elbow",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3426",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.035523,
+          53.759685
+        ]
+      },
+      "properties": {
+        "id": "text3426",
+        "name": "The Merry Leper",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3427",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.482097,
+          53.506389
+        ]
+      },
+      "properties": {
+        "id": "text3427",
+        "name": "The Cloven Hoof",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3428",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.346761,
+          53.210368
+        ]
+      },
+      "properties": {
+        "id": "text3428",
+        "name": "The Headless Forester",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3429",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.930705,
+          53.30599
+        ]
+      },
+      "properties": {
+        "id": "text3429",
+        "name": "The Miner's Lantern",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3430",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.933716,
+          51.678386
+        ]
+      },
+      "properties": {
+        "id": "text3430",
+        "name": "The Nun and Blunderbuss",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3431",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.399658,
+          51.914389
+        ]
+      },
+      "properties": {
+        "id": "text3431",
+        "name": "The Hare and Hounds",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3432",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.845255,
+          51.658041
+        ]
+      },
+      "properties": {
+        "id": "text3432",
+        "name": "At the Forest Cross",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3433",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.792237,
+          50.225749
+        ]
+      },
+      "properties": {
+        "id": "text3433",
+        "name": "The Pewter Horn",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3434",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.306966,
+          50.668254
+        ]
+      },
+      "properties": {
+        "id": "text3434",
+        "name": "The Olde Ferryboat Inn",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3435",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.818725,
+          48.67037
+        ]
+      },
+      "properties": {
+        "id": "text3435",
+        "name": "The Olde Trip to Blackfire",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3436",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.828898,
+          49.129151
+        ]
+      },
+      "properties": {
+        "id": "text3436",
+        "name": "The Bull's Head",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3437",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.710897,
+          49.364136
+        ]
+      },
+      "properties": {
+        "id": "text3437",
+        "name": "The Halflng's Stockings",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3438",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9906,
+          45.618612
+        ]
+      },
+      "properties": {
+        "id": "text3438",
+        "name": "The Blind Beggar",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3439",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.329346,
+          45.339885
+        ]
+      },
+      "properties": {
+        "id": "text3439",
+        "name": "The Prince of Akendorf",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3440",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.273437,
+          46.383587
+        ]
+      },
+      "properties": {
+        "id": "text3440",
+        "name": "The Horse and Rider",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Coaching Inn",
+        "svg_type": "Coaching Inn",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "text20376",
       "geometry": {
         "type": "Point",
@@ -45913,11 +46648,11 @@
         "id": "copy_text_15946",
         "name": "The Dark Citadel",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "darklands_POI",
+        "in_gazetteer": true,
         "type": "Chaos Fortress",
         "svg_type": "Chaos Fortress",
-        "region": null,
+        "region": "Darklands",
         "province": null,
         "source": null,
         "notes": [],
@@ -47422,14 +48157,16 @@
         "id": "text810",
         "name": "The Beast Stone",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Chaos Shrine",
         "svg_type": "Chaos Shrine",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
-        "notes": [],
+        "source": "Warhammer: The Old World",
+        "notes": [
+          "herdstone"
+        ],
         "names": {
           "de": null,
           "fr": null,
@@ -48717,13 +49454,13 @@
         "id": "copy_text_15921",
         "name": "Asyrine Tower",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Middenland",
+        "source": "Andy Law (unofficial)",
         "notes": [],
         "names": {
           "de": null,
@@ -49032,13 +49769,13 @@
         "id": "copy_text_15958",
         "name": "Forge of the Old Ones",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
+        "type": "Other",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -49046,9 +49783,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Forge of the Old Ones",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Forge_of_the_Old_Ones",
+          "description": "On the isle of Albion, atop a great hill and only accessible by a treacherous path which winds through a deadly swamp, lies the Forge of the Old Ones. It is an ancient, tiered pyramid similar to those found in the temple-cities of the Lizardmen and on each tier are carved numerous symbols of the ancient people that once inhabited the island of Albion. Now the Forge of the Old Ones lies in a ruinous state and even the labours of the Truthsayers have not succeeded in stopping the ferocious weather conditions which exist on Albion from eroding the stones from which it was made.",
           "image": null
         }
       }
@@ -49102,13 +49839,13 @@
         "id": "copy_text_15960",
         "name": "Pillar of Og-Agog",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -49116,9 +49853,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Pillar of Og-Agog",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Pillar_of_Og-Agog",
+          "description": "The Pillar of Og-Agog, which in the native tongue of Albion translates as 'The ancient pillar of Heart Magic', is built at the very center of Albion. It can be seen towering high into the sky for many miles around and has become the gathering point for the native tribes of Albion. Legends say that long ago the image of a god was carved from stone at the top of the pillar a statue that the primitive natives worshiped with devotion.",
           "image": null
         }
       }
@@ -49137,13 +49874,13 @@
         "id": "copy_text_15961",
         "name": "Ring of Ogh",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -49172,13 +49909,13 @@
         "id": "copy_text_15962",
         "name": "Wight Barrows",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -49207,13 +49944,13 @@
         "id": "copy_text_15963",
         "name": "Giant's Causeway",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
+        "dataset": "albion_POI",
+        "in_gazetteer": true,
+        "type": "Other",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Albion",
         "province": null,
-        "source": null,
+        "source": "Warhammer Chronicles (2003) (7th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -49221,9 +49958,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Giant's Causeway",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Giant%27s_Causeway",
+          "description": "The Giant's Causeway is the home and primary gathering place of many of the isle of Albion 's native Giants. The most feared natives of the isle are without a doubt the towering Giants of Albion that walk the land. Whilst these lumbering behemoths dwell throughout Albion, the majority gather in the north of the isle at a place known as the Giant's Causeway.",
           "image": null
         }
       }
@@ -49242,13 +49979,13 @@
         "id": "copy_text_15966",
         "name": "Circle of the Sun",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -49256,10 +49993,10 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "title": "Circle of the Sun",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Circle_of_the_Sun",
+          "description": "The Circle of the Sun is an ancient Nehekharan fortress located in the Dragonback Mountains, built by order of the Tomb King Settra during the campaigns of conquest in the Badlands he fought in his mortal life.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/7b/Tor_Anrok_location.png/revision/latest?cb=20240501211856"
         }
       }
     },
@@ -49277,13 +50014,13 @@
         "id": "copy_text_15967",
         "name": "Kalkmir",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -49312,13 +50049,13 @@
         "id": "copy_text_15968",
         "name": "Eye of Arhok",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -49347,13 +50084,13 @@
         "id": "copy_text_15969",
         "name": "Karitamen's Tomb",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -49767,13 +50504,13 @@
         "id": "text517",
         "name": "Stigenak Skybridge",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Ancient Monoliths",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Other",
         "svg_type": "Ancient Monoliths",
-        "region": null,
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
         "notes": [],
         "names": {
           "de": null,
@@ -53166,13 +53903,13 @@
         "id": "text1284",
         "name": "Marchen's Henge",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Talabecland",
+        "source": "Warhammer Fantasy Battles 6th Edition: The Nemesis Crown",
         "notes": [],
         "names": {
           "de": null,
@@ -53378,13 +54115,13 @@
         "id": "text7167",
         "name": "Monument of Basth",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53448,13 +54185,13 @@
         "id": "text7171",
         "name": "Obelisk of Geheb",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53483,13 +54220,13 @@
         "id": "text7172",
         "name": "Idol of Ptra",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53518,13 +54255,13 @@
         "id": "text7173",
         "name": "Khsar's Column",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53553,13 +54290,13 @@
         "id": "text7174",
         "name": "Sekhmet's Needle",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53588,13 +54325,13 @@
         "id": "text2950",
         "name": "Monument of Tahoth",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53623,13 +54360,13 @@
         "id": "text2951",
         "name": "Eye of Usirian",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53658,13 +54395,13 @@
         "id": "text2953",
         "name": "Idol of Neru",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53693,13 +54430,13 @@
         "id": "text8903",
         "name": "Idol of Asaph",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53728,13 +54465,13 @@
         "id": "text16992",
         "name": "Monument of Qu'aph",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Obelisk",
         "svg_type": "Obelisk",
         "region": "Nehekhara",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53763,13 +54500,13 @@
         "id": "text16994",
         "name": "Obelisk of Ualatp",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Obelisk",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
         "svg_type": "Obelisk",
-        "region": "Nehekhara",
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53798,13 +54535,13 @@
         "id": "text16995",
         "name": "Djaf's Column",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Obelisk",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
         "svg_type": "Obelisk",
-        "region": "Nehekhara",
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53833,13 +54570,13 @@
         "id": "text16996",
         "name": "Obelisk of Phakth",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Obelisk",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
         "svg_type": "Obelisk",
-        "region": "Nehekhara",
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53868,13 +54605,13 @@
         "id": "text16997",
         "name": "Sokth's Needle",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Obelisk",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Ancient Monoliths",
         "svg_type": "Obelisk",
-        "region": "Nehekhara",
+        "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Warhammer: The Old World",
         "notes": [],
         "names": {
           "de": null,
@@ -53903,6 +54640,111 @@
         "id": "text7164",
         "name": "Great Pyramid of Settra",
         "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Khemri",
+        "source": "Warhammer Armies: Tomb Kings (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": "Great Pyramid of Settra",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Great_Pyramid_of_Settra",
+          "description": "The Great Pyramid of Settra was an immense monument built within Nehekhara. It was meant to be the final resting place of Settra, the Imperishable, whose body was interred in -2350 IC, in preparation for when he would arise to his Reign of Millions of Years.",
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.246022,
+          19.3699
+        ]
+      },
+      "properties": {
+        "id": "text7165",
+        "name": "Black Pyramid of Nagash",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Khemri",
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": "Black Pyramid of Nagash",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Black_Pyramid_of_Nagash",
+          "description": "The Black Pyramid was the greatest legacy of Nagash, the Great Necromancer, in the land of Khemri.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2c/Warhammer_Tomb_Kings_Black_Pyramid.jpg/revision/latest?cb=20160910065812"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3379",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.839554,
+          21.605255
+        ]
+      },
+      "properties": {
+        "id": "text3379",
+        "name": "Pyramid of Seheb",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Numas",
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3380",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.793519,
+          21.566414
+        ]
+      },
+      "properties": {
+        "id": "text3380",
+        "name": "Pyramid of Nuneb",
+        "category": "poi",
         "dataset": null,
         "in_gazetteer": false,
         "type": "Pyramid",
@@ -53926,24 +54768,339 @@
     },
     {
       "type": "Feature",
-      "id": "text7165",
+      "id": "text3381",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.223642,
-          19.445178
+          2.665482,
+          21.703082
         ]
       },
       "properties": {
-        "id": "text7165",
-        "name": "Black Pyramid of Nagash",
+        "id": "text3381",
+        "name": "Golden Pyramid of Tutankhanut",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Numas",
+        "source": "Total War: Warhammer II",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3382",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.05485,
+          11.687132
+        ]
+      },
+      "properties": {
+        "id": "text3382",
+        "name": "Pyramid of King Alcadizaar",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
         "type": "Pyramid",
         "svg_type": "Pyramid",
         "region": "Nehekhara",
         "province": null,
+        "source": "Total War: Warhammer II",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3400",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.839193,
+          19.597291
+        ]
+      },
+      "properties": {
+        "id": "text3400",
+        "name": "Pyramid of Ahtaf I",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Khemri",
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3401",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.47055,
+          25.511852
+        ]
+      },
+      "properties": {
+        "id": "text3401",
+        "name": "Pyramid of Amanhotep",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Zandri",
+        "source": "Dreadfleet Rulebook (Specialty Game)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3402",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.627604,
+          19.214801
+        ]
+      },
+      "properties": {
+        "id": "text3402",
+        "name": "Pyramid of Pharakh",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Khemri",
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.327474,
+          19.550496
+        ]
+      },
+      "properties": {
+        "id": "text3403",
+        "name": "Pyramid of Khetep",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Khemri",
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.266439,
+          11.974
+        ]
+      },
+      "properties": {
+        "id": "text3404",
+        "name": "Pyramid of Ahnosh",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Bhagar",
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3405",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.345784,
+          12.094035
+        ]
+      },
+      "properties": {
+        "id": "text3405",
+        "name": "Pyramid of Setep",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Bhagar",
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3406",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.44751,
+          11.719688
+        ]
+      },
+      "properties": {
+        "id": "text3406",
+        "name": "Pyramid of Ramssus",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Bhagar",
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3407",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.265951,
+          8.95276
+        ]
+      },
+      "properties": {
+        "id": "text3407",
+        "name": "Pyramid of Rakh-amn-hotep",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": "Rasetra",
         "source": null,
         "notes": [],
         "names": {

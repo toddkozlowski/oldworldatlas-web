@@ -668,9 +668,9 @@
         "region": "Bretonnia",
         "province": "Couronne",
         "estate": null,
-        "population": 129,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 1566,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Man O' War: Corsair (PC Game)",
         "tags": [],
@@ -6602,9 +6602,9 @@
         "region": "Bretonnia",
         "province": "Couronne",
         "estate": null,
-        "population": 83,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 1722,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Son and Heir (Short Story) by Ian Winterton",
         "tags": [],
@@ -17229,7 +17229,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -27119,7 +27121,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -28710,7 +28714,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -32247,8 +32253,8 @@
         "wiki": {
           "title": "Bergerac",
           "url": "https://warhammerfantasy.fandom.com/wiki/Bergerac",
-          "description": null,
-          "image": null
+          "description": "Bertrand the Brigand leads the Bowmen of Bergerac, a famed band of semi- outlawed Bretonnian archers.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/6e/Bogensch%C3%BCtzen_von_Bergerac.jpg/revision/latest?cb=20200531030129"
         },
         "svg_layer": "Bretonnia/Bordeleaux"
       }
@@ -38482,7 +38488,7 @@
         "wiki": {
           "title": "Wainfleet",
           "url": "https://warhammerfantasy.fandom.com/wiki/Wainfleet",
-          "description": null,
+          "description": "Geg of Wainfleet, also known as the \"Peasant Knight\", is one of the fabled grail knights of Bretonnia and the reigning lord of Wainfleet. Originally a simple farmhand, Geg became one of the few Bretonnian peasants to ever be granted knighthood, and the only peasant known to have supped from the legendary Holy Grail of the Lady of the Lake.",
           "image": null
         },
         "svg_layer": "Bretonnia/Bastonne"
@@ -38815,7 +38821,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -38852,9 +38860,9 @@
         "region": "Bretonnia",
         "province": "Parravon",
         "estate": null,
-        "population": 84,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 1015,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 1e: Return of the Lichemaster",
         "tags": [],
@@ -41051,7 +41059,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -43969,9 +43979,9 @@
         "region": "Bretonnia",
         "province": "Brionne",
         "estate": null,
-        "population": 207,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 1691,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Warhammer: Perilous Quest (5th Edition)",
         "tags": [],
@@ -48576,7 +48586,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -50004,9 +50016,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Viefin",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Viefin",
+          "description": "Few Humans choose to live in the Massif Orcal, but the Dukes of Quenelles encourage Human settlement in the hope of weakening the Orcs. Most villages are sacked within a few years, so ruined villages and castles are a common sight. However, a few have survived, and these are now very well fortified.",
           "image": null
         },
         "svg_layer": "Bretonnia/Quenelles"
@@ -55149,9 +55161,9 @@
         "region": "Bretonnia",
         "province": "Quenelles",
         "estate": null,
-        "population": 108,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 514,
+        "population_estimated": false,
+        "size_category": 2,
         "trade": null,
         "source": "Games Day & Golden Demon '97 France",
         "tags": [],
@@ -55168,8 +55180,8 @@
         "wiki": {
           "title": "Malmont",
           "url": "https://warhammerfantasy.fandom.com/wiki/Malmont",
-          "description": null,
-          "image": null
+          "description": "The Hermit Knight of Malmont is a Grail Knight who guards the Grail Chapel of Mount Malmont, in the Massif Orcal.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/fd/Hermithigherquality.jpeg/revision/latest?cb=20221117192220"
         },
         "svg_layer": "Bretonnia/Quenelles"
       }
@@ -58636,9 +58648,9 @@
         "region": "Bretonnia",
         "province": "Aquitaine",
         "estate": null,
-        "population": 130,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 2116,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Knights of the Grail",
         "tags": [],
@@ -59343,8 +59355,8 @@
         "wiki": {
           "title": "Aix Fronnard",
           "url": "https://warhammerfantasy.fandom.com/wiki/Aix_Fronnard",
-          "description": null,
-          "image": null
+          "description": "Sir Borlois was the Grail Knight protector of Aix Fronnard Chapel.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/3/3b/D9EBE6FA-3415-47DB-ABFC-F7811D8DBBF2.jpeg/revision/latest?cb=20181216232801"
         },
         "svg_layer": "Bretonnia/Carcassonne"
       }
@@ -66438,8 +66450,8 @@
         "wiki": {
           "title": "Antoch",
           "url": "https://warhammerfantasy.fandom.com/wiki/Antoch",
-          "description": null,
-          "image": null
+          "description": "The fortress-city of Antoch, also known as the \"Crusader City\", is the greatest of Bretonnia 's settlements outside of its own lands in the western Old World, located on the southern desert coast of Araby in the Gulf of Medes.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d0/AntochMap.png/revision/latest?cb=20180215014408"
         },
         "svg_layer": "Bretonnia"
       }

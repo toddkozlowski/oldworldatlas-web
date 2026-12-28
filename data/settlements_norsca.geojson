@@ -984,9 +984,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Fjaergardhold",
           "url": "https://warhammerfantasy.fandom.com/wiki/Fjaergardhold",
-          "description": null,
+          "description": "Fjaergardhold was a Norscan village inhabited since at least 1711 IC by the Fjaergard tribe. The village of Fjaergardhold was a small, tightly-knit settlement surrounded by a log palisade on three sides, with its southern edge opening to a small harbour along the shale beach of the Fjaergardfjord. The thirty-one huts and the central long hall formed the heart of this Norscan village.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -4768,9 +4768,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Suderholm",
           "url": "https://warhammerfantasy.fandom.com/wiki/Suderholm",
-          "description": null,
+          "description": "The Norscan port town of Suderholm has grown in wealth and power in recent years, for it is the home and base of Frydaal Chainmaker. The infamous Chaos Champion has successfully raided the coastline of the Westerland and brought home vast sums of prisoners and riches, ensuring the favour and support of both her people and the Ruinous Powers.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -4811,9 +4811,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Ormskaro",
           "url": "https://warhammerfantasy.fandom.com/wiki/Ormskaro",
-          "description": null,
+          "description": "Ormskaro is a coastal town nestled deep within a narrow, brooding fjord along the harsh shore of Norsca. Its position, guarded by steep cliffs and icy waters, has allowed it to grow around a natural harbour where longships lie anchored in patient rows. The settlement sprawls from the water's edge across mud‑churned lanes and uneven ground, an untidy blend of longhouses, wooden mead‑halls, weather‑beaten stone keeps, and brightly-coloured trader tents clustered like windblown debris.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -4854,9 +4854,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Ulfennik",
           "url": "https://warhammerfantasy.fandom.com/wiki/Ulfennik",
-          "description": null,
+          "description": "Ulfennik was a coastal town in Norsca, and the childhood home of the Chaos Lord Mortkin. It was razed to the ground in 2513 IC by Oleg von Raukov of Ostland, along with the town of Aarvik and 5 other villages. For this, Mortkin would swear vengeance against the von Raukovs, culminating in the Slaughter at Volganof campaign of 2515 IC.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -5628,9 +5628,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Iskvard",
           "url": "https://warhammerfantasy.fandom.com/wiki/Iskvard",
-          "description": null,
+          "description": "Iskvard is a Norscan port town nestled in a deep fjord, sheltered from the frequent storms that ravage the coasts of Norsca. This protection makes Iskvard a vital trading port for merchants from both Norsca and the Old World, who are protected throughout their stay by the hospitality of the ruling chieftain.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -5757,10 +5757,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Skjold",
           "url": "https://warhammerfantasy.fandom.com/wiki/Skjold",
-          "description": null,
-          "image": null
+          "description": "Skjold is a large port town and the tribal capital of the Bjornling tribes of Norsca, ruled by the enigmatic High King Ulfric Grondal, father of the infamous Aranessa Saltspite, the Pirate Queen of Sartosa.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/62/Warhammer_Skjold.png/revision/latest?cb=20221004114312"
         },
         "svg_layer": "Norsca"
       }
@@ -5800,7 +5800,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Kirkjugarður Langskipa",
           "url": "https://whfb.lexicanum.com/wiki/Kirkjugar%C3%B0ur_Langskipa",
           "description": null,
           "image": null
@@ -6359,9 +6359,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Skraevold",
           "url": "https://warhammerfantasy.fandom.com/wiki/Skraevold",
-          "description": null,
+          "description": "Skraevold is one of the southernmost villages of the Aeslings in Norsca, with a forest half a day's distance to the south-east of it. Its women go about their daily chores across muddy lanes, be it tossing feed to black-feathered chickens or gathering water from the well. A squat, cold building is used to butcher meat when not in use for torturing captives.",
           "image": null
         },
         "svg_layer": "Norsca"
@@ -21108,10 +21108,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Vinnskor",
           "url": "https://warhammerfantasy.fandom.com/wiki/Vinnskor",
-          "description": null,
-          "image": null
+          "description": "Vinnskor is the capital village of the Norscan tribe known as the Baersonlings. Its narrow, stone-edged lanes fill with people at the crack of dawn -- farmers and herdsmen trudging to tend the fields and shaggy cattle; women slogging their way to the mountain stream that winds its way past the village, using heavy hammers to crack the ice and ox-hide skins to gather water. Scrawny thralls are made to fell timber, their bodies barely covered by the mangy scraps of cloth and fur provided.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/71/Baersonling_Warhammer_Total_War.png/revision/latest?cb=20190104221827"
         },
         "svg_layer": "Norsca"
       }

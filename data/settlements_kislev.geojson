@@ -261,9 +261,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zavstra",
           "url": "https://warhammerfantasy.fandom.com/wiki/Zavstra",
-          "description": null,
+          "description": "Zavstra is a town on the border with the Empire and is sometimes included in the Southern Oblast. However, its openness to the people of the Empire means it fits better with western culture. The old town was completely destroyed in the Storm of Chaos, along with most of the population.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -347,9 +347,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Gerslev",
           "url": "https://warhammerfantasy.fandom.com/wiki/Gerslev",
-          "description": null,
+          "description": "Gerslev is the stereotypical provincial town, the place that bungling country bumpkins come from in the jokes told in the City of Kislev. The citizens know this and try to break the stereotype by achieving the heights of culture and fashion. Unfortunately, these attempts just make the jokes worse, as they are mocked as know-nothing provincials who try too hard.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -519,9 +519,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Resov",
           "url": "https://warhammerfantasy.fandom.com/wiki/Resov",
-          "description": null,
+          "description": "Resov is a fairly large stanitsa that is noted for its isolationism. It has walls, and travellers are not allowed inside without very good reason. Those who have gone inside report every home was shut and barred and that they saw almost no one on the streets.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -648,9 +648,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Vitevo",
           "url": "https://warhammerfantasy.fandom.com/wiki/Vitevo",
-          "description": null,
+          "description": "Vitevo is a bleak little community built up to support the penal colony assembled to work in the Tzarina's salt mines. A place of unforgiving and cruel labor, everyone who descends into the mines is an indentured servant, a convicted criminal whose lot it is to work off the debt of his crimes. The nature of the workers makes Vitevo a rather unusual town since it does not produce its own rota.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -1336,9 +1336,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Milkavala",
           "url": "https://warhammerfantasy.fandom.com/wiki/Milkavala",
-          "description": null,
+          "description": "Milkavala was a perfectly ordinary settlement, either a large tirsa or a small stanitsa depending on who’s talking. It raised a small rota of winged lancers but normally sent them to the pulk in co-operation with neighbouring tirsas. The only notable feature was the Temple of Dazh, where a genuine eternal flame had been maintained for decades, something very unusual outside the cities.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -1508,10 +1508,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Krasicyno",
           "url": "https://warhammerfantasy.fandom.com/wiki/Krasicyno",
-          "description": null,
-          "image": null
+          "description": "Krasicyno is a stanitsa in the east of the Northern Oblast, noted as the site of one of the major battles of the Storm of Chaos where a large force under the High Zar Okkodai Tarsus was shattered by combined Kislevite and Empire forces. The battlefield—which is only a short distance north of the town, in and around a thorn wood—is possibly the most haunted battlefield left by the Incursion. Whenever Mórrslieb is full, warriors can be seen fighting over the same ground, only the forces of the north seem to be winning.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/7c/StormofChaosOpeningMap1.jpg/revision/latest?cb=20230816170625"
         },
         "svg_layer": "Kislev"
       }
@@ -2024,9 +2024,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Sepukzy",
           "url": "https://warhammerfantasy.fandom.com/wiki/Sepukzy",
-          "description": null,
+          "description": "Sepukzy is one of the largest settled groups of Ungols in Kislev and has no permanent Gospodar residents. The stanitsa supplies its horse archers to the pulks, but they are not up to the standards of the true nomads; the residents are debating raising a rota of winged lancers instead, but traditionalists are strongly opposed. The hags are very strong in Sepukzy, and several old mothers reside here.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -2067,9 +2067,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Ramaejk",
           "url": "https://warhammerfantasy.fandom.com/wiki/Ramaejk",
-          "description": null,
+          "description": "The stanitsa of Ramaejk was among the first to be destroyed by the high chieftain Aelfric Cyenwulf, favoured lieutenant of Archaon. At his command, every living soul had their bellies cut open, before being impaled on the sharpened pine logs of the stanitsa's defensive wall. Carrion birds feasted on the still-living bodies for days after, and the scene had been left a monument to the triumph of a monster.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -2110,9 +2110,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Volksgrad",
           "url": "https://warhammerfantasy.fandom.com/wiki/Volksgrad",
-          "description": null,
+          "description": "Volksgrad is the last major settlement before the High Pass and, thus, the place where outbound caravans do their last bit of re-supplying and celebrating—or their first bit after coming back. As a result, entertainment and travelling supplies are very expensive, whilst exotic imports from distant Cathay are relatively cheap. The stanitsa is also the target for repeated Greenskin raids and has high walls as a result.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -2282,9 +2282,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zvenilev",
           "url": "https://warhammerfantasy.fandom.com/wiki/Zvenilev",
-          "description": null,
+          "description": "Zvenilev is incredibly remote, located in the depths of a forest in the Czegniks. Some people are unconvinced it even exists, and very few people can back up claims to have been there. The settlement is more of a fortress than a tirsa, populated almost entirely by the chekist and, it is said, a handful of ice witches.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -2411,9 +2411,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Leblya",
           "url": "https://warhammerfantasy.fandom.com/wiki/Leblya",
-          "description": null,
+          "description": "Leblya is one of the largest Kislevite settlements in the Troll Country and probably the most significant as it is often designated as a mustering or fall-back point for the pulk. As a result, almost anyone raised in the Troll Country knows how to get there, which makes it good as a general meeting point. The stanitsa is built around an old Scythian mound, and the settlement’s zal, or main meeting hall, is built atop the mound.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -2454,9 +2454,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zoishenk",
           "url": "https://warhammerfantasy.fandom.com/wiki/Zoishenk",
-          "description": null,
+          "description": "Zoishenk is probably the largest settlement in the Northern Oblast, a cattletown with a solid stockade and a defensible position on the Tobol. It is a popular mustering point for pulks, as it is on the edge of the Troll Country, which is where the pulks typically head. During the Chaos Incursion, it mustered troops from the north and headed south.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -15231,9 +15231,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Enisov",
           "url": "https://warhammerfantasy.fandom.com/wiki/Enisov",
-          "description": null,
+          "description": "Enisov is a Kislevite village nestled in a valley, overlooked by the brooding fortress of its boyar, Stepan Krasnyi. The sheltered valley floor is farmed for arable crops, and sheep and cows graze on the slopes. The inhabitants avoid climbing to the tops of the hills, convinced there are terrible monsters lurking and ready to pounce as soon as they discover the village’s location.",
           "image": null
         },
         "svg_layer": "Kislev"
@@ -20032,10 +20032,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zhidovsk",
           "url": "https://warhammerfantasy.fandom.com/wiki/Zhidovsk",
-          "description": null,
-          "image": null
+          "description": "There's only one settlement of consequence in the shadows of the Crags of Shargun — Zhidovsk. Even though it is regarded as a major trade centre by folks living here, it is quite tiny by Empire standards, being home to about 50 souls. Under normal circumstances, Zhidovsk sees regular traffic from trappers and furriers, the occasional prospector, and rarely, travellers.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/7f/Zhidovsk_Environs_Map.png/revision/latest?cb=20180827193934"
         },
         "svg_layer": "Kislev"
       }

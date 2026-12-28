@@ -2007,7 +2007,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -5757,7 +5759,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Wusterburg",
           "url": "https://whfb.lexicanum.com/wiki/Wusterburg",
           "description": null,
           "image": null
@@ -6230,7 +6232,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Geschburg",
           "url": "https://whfb.lexicanum.com/wiki/Geschburg",
           "description": null,
           "image": null
@@ -6746,7 +6748,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Mittleresdorf",
           "url": "https://whfb.lexicanum.com/wiki/Mittleresdorf",
           "description": null,
           "image": null
@@ -24591,7 +24593,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Ravenstein",
           "url": "https://whfb.lexicanum.com/wiki/Ravenstein",
           "description": null,
           "image": null
@@ -24634,7 +24636,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Garndorf",
           "url": "https://whfb.lexicanum.com/wiki/Garndorf",
           "description": null,
           "image": null
@@ -25107,7 +25109,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Volgen",
           "url": "https://whfb.lexicanum.com/wiki/Volgen",
           "description": null,
           "image": null
@@ -26540,8 +26542,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.20437,
-          52.044467
+          3.200301,
+          52.040398
         ]
       },
       "properties": {
@@ -27429,7 +27431,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Krugenheim",
           "url": "https://whfb.lexicanum.com/wiki/Krugenheim",
           "description": null,
           "image": null
@@ -28891,7 +28893,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Heldenhame",
           "url": "https://whfb.lexicanum.com/wiki/Heldenhame",
           "description": null,
           "image": null
@@ -38128,7 +38130,7 @@
         "source": "Warhammer Monthly 79",
         "tags": [],
         "notes": [
-          "major skaven under-city"
+          "skaven"
         ],
         "history": {
           "province_2512": null,
@@ -38903,7 +38905,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -39041,7 +39045,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Battle of Baltheim",
           "url": "https://whfb.lexicanum.com/wiki/Battle_of_Baltheim",
           "description": null,
           "image": null
@@ -39658,7 +39662,7 @@
         "type": "Point",
         "coordinates": [
           4.576738,
-          48.707651
+          48.703581
         ]
       },
       "properties": {
@@ -40216,7 +40220,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.47449,
+          4.476525,
           48.763997
         ]
       },
@@ -42696,7 +42700,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Sigmaringen",
           "url": "https://whfb.lexicanum.com/wiki/Sigmaringen",
           "description": null,
           "image": null
@@ -42868,10 +42872,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Helfurt",
           "url": "https://warhammerfantasy.fandom.com/wiki/Helfurt",
-          "description": null,
-          "image": null
+          "description": "Helfurt is situated on a low plateau beneath the ruined pre- Imperial fortress called Mistgarten and won't be found on any map. Higher still up the mountainside sits the comparatively modern Castle Helfurt from which the small barony is ruled. Over the past several years, Baroness Lydia von Carstein has used her dead husband's fortune to refurbish the castle and revitalise the village.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/54/Helfurt_Map.png/revision/latest?cb=20180826165205"
         },
         "svg_layer": "Empire/Stirland"
       }
@@ -44932,7 +44936,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Halstedt",
           "url": "https://whfb.lexicanum.com/wiki/Halstedt",
           "description": null,
           "image": null
@@ -48802,7 +48806,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Franzen",
           "url": "https://whfb.lexicanum.com/wiki/Franzen",
           "description": null,
           "image": null
@@ -60971,10 +60975,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Barony of Böhrn",
           "url": "https://warhammerfantasy.fandom.com/wiki/Barony_of_B%C3%B6hrn",
-          "description": null,
-          "image": null
+          "description": "The Barony of Böhrn is a Reikland estate. Its ruler is Baroness Agetta von Böhrn, a direct vassal of the Grand Prince of Reikland. Located in Vorbergland, it it is west of Ubersreik and the Duchy of Wallenstein.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/45/Bohrn.png/revision/latest?cb=20180903015030"
         },
         "svg_layer": "Empire/Reikland/Duchy of Hopfberg"
       }
@@ -71291,7 +71295,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Walfen",
           "url": "https://whfb.lexicanum.com/wiki/Walfen",
           "description": null,
           "image": null
@@ -71721,7 +71725,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "The Mad Men of Gotheim",
           "url": "https://whfb.lexicanum.com/wiki/The_Mad_Men_of_Gotheim",
           "description": null,
           "image": null
@@ -71850,7 +71854,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Messingen",
           "url": "https://whfb.lexicanum.com/wiki/Messingen",
           "description": null,
           "image": null
@@ -71893,7 +71897,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Grausee",
           "url": "https://whfb.lexicanum.com/wiki/Grausee",
           "description": null,
           "image": null
@@ -71979,7 +71983,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Hugeldal",
           "url": "https://whfb.lexicanum.com/wiki/Hugeldal",
           "description": null,
           "image": null
@@ -72280,10 +72284,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Steirlich Manor",
           "url": "https://warhammerfantasy.fandom.com/wiki/Steirlich_Manor",
-          "description": null,
-          "image": null
+          "description": "Steirlich Manor is a fortified manor house located in the Duchy of Grauwerk, on a windswept ridge in the southern slopes of the Hägercrybs. Its ruler is Graf Steirlich von Bruner. The land was gifted to the Graf's ancestor, also named Steirlich von Bruner, by Emperor Mandred Ratslayer in 1138 IC.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d0/Steirlich_Manor.png/revision/latest?cb=20180915040049"
         },
         "svg_layer": "Empire/Reikland/Duchy of Ubersreik"
       }
@@ -73226,7 +73230,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Grunwächt",
           "url": "https://whfb.lexicanum.com/wiki/Grunw%C3%A4cht",
           "description": null,
           "image": null
@@ -77784,7 +77788,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Blutroch",
           "url": "https://whfb.lexicanum.com/wiki/Blutroch",
           "description": null,
           "image": null
@@ -79538,7 +79542,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven:Under-Altdorf"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -84492,7 +84498,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Kohlitz",
           "url": "https://whfb.lexicanum.com/wiki/Kohlitz",
           "description": null,
           "image": null
@@ -84578,7 +84584,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Nagenhof",
           "url": "https://whfb.lexicanum.com/wiki/Nagenhof",
           "description": null,
           "image": null
@@ -85610,7 +85616,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Remer",
           "url": "https://whfb.lexicanum.com/wiki/Remer",
           "description": null,
           "image": null
@@ -93909,7 +93915,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Defence of Alderfen",
           "url": "https://whfb.lexicanum.com/wiki/Defence_of_Alderfen",
           "description": null,
           "image": null
@@ -93995,7 +94001,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Nachtdorf",
           "url": "https://whfb.lexicanum.com/wiki/Nachtdorf",
           "description": null,
           "image": null
@@ -95844,7 +95850,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Battle of Horstenbad",
           "url": "https://whfb.lexicanum.com/wiki/Battle_of_Horstenbad",
           "description": null,
           "image": null
@@ -95887,7 +95893,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Siege of Felph",
           "url": "https://whfb.lexicanum.com/wiki/Siege_of_Felph",
           "description": null,
           "image": null
@@ -96618,7 +96624,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Vandengart",
           "url": "https://whfb.lexicanum.com/wiki/Vandengart",
           "description": null,
           "image": null
@@ -100445,7 +100451,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Grünackeren",
           "url": "https://whfb.lexicanum.com/wiki/Gr%C3%BCnackeren",
           "description": null,
           "image": null
@@ -101176,7 +101182,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Wendorf",
           "url": "https://whfb.lexicanum.com/wiki/Wendorf",
           "description": null,
           "image": null
@@ -106809,7 +106815,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Battle of Nebelheim",
           "url": "https://whfb.lexicanum.com/wiki/Battle_of_Nebelheim",
           "description": null,
           "image": null
@@ -108787,7 +108793,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Battle of Kriegfeld Castle",
           "url": "https://whfb.lexicanum.com/wiki/Battle_of_Kriegfeld_Castle",
           "description": null,
           "image": null
@@ -109346,7 +109352,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Beeckerhoven",
           "url": "https://whfb.lexicanum.com/wiki/Beeckerhoven",
           "description": null,
           "image": null
@@ -109518,7 +109524,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zelebhorn",
           "url": "https://whfb.lexicanum.com/wiki/Zelebhorn",
           "description": null,
           "image": null
@@ -109647,7 +109653,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Grafenrich",
           "url": "https://whfb.lexicanum.com/wiki/Grafenrich",
           "description": null,
           "image": null
@@ -109690,7 +109696,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Oldenlitz",
           "url": "https://whfb.lexicanum.com/wiki/Oldenlitz",
           "description": null,
           "image": null
@@ -110163,7 +110169,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Frote",
           "url": "https://whfb.lexicanum.com/wiki/Frote",
           "description": null,
           "image": null
@@ -110593,7 +110599,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Stavern",
           "url": "https://whfb.lexicanum.com/wiki/Stavern",
           "description": null,
           "image": null
@@ -111152,7 +111158,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Auld Troldved",
           "url": "https://whfb.lexicanum.com/wiki/Auld_Troldved",
           "description": null,
           "image": null
@@ -111238,7 +111244,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Skogholm",
           "url": "https://whfb.lexicanum.com/wiki/Skogholm",
           "description": null,
           "image": null
@@ -117430,7 +117436,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Troldved",
           "url": "https://whfb.lexicanum.com/wiki/Troldved",
           "description": null,
           "image": null
@@ -120239,7 +120245,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.235277,
+          6.231208,
           48.112859
         ]
       },
@@ -121300,7 +121306,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Ahlenhof",
           "url": "https://whfb.lexicanum.com/wiki/Ahlenhof",
           "description": null,
           "image": null
@@ -122194,7 +122200,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -122676,7 +122684,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Pfeifeldorf",
           "url": "https://whfb.lexicanum.com/wiki/Pfeifeldorf",
           "description": null,
           "image": null
@@ -124052,7 +124060,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Grubentreich",
           "url": "https://whfb.lexicanum.com/wiki/Grubentreich",
           "description": null,
           "image": null
@@ -124138,7 +124146,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Norderingen",
           "url": "https://whfb.lexicanum.com/wiki/Norderingen",
           "description": null,
           "image": null
@@ -124310,7 +124318,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Elsterweld",
           "url": "https://whfb.lexicanum.com/wiki/Elsterweld",
           "description": null,
           "image": null
@@ -124396,7 +124404,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Schoninghagen",
           "url": "https://whfb.lexicanum.com/wiki/Schoninghagen",
           "description": null,
           "image": null
@@ -126795,7 +126803,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 2e: Sigmar's Heirs",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,
@@ -133239,7 +133249,7 @@
         "region": "Empire",
         "province": "Middenland",
         "estate": null,
-        "population": 2523,
+        "population": 1523,
         "population_estimated": false,
         "size_category": 3,
         "trade": null,
@@ -136264,7 +136274,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Blüdhof",
           "url": "https://whfb.lexicanum.com/wiki/Bl%C3%BCdhof",
           "description": null,
           "image": null
@@ -141897,7 +141907,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Breder",
           "url": "https://whfb.lexicanum.com/wiki/Breder",
           "description": null,
           "image": null
@@ -144434,7 +144444,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Fort Denkh",
           "url": "https://whfb.lexicanum.com/wiki/Fort_Denkh",
           "description": null,
           "image": null
@@ -147229,7 +147239,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Wuppertal",
           "url": "https://whfb.lexicanum.com/wiki/Wuppertal",
           "description": null,
           "image": null
@@ -147616,7 +147626,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Lengenfeld",
           "url": "https://whfb.lexicanum.com/wiki/Lengenfeld",
           "description": null,
           "image": null
@@ -147831,7 +147841,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Hocheleben",
           "url": "https://whfb.lexicanum.com/wiki/Hocheleben",
           "description": null,
           "image": null
@@ -147874,7 +147884,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Pfungzig",
           "url": "https://whfb.lexicanum.com/wiki/Pfungzig",
           "description": null,
           "image": null
@@ -148648,7 +148658,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Agbeiten",
           "url": "https://whfb.lexicanum.com/wiki/Agbeiten",
           "description": null,
           "image": null
@@ -149809,7 +149819,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Loningbruck",
           "url": "https://whfb.lexicanum.com/wiki/Loningbruck",
           "description": null,
           "image": null
@@ -153507,7 +153517,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Bernloch",
           "url": "https://whfb.lexicanum.com/wiki/Bernloch",
           "description": null,
           "image": null
@@ -159183,7 +159193,7 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Bolgen",
           "url": "https://whfb.lexicanum.com/wiki/Bolgen",
           "description": null,
           "image": null

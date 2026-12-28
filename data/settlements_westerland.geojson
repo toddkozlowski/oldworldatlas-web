@@ -1663,7 +1663,9 @@
         "trade": null,
         "source": "Warhammer Fantasy Roleplay 1e: Marienburg - Sold Down the River",
         "tags": [],
-        "notes": [],
+        "notes": [
+          "skaven \"Bitter Stink (Under-Marienburg)"
+        ],
         "history": {
           "province_2512": null,
           "province_2276": null,

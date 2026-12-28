@@ -38,10 +38,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Zandri",
           "url": "https://warhammerfantasy.fandom.com/wiki/Zandri",
-          "description": null,
-          "image": null
+          "description": "Zandri, the \"Fleetport of Terror,\" once known as \"The City of the Waves,\" was once a wealthy and powerful port city of Nehekhara, now the realm of the Undead Tomb Kings called the Land of the Dead. Zandri commands the waters off the coast of the Great Mortis Delta. Qu'aph, the god of serpents and subtlety in the Nehekharan Pantheon, is the patron god of the city.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0e/IconOfZandriWarhammerTheOldWorld.webp/revision/latest?cb=20240123222508"
         },
         "svg_layer": "Nehekhara"
       }
@@ -81,10 +81,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Lybaras",
           "url": "https://warhammerfantasy.fandom.com/wiki/Lybaras",
-          "description": null,
-          "image": null
+          "description": "Lybaras (pronounced \"LEE-bah-rahs\"), called the \"Tomb City of Asaph\", also known as \"Lybaras the Magnificent,\" \"Lybaras Which Guards the Sea\", and the \"City of Scholars\", was one of several powerful city-states of ancient Nehekhara, once renowned for the quality of its scholars and the many wondrous inventions they created. It is ruled by the Tomb Queen Khalida Neferher, the Undead champion of Asaph, goddess of vengeance, magic and serpents in the Nehekharan Pantheon.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1a/Flag_of_Lybaras.webp/revision/latest?cb=20230609162112"
         },
         "svg_layer": "Nehekhara"
       }
@@ -124,10 +124,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Mahrak",
           "url": "https://warhammerfantasy.fandom.com/wiki/Mahrak",
-          "description": null,
-          "image": null
+          "description": "Mahrak, once called the \"City of Hope\", and considered in ancient times as the birthplace of the religion of the Nehekharan Pantheon, is now known as the \"City of Decay,\" one of the ancient city-states of the Land of the Dead, the fallen Human realm of Nehekhara.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/IconOfMahrakWarhammerTheOldWorld.webp/revision/latest?cb=20240123155801"
         },
         "svg_layer": "Nehekhara"
       }
@@ -138,8 +138,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.668237,
-          22.143127
+          17.68207,
+          22.096803
         ]
       },
       "properties": {
@@ -167,10 +167,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Lahmia",
           "url": "https://warhammerfantasy.fandom.com/wiki/Lahmia",
-          "description": null,
-          "image": null
+          "description": "Lahmia, once known as the strange and decadent \"City of the Dawn\", and today better known as the \"Cursed City\", was one of the ancient city-states that together comprised the great Human empire of Nehekhara, now called the Land of the Dead. The necropolis of Lahmia is located east of the Worlds Edge Mountains, north of Lybaras and the mountains of the Devil's Backbone, south of the Straits of Nagash, along the Bitter Sea, formerly known as the Crystal Sea. It was in Lahmia that the first true Vampires and the founders of all their bloodlines appeared.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c1/Lahmia.png/revision/latest?cb=20160723001849"
         },
         "svg_layer": "Nehekhara"
       }
@@ -210,10 +210,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Quatar",
           "url": "https://warhammerfantasy.fandom.com/wiki/Quatar",
-          "description": null,
-          "image": null
+          "description": "Quatar, known as the \"Palace of Corpses,\" is one of the ancient city-states of the lost Human realm of Nehekhara. It was once known as the \"White Palace,\" and renowned as the guardian of the royal tombs of the Valley of Kings that is now known as the Charnel Valley. Founded in the earliest days of Nehekhara, the palace of Quatar was once one of the wealthiest city-states of the Great Land.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5b/IconOfQuatarWarhammerTheOldWorld.webp/revision/latest?cb=20240123213312"
         },
         "svg_layer": "Nehekhara"
       }
@@ -253,96 +253,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Khemri",
           "url": "https://warhammerfantasy.fandom.com/wiki/Khemri",
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7164",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.917735,
-          19.317491
-        ]
-      },
-      "properties": {
-        "id": "text7164",
-        "name": "Great Pyramid of Settra",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 290,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7165",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.079193,
-          19.394315
-        ]
-      },
-      "properties": {
-        "id": "text7165",
-        "name": "Black Pyramid of Nagash",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 133,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "description": "Khemri, called the \"City of Kings,\" the \"Land of Khemri,\" and in ancient times \"The Living City,\" was once the capital of the empire of the Tomb King Settra, jewel in the crown of the ancient Human land of Nehekhara and the greatest and most powerful of its city-states.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/4e/Khemri_Flag.webp/revision/latest?cb=20230609160107"
         },
         "svg_layer": "Nehekhara"
       }
@@ -382,96 +296,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Bhagar",
           "url": "https://warhammerfantasy.fandom.com/wiki/Bhagar",
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7167",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.559579,
-          10.187694
-        ]
-      },
-      "properties": {
-        "id": "text7167",
-        "name": "Monument of Basth",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 227,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7168",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.618718,
-          9.300122
-        ]
-      },
-      "properties": {
-        "id": "text7168",
-        "name": "Idol of Shapesh",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 353,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "description": "Bhagar, called the \"Eternal Necropolis\", is one of the city-states of ancient Nehekhara now ruled by the Undead Tomb Kings, located in the southern Land of the Dead.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/3/39/IconOfBhagarWarhammerTheOldWorld.webp/revision/latest?cb=20240123203829"
         },
         "svg_layer": "Nehekhara"
       }
@@ -497,178 +325,6 @@
         "province": null,
         "estate": null,
         "population": 105,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7171",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.154039,
-          12.588908
-        ]
-      },
-      "properties": {
-        "id": "text7171",
-        "name": "Obelisk of Geheb",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 59,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7172",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.666667,
-          15.172812
-        ]
-      },
-      "properties": {
-        "id": "text7172",
-        "name": "Idol of Ptra",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 220,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7173",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.0,
-          18.620729
-        ]
-      },
-      "properties": {
-        "id": "text7173",
-        "name": "Khsar's Column",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 153,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text7174",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.375,
-          22.079059
-        ]
-      },
-      "properties": {
-        "id": "text7174",
-        "name": "Sekhmet's Needle",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 81,
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
@@ -855,10 +511,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Numas",
           "url": "https://warhammerfantasy.fandom.com/wiki/Numas",
-          "description": null,
-          "image": null
+          "description": "Numas, called the \"Scarab City,\" is one of the few cities within the Land of the Dead -- ancient Nehekhara -- that still bears the living within its walls. It was once known as the \"Breadbasket of the Kingdom.\"",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b9/Flag_of_Numas.png/revision/latest?cb=20230609160934"
         },
         "svg_layer": "Nehekhara"
       }
@@ -941,96 +597,10 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Rasetra",
           "url": "https://warhammerfantasy.fandom.com/wiki/Rasetra",
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text2950",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.465787,
-          8.288869
-        ]
-      },
-      "properties": {
-        "id": "text2950",
-        "name": "Monument of Tahoth",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 227,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text2951",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.877245,
-          7.794078
-        ]
-      },
-      "properties": {
-        "id": "text2951",
-        "name": "Eye of Usirian",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 313,
-        "population_estimated": true,
-        "size_category": 2,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
+          "description": "Rasetra, also known as the \"Fortress of Vengeful Souls,\" is one of the ancient city-states of the lost Human realm of Nehekhara, now the Land of the Dead. Built during the reign of King Rakhash of the Second Dynasty of Khemri, the city was built as a bulwark against the creatures of the southern jungles of the Southlands and was the farthest away from the internal warfare of Nehekhara's city-states, making it the last to usually be conquered. By the time of the Third Dynasty of Khemri, the city was once more conquered by King Khetep, as was all of Nehekhara, but the city's forces joined in the attack on Khemri during the reign of Nagash, Khetep's son.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c5/IconOfRasetraWarhammerTheOldWorld.webp/revision/latest?cb=20240123184734"
         },
         "svg_layer": "Nehekhara"
       }
@@ -1080,92 +650,6 @@
     },
     {
       "type": "Feature",
-      "id": "text2953",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.68011,
-          11.591095
-        ]
-      },
-      "properties": {
-        "id": "text2953",
-        "name": "Idol of Neru",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 85,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text8903",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.869883,
-          19.472391
-        ]
-      },
-      "properties": {
-        "id": "text8903",
-        "name": "Idol of Asaph",
-        "category": "settlement",
-        "dataset": "nehekhara",
-        "in_gazetteer": false,
-        "type": null,
-        "region": "Nehekhara",
-        "province": null,
-        "estate": null,
-        "population": 93,
-        "population_estimated": true,
-        "size_category": 1,
-        "trade": null,
-        "source": null,
-        "tags": [],
-        "notes": [],
-        "history": {
-          "province_2512": null,
-          "province_2276": null,
-          "ruler_2515": null,
-          "ruler_2512": null,
-          "ruler_2276": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        },
-        "svg_layer": "Nehekhara"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text908",
       "geometry": {
         "type": "Point",
@@ -1188,7 +672,7 @@
         "population_estimated": true,
         "size_category": 1,
         "trade": null,
-        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "source": "Warhammer Fantasy Battles: Blood in the Badlands (8th Edition)",
         "tags": [],
         "notes": [],
         "history": {
@@ -1199,9 +683,9 @@
           "ruler_2276": null
         },
         "wiki": {
-          "title": null,
+          "title": "Naqqara",
           "url": "https://warhammerfantasy.fandom.com/wiki/Naqqara",
-          "description": null,
+          "description": "Naqqara is a tomb-city of Nehekhara nestled between the Dragonback Mountains and the Blind River of the Marshes of Madness. It was a city-state of power in the Badlands, ruled by King Nekhenaten VI.",
           "image": null
         },
         "svg_layer": "Nehekhara"

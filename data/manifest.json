@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated": "2026-12-26T11:45:54",
+  "generated": "2026-12-28T18:40:15",
   "files": {
     "settlements_empire.geojson": {
       "features": 3710,
@@ -43,8 +43,8 @@
       "in_gazetteer": 1
     },
     "settlements_karaz_ankor.geojson": {
-      "features": 313,
-      "in_gazetteer": 185
+      "features": 314,
+      "in_gazetteer": 187
     },
     "settlements_wood_elves.geojson": {
       "features": 82,
@@ -59,15 +59,19 @@
       "in_gazetteer": 3
     },
     "settlements_skavendom.geojson": {
-      "features": 29,
-      "in_gazetteer": 22
+      "features": 32,
+      "in_gazetteer": 26
+    },
+    "settlements_ulthuan.geojson": {
+      "features": 234,
+      "in_gazetteer": 87
     },
     "points_of_interest.geojson": {
-      "features": 1537,
-      "in_gazetteer": 661
+      "features": 1570,
+      "in_gazetteer": 783
     },
     "region_labels.geojson": {
-      "features": 135,
+      "features": 139,
       "in_gazetteer": 101
     },
     "tribes.geojson": {
@@ -75,12 +79,12 @@
       "in_gazetteer": 183
     },
     "geographic_features.geojson": {
-      "features": 692,
+      "features": 696,
       "in_gazetteer": 559
     },
     "rivers.geojson": {
-      "features": 296,
-      "in_gazetteer": 296
+      "features": 304,
+      "in_gazetteer": 300
     }
   }
 }
