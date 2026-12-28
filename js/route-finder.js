@@ -303,7 +303,7 @@ const RouteFinder = {
         let active = -1;
         const showMatches = () => {
             const text = input.value;
-            matches = r.search(text, this.state.mode, 30);
+            matches = this.rankSuggestions(text, r.search(text, this.state.mode, Infinity)).slice(0, 30);
             active = matches.length ? 0 : -1;
             list.innerHTML = matches.length
                 ? matches.map((lid, i) => `<li role="option" data-index="${i}" class="${i === active ? 'active' : ''}">${this.escapeHtml(r.label(lid))}</li>`).join('')
@@ -376,6 +376,55 @@ const RouteFinder = {
             }
         });
         return wrapper;
+    },
+
+    /**
+     * Order picker suggestions by how important the place is, using the same
+     * hierarchy as the map's label priorities (largest settlements first): an
+     * exact name match first, then names starting with the text, then names
+     * containing it; within each group by importance, then alphabetically.
+     */
+    rankSuggestions(text, ids) {
+        const key = TravelRouting.normalize(text);
+        const r = this.router;
+        if (!this.searchNameCache) {
+            // Normalized names by location id (the router's searchNames list is sorted by name)
+            this.searchNameCache = new Map(r.searchNames.map(entry => [r.locations[entry.index].id, entry.name]));
+        }
+        const ranked = ids.map((lid, order) => {
+            const name = this.searchNameCache.get(lid);
+            const group = !key ? 2 : name === key ? 0 : name.startsWith(key) ? 1 : 2;
+            return { lid, group, priority: this.locationPriority(lid), name, order };
+        });
+        ranked.sort((a, b) => a.group - b.group || b.priority - a.priority
+            || a.name.localeCompare(b.name) || a.order - b.order);
+        return ranked.map(entry => entry.lid);
+    },
+
+    /**
+     * A travel location's importance on the map's own scale, from the same
+     * getFeatureImportance (styling.js) the search bar uses: settlement size 6..1,
+     * Karaks, wood elf and Tomb Cities with size-3 towns, other dwarf holds with
+     * size 2, and 2.5 for POIs
+     */
+    locationPriority(lid) {
+        if (!this.priorityCache) this.priorityCache = new Map();
+        let priority = this.priorityCache.get(lid);
+        if (priority !== undefined) return priority;
+        const loc = this.router.location(lid);
+        // The map feature fields the importance function reads, rebuilt from the travel data
+        const type = loc.type || '';
+        const fields = loc.category === 'poi' ? { featureType: 'poi' }
+            : loc.region === 'Karaz Ankor' || /^(Karak|Kazad|Khazid|Grung)\b/.test(type)
+                ? { featureType: 'dwarf', dwarfType: type.split(' ')[0] }
+                : loc.region === 'Wood Elves' ? { featureType: 'woodelf' }
+                    : loc.region === 'Nehekhara' ? { featureType: 'nehekhara', nehekharaType: type }
+                        : { sizeCategory: loc.size };
+        priority = typeof getFeatureImportance === 'function'
+            ? getFeatureImportance({ get: (name) => fields[name] })
+            : Number(loc.size) || 1;
+        this.priorityCache.set(lid, priority);
+        return priority;
     },
 
     /** Start and end chosen: find the routes */

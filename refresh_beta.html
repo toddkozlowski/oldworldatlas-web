@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Atlas of the Old World</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="robots" content="noindex">
+
+    <meta property="og:title" content="Atlas of the Old World">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://toddkozlowski.github.io/oldworldatlas-web/images/page_preview.png">
+    <meta property="og:description" content="An interactive fan-made map of the Old World.">
+
+    <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..600&display=swap">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@main/dist/en/v7.0.0/legacy/ol.css">
+    <script src="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@main/dist/en/v7.0.0/legacy/ol.js"></script>
+
+    <link rel="stylesheet" href="css/refresh.css?v=1">
+</head>
+<body class="atlas-refresh">
+    <div id="map" class="map" aria-label="Map of the Old World"></div>
+
+    <!-- ===== Top bar: brand + search ===== -->
+    <header class="ar-topbar">
+        <div class="ar-searchbar">
+            <button class="ar-brand" id="ar-brand" type="button" title="Back to the whole map">
+                <img src="images/favicon/favicon-32x32.png" alt="" width="22" height="22">
+                <span class="ar-brand-text">Atlas of the Old World</span>
+            </button>
+            <div class="search-container" id="search-container">
+                <div class="search-input-wrapper">
+                    <svg class="ar-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+                    <input type="text" id="search-input" placeholder="Search the atlas" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Search the map">
+                    <kbd class="ar-kbd" aria-hidden="true">/</kbd>
+                    <button id="clear-selection" type="button" title="Clear search" aria-label="Clear search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                    </button>
+                    <div class="autocomplete-dropdown" id="autocomplete-dropdown"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== Task rail (desktop: right edge; phone: bottom tab bar) ===== -->
+    <nav class="ar-rail" aria-label="Map panels">
+        <button type="button" class="ar-rail-button" data-panel="layers" aria-controls="ar-panel-layers" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 9 4.6-9 4.6-9-4.6 9-4.6Z"/><path d="m3 12.2 9 4.6 9-4.6"/><path d="m3 16.3 9 4.6 9-4.6"/></svg>
+            <span>Layers</span>
+        </button>
+        <button type="button" class="ar-rail-button" data-panel="display" aria-controls="ar-panel-display" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>
+            <span>Display</span>
+        </button>
+        <button type="button" class="ar-rail-button" data-panel="tools" aria-controls="ar-panel-tools" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 15.5 15.5 4.5l4 4-11 11-4-4Z"/><path d="m8 12 1.6 1.6M10.5 9.5l1.6 1.6M13 7l1.6 1.6"/></svg>
+            <span>Tools</span>
+        </button>
+        <button type="button" class="ar-rail-button" data-panel="info" aria-controls="ar-panel-info" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.6" class="ar-fill"/></svg>
+            <span>Info</span>
+        </button>
+    </nav>
+
+    <!-- ===== Layers panel ===== -->
+    <section class="ar-panel" id="ar-panel-layers" data-panel="layers" role="dialog" aria-label="Layers">
+        <div class="ar-panel-head">
+            <h2>Layers</h2>
+            <button type="button" class="ar-icon-button ar-panel-close" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="ar-panel-body">
+            <div class="ar-section">
+                <h3>Places</h3>
+                <div class="filter-group">
+                    <div class="filter-parent-row">
+                        <div class="toggle-item">
+                            <input type="checkbox" id="settlement-checkbox" checked>
+                            <label for="settlement-checkbox">Settlements</label>
+                        </div>
+                        <button id="settlement-expand-toggle" class="filter-expand-btn" type="button" aria-expanded="false" aria-controls="settlement-subfilters-panel" title="Filter settlements by size and realm">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                        </button>
+                    </div>
+                    <div id="settlement-subfilters-panel" class="filter-subpanel" role="group" aria-label="Settlement filters">
+                        <div class="subfilter-title">Size</div>
+                        <div class="ar-chips">
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-metropolises" checked><label for="settlement-size-metropolises">Metropolises</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-cities" checked><label for="settlement-size-cities">Cities</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-large-towns" checked><label for="settlement-size-large-towns">Large towns</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-towns" checked><label for="settlement-size-towns">Towns</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-small-towns" checked><label for="settlement-size-small-towns">Small towns</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-size-villages" checked><label for="settlement-size-villages">Villages</label></div>
+                        </div>
+                        <div class="subfilter-title">Realm</div>
+                        <div class="ar-chips">
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-empire" checked><label for="settlement-region-empire">The Empire</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-bretonnia" checked><label for="settlement-region-bretonnia">Bretonnia</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-kislev" checked><label for="settlement-region-kislev">Kislev</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-norsca" checked><label for="settlement-region-norsca">Norsca</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-tilea" checked><label for="settlement-region-tilea">Tilea</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-estalia" checked><label for="settlement-region-estalia">Estalia</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-border-princes" checked><label for="settlement-region-border-princes">Border Princes</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-albion" checked><label for="settlement-region-albion">Albion</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-araby" checked><label for="settlement-region-araby">Araby</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-dawi-zharr" checked><label for="settlement-region-dawi-zharr">Dawi-Zharr</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-nehekhara" checked><label for="settlement-region-nehekhara">Nehekhara</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-karaz-ankor" checked><label for="settlement-region-karaz-ankor">Karaz-Ankor</label></div>
+                            <div class="toggle-item sub-toggle-item"><input type="checkbox" id="settlement-region-wood-elf-realms" checked><label for="settlement-region-wood-elf-realms">Wood elf realms</label></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <div class="filter-parent-row">
+                        <div class="toggle-item">
+                            <input type="checkbox" id="poi-checkbox" checked>
+                            <label for="poi-checkbox">Points of interest</label>
+                        </div>
+                        <button id="poi-expand-toggle" class="filter-expand-btn" type="button" aria-expanded="false" aria-controls="poi-subfilters-panel" title="Filter points of interest by type">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                        </button>
+                    </div>
+                    <div id="poi-subfilters-panel" class="filter-subpanel" role="group" aria-label="Point of interest filters">
+                        <div id="poi-subfilters-container" class="ar-chips"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Land &amp; water</h3>
+                <div class="toggle-item"><input type="checkbox" id="region-checkbox" checked><label for="region-checkbox">Regions</label></div>
+                <div class="toggle-item"><input type="checkbox" id="water-checkbox" checked><label for="water-checkbox">Seas, hills &amp; forests</label></div>
+                <div class="toggle-item"><input type="checkbox" id="rivers-checkbox" checked><label for="rivers-checkbox">Rivers</label></div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Peoples</h3>
+                <div class="toggle-item"><input type="checkbox" id="greenskin-tribes-checkbox" checked><label for="greenskin-tribes-checkbox">Greenskin tribes</label></div>
+                <div class="toggle-item"><input type="checkbox" id="northmen-tribes-checkbox" checked><label for="northmen-tribes-checkbox">Northmen tribes</label></div>
+                <div class="toggle-item"><input type="checkbox" id="araby-tribes-checkbox" checked><label for="araby-tribes-checkbox">Araby tribes</label></div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Show only</h3>
+                <div class="toggle-item"><input type="checkbox" id="published-canon-only-checkbox"><label for="published-canon-only-checkbox">Published canon</label></div>
+                <div class="toggle-item"><input type="checkbox" id="wiki-links-only-checkbox"><label for="wiki-links-only-checkbox">Places with a wiki article</label></div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Map</h3>
+                <div class="ar-mapstyles" role="radiogroup" aria-label="Map style">
+                    <button type="button" class="ar-mapstyle active" id="ar-style-atlas" role="radio" aria-checked="true">
+                        <span class="ar-mapstyle-swatch ar-swatch-atlas"></span><span>Atlas</span>
+                    </button>
+                    <button type="button" class="ar-mapstyle" id="ratmode-toggle" role="radio" aria-checked="false" title="The Skaven Under-Empire (beta)">
+                        <span class="ar-mapstyle-swatch ar-swatch-rat"></span><span>Under-Empire <em>beta</em></span>
+                    </button>
+                </div>
+                <p class="ar-note">Borders, forests and historical eras will be added here as they're mapped.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Display panel ===== -->
+    <section class="ar-panel" id="ar-panel-display" data-panel="display" role="dialog" aria-label="Display">
+        <div class="ar-panel-head">
+            <h2>Display</h2>
+            <button type="button" class="ar-icon-button ar-panel-close" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="ar-panel-body">
+            <div class="ar-section">
+                <h3>Units</h3>
+                <div class="ar-segmented units-toggle">
+                    <button type="button" id="units-miles" class="active">Miles</button>
+                    <button type="button" id="units-kilometers">Kilometres</button>
+                </div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Labels</h3>
+                <div class="ar-field">
+                    <span class="ar-field-label">Typeface</span>
+                    <div class="ar-segmented">
+                        <button type="button" id="visual-font-sans" class="active">Sans</button>
+                        <button type="button" id="visual-font-serif" class="ar-serif">Serif</button>
+                    </div>
+                </div>
+                <div class="ar-field">
+                    <span class="ar-field-label">Outline</span>
+                    <div class="ar-segmented">
+                        <button type="button" id="visual-outline-thick" class="active">Thick</button>
+                        <button type="button" id="visual-outline-thin">Thin</button>
+                        <button type="button" id="visual-outline-off">Off</button>
+                    </div>
+                </div>
+                <div class="ar-field">
+                    <span class="ar-field-label">Text</span>
+                    <div class="ar-segmented">
+                        <button type="button" id="visual-text-color-dark" class="active">Dark</button>
+                        <button type="button" id="visual-text-color-light">Light</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Markers</h3>
+                <div class="toggle-item"><input type="checkbox" id="visual-simple-icons"><label for="visual-simple-icons">Simple icons</label></div>
+                <div class="toggle-item"><input type="checkbox" id="visual-large-icons"><label for="visual-large-icons">Large icons</label></div>
+            </div>
+
+            <div class="ar-section">
+                <h3>Grid</h3>
+                <div class="ar-segmented grid-toggle">
+                    <button type="button" id="grid-off" class="active">Off</button>
+                    <button type="button" id="grid-square">Square</button>
+                    <button type="button" id="grid-hex">Hex</button>
+                </div>
+                <div class="ar-grid-options">
+                    <label class="ar-field" for="grid-size">
+                        <span class="ar-field-label">Size</span>
+                        <span class="ar-input-unit"><input type="number" id="grid-size" min="10" max="1000" value="100" inputmode="numeric"><span id="grid-unit-label">mi</span></span>
+                    </label>
+                    <div class="grid-perf-warning" id="grid-perf-warning">Zoom in to see the grid at this size.</div>
+                    <label class="ar-field" for="grid-line-width">
+                        <span class="ar-field-label">Line width</span>
+                        <span class="ar-input-unit"><input type="number" id="grid-line-width" min="0.5" max="5" step="0.5" value="1" inputmode="decimal"><span>px</span></span>
+                    </label>
+                    <div class="ar-field">
+                        <span class="ar-field-label">Line style</span>
+                        <div class="ar-segmented">
+                            <button type="button" id="grid-style-dashed" class="active">Dashed</button>
+                            <button type="button" id="grid-style-solid">Solid</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Tools panel ===== -->
+    <section class="ar-panel" id="ar-panel-tools" data-panel="tools" role="dialog" aria-label="Tools">
+        <div class="ar-panel-head">
+            <h2>Tools</h2>
+            <button type="button" class="ar-icon-button ar-panel-close" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="ar-panel-body">
+            <button type="button" class="ar-tool measure-button" id="measure-button">
+                <span class="ar-tool-icon"><svg viewBox="0 0 24 24"><path d="M4.5 15.5 15.5 4.5l4 4-11 11-4-4Z"/><path d="m8 12 1.6 1.6M10.5 9.5l1.6 1.6M13 7l1.6 1.6"/></svg></span>
+                <span class="ar-tool-text"><strong>Measure distance</strong><small>Click points on the map, double-click to finish</small></span>
+            </button>
+            <button type="button" class="ar-tool-secondary clear-measure-button" id="clear-measure-button">Clear measurements</button>
+
+            <button type="button" class="ar-tool" id="ar-route-button">
+                <span class="ar-tool-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 18h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16"/></svg></span>
+                <span class="ar-tool-text"><strong>Route finder <em class="ar-badge">beta</em></strong><small>Journeys by river and road, with stops</small></span>
+            </button>
+
+            <button type="button" class="ar-tool screenshot-button" id="screenshot-button">
+                <span class="ar-tool-icon"><svg viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.5-2h6l1.5 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9Z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+                <span class="ar-tool-text"><strong>Export image</strong><small>Download this view as a 4K picture</small></span>
+            </button>
+
+            <div class="ar-section ar-section-tight">
+                <div class="toggle-item"><input type="checkbox" id="ar-show-coordinates"><label for="ar-show-coordinates">Show cursor coordinates</label></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Info panel ===== -->
+    <section class="ar-panel" id="ar-panel-info" data-panel="info" role="dialog" aria-label="Info">
+        <div class="ar-panel-head">
+            <h2>Atlas of the Old World</h2>
+            <button type="button" class="ar-icon-button ar-panel-close" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="ar-panel-body">
+            <p class="ar-lede">An unofficial, fan-made map of the Warhammer world. Updated 25 Oct 2026 by @toddkozlowski.</p>
+            <div class="ar-link-list">
+                <button type="button" id="about-button" class="ar-link-row">About the atlas<svg viewBox="0 0 24 24"><path d="m10 7 5 5-5 5"/></svg></button>
+                <button type="button" id="feedback-button" class="ar-link-row">Suggest a correction or addition<svg viewBox="0 0 24 24"><path d="m10 7 5 5-5 5"/></svg></button>
+                <button type="button" id="changelog-button" class="ar-link-row changelog-button">What's new &amp; feature requests<svg class="chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button>
+                <div class="changelog-dropdown" id="changelog-dropdown">
+                    <div class="changelog-dropdown-body">
+                        <div id="changelog-dropdown-content"><div class="changelog-content"><p>Loading…</p></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <details class="ar-section ar-key" id="ar-map-key">
+                <summary><h3>Map key</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary>
+                <div class="ar-key-body">
+                    <div class="map-key-legend" id="map-key-legend"></div>
+                    <figure class="ar-topo">
+                        <img src="images/topographic_scale.png" alt="Topographic colour scale">
+                    </figure>
+                </div>
+            </details>
+
+            <div class="ar-section ar-credits">
+                <h3>Credits</h3>
+                <p>Map art by Andy Law (the Empire) and Emile Beguin (Bretonnia). Warhammer and the Old World belong to Games Workshop; this is an unofficial fan project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Place card (desktop: docked left; phone: bottom sheet) ===== -->
+    <aside class="ar-card" id="ar-card" role="dialog" aria-label="Place details">
+        <div class="ar-card-grip" aria-hidden="true"><span></span></div>
+        <button type="button" class="ar-icon-button ar-card-close" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <div class="ar-card-scroll"></div>
+    </aside>
+
+    <!-- ===== Map controls ===== -->
+    <div class="ar-map-controls" aria-label="Zoom">
+        <button type="button" class="ar-icon-button" id="ar-zoom-in" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></button>
+        <button type="button" class="ar-icon-button" id="ar-zoom-out" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button>
+        <button type="button" class="ar-icon-button" id="ar-zoom-home" title="Whole map" aria-label="Whole map"><svg viewBox="0 0 24 24"><path d="M5 9.5V5h4.5M19 9.5V5h-4.5M5 14.5V19h4.5M19 14.5V19h-4.5"/></svg></button>
+    </div>
+
+    <div class="ar-footer">
+        <div id="attribution">Map art: Andy Law &amp; Emile Beguin · Unofficial fan-made map</div>
+        <div id="mouse-position"></div>
+    </div>
+
+    <!-- Measuring status -->
+    <div class="ar-toast" id="ar-measure-toast" role="status">
+        <span class="ar-toast-dot"></span>
+        <span class="ar-toast-text"><span class="ar-desktop-only">Measuring: click to add points, double-click to finish</span><span class="ar-phone-only">Tap to add points, double-tap to finish</span></span>
+        <button type="button" id="ar-measure-clear">Clear</button>
+        <button type="button" id="ar-measure-done" class="ar-toast-primary">Done</button>
+    </div>
+
+    <!-- ===== Dialogs ===== -->
+    <div id="modal-overlay"></div>
+    <div id="about-modal" class="ar-modal" role="dialog" aria-label="About">
+        <div class="modal-header"><button id="about-modal-close" class="ar-icon-button" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <div class="modal-body"><div id="about-modal-content"><div class="about-content"><p>Loading…</p></div></div></div>
+    </div>
+
+    <div id="feedback-modal-overlay"></div>
+    <div id="feedback-modal" class="ar-modal" role="dialog" aria-label="Suggest a correction">
+        <div class="modal-header"><button id="feedback-modal-close" class="ar-icon-button" title="Close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <div class="modal-body"><div id="feedback-modal-content"><div class="feedback-content"><p>Loading…</p></div></div></div>
+    </div>
+
+    <div id="export-dialog-overlay"></div>
+    <div id="export-dialog" role="dialog" aria-label="Export image">
+        <h3>Export this view</h3>
+        <p>Downloads a 4K image of the map (about 15 MB).</p>
+        <p class="export-warning" id="export-slow-warning" hidden>At this zoom it can take up to 30 seconds to prepare.</p>
+        <div class="export-dialog-options">
+            <div class="toggle-item"><input type="checkbox" id="export-include-scale"><label for="export-include-scale">Include scale bar</label></div>
+            <div class="toggle-item"><input type="checkbox" id="export-include-topo"><label for="export-include-topo">Include topographic key</label></div>
+        </div>
+        <div class="export-dialog-buttons">
+            <button type="button" id="export-dialog-cancel" class="ar-button">Cancel</button>
+            <button type="button" id="export-dialog-ok" class="ar-button ar-button-primary">Download</button>
+        </div>
+    </div>
+    <div id="export-preparing-overlay">
+        <div id="export-preparing-box"><span class="ar-spinner"></span><p>Preparing your image…</p><small>This can take up to a minute.</small></div>
+    </div>
+
+    <!-- Shared atlas modules (same versions as the live page) -->
+    <script src="js/utils.js?v=33"></script>
+    <script src="js/styling.js?v=33"></script>
+    <script src="js/map-key-legend.js?v=33"></script>
+    <script src="js/visual-options.js?v=33"></script>
+    <script src="js/search.js?v=33"></script>
+    <script src="js/settlement-data.js?v=33"></script>
+    <script src="js/dwarf-settlement-data.js?v=33"></script>
+    <script src="js/wood-elf-settlement-data.js?v=33"></script>
+    <script src="js/nehekhara-settlement-data.js?v=33"></script>
+    <script src="js/poi-data.js?v=33"></script>
+    <script src="js/province-data.js?v=33"></script>
+    <script src="js/water-data.js?v=33"></script>
+    <script src="js/river-data.js?v=33"></script>
+    <script src="js/grid-overlay.js?v=33"></script>
+    <script src="js/map-manager.js?v=33"></script>
+    <script src="js/city-data.js?v=33"></script>
+    <script src="js/measurement-tool.js?v=33"></script>
+    <script src="js/scale-control.js?v=33"></script>
+    <script src="js/ui-controls.js?v=33"></script>
+    <script src="js/about-modal.js?v=33"></script>
+    <script src="js/feedback-modal.js?v=33"></script>
+    <script src="js/changelog-dropdown.js?v=33"></script>
+    <script src="js/travel-router.js?v=33"></script>
+    <script src="js/route-finder.js?v=33"></script>
+
+    <!-- Refresh beta: label engine and interface shell (must load before app.js) -->
+    <script src="js/refresh/refresh-labels.js?v=2"></script>
+    <script src="js/refresh/refresh-shell.js?v=1"></script>
+
+    <script src="js/app.js?v=33"></script>
+</body>
+</html>

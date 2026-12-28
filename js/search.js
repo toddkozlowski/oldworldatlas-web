@@ -64,6 +64,7 @@ class SearchManager {
                 feature,
                 name,
                 normalizedName: this.normalizeString(name),
+                importance: getFeatureImportance(feature),
                 label,
                 coordinate: coord
             });
@@ -198,16 +199,14 @@ class SearchManager {
             item.normalizedName.includes(normalizedQuery)
         );
 
-        // Sort by exact match first, then alphabetically
-        matches.sort((a, b) => {
-            const aStarts = a.normalizedName.startsWith(normalizedQuery);
-            const bStarts = b.normalizedName.startsWith(normalizedQuery);
-            
-            if (aStarts && !bStarts) return -1;
-            if (!aStarts && bStarts) return 1;
-            
-            return a.name.localeCompare(b.name);
-        });
+        // Exact name first, then names starting with the query, then names containing it;
+        // within each group the most important places first (the map's label hierarchy,
+        // see getFeatureImportance), then alphabetically
+        const group = (item) => item.normalizedName === normalizedQuery ? 0
+            : item.normalizedName.startsWith(normalizedQuery) ? 1 : 2;
+        matches.sort((a, b) => group(a) - group(b)
+            || b.importance - a.importance
+            || a.name.localeCompare(b.name));
 
         this.showDropdown(matches.slice(0, 20)); // Limit to 20 results
     }

@@ -495,8 +495,8 @@ function getEffectiveTextStrokeColor(config) {
  * @param {number} currentResolution - Current map resolution
  * @returns {boolean}
  */
-function shouldShowLabel(config, currentResolution) {
-    return currentResolution <= config.minZoomLevel && 
+function shouldShowLabel(config, currentResolution, minZoomLevel = config.minZoomLevel) {
+    return currentResolution <= minZoomLevel &&
            currentResolution >= config.maxZoomLevel;
 }
 
@@ -504,11 +504,87 @@ function shouldShowLabel(config, currentResolution) {
  * Check if dot should be visible at current zoom level
  * @param {Object} config - Style configuration
  * @param {number} currentResolution - Current map resolution
+ * @param {number} [minZoomLevel] - Largest resolution it shows at, if not config.minZoomLevel
+ *     (e.g. relaxed for a sparse location by getRelaxedMinZoomLevel)
  * @returns {boolean}
  */
-function shouldShowDot(config, currentResolution) {
-    return currentResolution <= config.minZoomLevel && 
+function shouldShowDot(config, currentResolution, minZoomLevel = config.minZoomLevel) {
+    return currentResolution <= minZoomLevel &&
            currentResolution >= config.maxZoomLevel;
+}
+
+/**
+ * Sparse locations appear earlier. A settlement or POI whose nearest neighbour is
+ * far away can't clutter the map, so it may show from further out than its type's
+ * normal threshold: from the zoom at which that neighbour is still minNeighbourPx
+ * away on screen. Two limits keep it modest: at most maxFactor times its normal
+ * threshold, and never further out than maxResolution (Z = maxResolution x 100).
+ * Dense areas are unaffected, since their neighbours are close.
+ */
+const SPARSE_LOCATION_RULES = {
+    minNeighbourPx: 80,
+    maxFactor: 4,
+    maxResolution: 0.025
+};
+
+/**
+ * Record on each feature the distance (map units) to its nearest neighbour of at
+ * least its own importance (getFeatureImportance), capped at the largest distance
+ * the sparse rule can use. Lesser neighbours don't count: they make way for it, while
+ * it still counts for them, so neither of a pair shows early unless they are far
+ * enough apart. Read back by getRelaxedMinZoomLevel. Stored silently, so call
+ * refreshAllStyles after.
+ * @param {OL.Feature[]} features - Every point location that can show (settlements, holds, POIs)
+ */
+function computeLocationSpacing(features) {
+    const { minNeighbourPx, maxResolution } = SPARSE_LOCATION_RULES;
+    const range = maxResolution * minNeighbourPx;   // spacing beyond this can't relax anything more
+    const grid = new Map();
+    const cellKey = (cx, cy) => cx * 100003 + cy;  // cell indices are small integers
+    const points = [];
+    for (const feature of features) {
+        const geometry = feature.getGeometry();
+        if (!geometry || geometry.getType() !== 'Point') continue;
+        const [x, y] = geometry.getCoordinates();
+        const point = { feature, x, y, cx: Math.floor(x / range), cy: Math.floor(y / range), importance: getFeatureImportance(feature) };
+        points.push(point);
+        const key = cellKey(point.cx, point.cy);
+        let cell = grid.get(key);
+        if (!cell) grid.set(key, cell = []);
+        cell.push(point);
+    }
+    for (const point of points) {
+        // Anything closer than `range` is in this cell or one of its eight neighbours
+        let nearest = range * range;
+        for (let dx = -1; dx <= 1; dx++) {
+            for (let dy = -1; dy <= 1; dy++) {
+                const cell = grid.get(cellKey(point.cx + dx, point.cy + dy));
+                if (!cell) continue;
+                for (const other of cell) {
+                    if (other === point || other.importance < point.importance) continue;
+                    const d2 = (other.x - point.x) ** 2 + (other.y - point.y) ** 2;
+                    if (d2 < nearest) nearest = d2;
+                }
+            }
+        }
+        point.feature.set('locationSpacing', Math.sqrt(nearest), true);
+    }
+}
+
+/**
+ * A location's appearance threshold after the sparse rule (see SPARSE_LOCATION_RULES)
+ * @param {OL.Feature} feature - Settlement, hold or POI feature
+ * @param {number} minZoomLevel - Its normal threshold (largest resolution it shows at)
+ * @returns {number} The relaxed threshold, never below the normal one
+ */
+function getRelaxedMinZoomLevel(feature, minZoomLevel) {
+    const { minNeighbourPx, maxFactor, maxResolution } = SPARSE_LOCATION_RULES;
+    const spacing = feature.get('locationSpacing');
+    if (!spacing || !(minZoomLevel < maxResolution)) {
+        return minZoomLevel;
+    }
+    const relaxed = Math.min(spacing / minNeighbourPx, minZoomLevel * maxFactor, maxResolution);
+    return relaxed > minZoomLevel ? relaxed : minZoomLevel;
 }
 
 /**
@@ -557,6 +633,50 @@ function getSettlementDeclutterPriority(feature) {
     if (sizeCategory === 3) return 3;
     if (sizeCategory === 2) return 2;
     return 1;
+}
+
+// Importance of names that have no label declutter priority, on the same scale
+// as getSettlementDeclutterPriority (6 = metropolis ... 1 = village)
+const FEATURE_IMPORTANCE = {
+    province: { 'Nation-State': 6.5, 'Grand-Province': 5.5, 'Province': 4.5, 'Sub-Province': 3.5 },
+    water: {
+        'Ocean': 6.5, 'Major Sea': 6.5,
+        'Large Sea': 5.5, 'Mountain Range': 5.5,
+        'Medium Sea': 4.5, 'Large Marsh': 4.5, 'Major Hills': 4.5, 'Lowland': 4.5, 'Forest': 4.5,
+        'Small Sea': 3.5, 'Mountain Pass': 3.5
+    },
+    riverTiers: [5.5, 4.5, 3.5],   // by riverTier (0 = longest)
+    poi: 2.5,                      // POI labels' z-index: between tier 2 and tier 3 settlements
+    other: 2
+};
+
+/**
+ * How important a feature is, for ordering search suggestions (search bar and
+ * route finder). Settlements, dwarf holds, wood elf and Nehekhara places use their
+ * label declutter priority and POIs their label z-index, i.e. the map's own label
+ * hierarchy; regions, geographic features, rivers and tribes slot into the same
+ * scale by size (see FEATURE_IMPORTANCE).
+ * @param {OL.Feature} feature - OpenLayers feature (or anything with get(key))
+ * @returns {number} Higher is more important
+ */
+function getFeatureImportance(feature) {
+    const featureType = feature.get('featureType');
+    switch (featureType) {
+        case 'poi':
+            return FEATURE_IMPORTANCE.poi;
+        case 'province':
+            return FEATURE_IMPORTANCE.province[feature.get('provinceStyleKey')] ?? FEATURE_IMPORTANCE.other;
+        case 'water':
+            return FEATURE_IMPORTANCE.water[feature.get('waterbodyType')] ?? FEATURE_IMPORTANCE.other;
+        case 'river':
+            return FEATURE_IMPORTANCE.riverTiers[feature.get('riverTier')] ?? FEATURE_IMPORTANCE.other;
+        case 'greenskin-tribe':
+        case 'northmen-tribe':
+        case 'araby-tribe':
+            return /^Major/.test(getTribeLabel(feature)) ? 3.5 : FEATURE_IMPORTANCE.other;
+        default:
+            return getSettlementDeclutterPriority(feature);
+    }
 }
 
 /**
@@ -609,14 +729,17 @@ function createPOIStyle(feature, currentResolution) {
     const { config } = getPOIStyleConfig(feature);
     const isPeak = poiType === 'Mountain Peak';
 
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance - don't even check visibility if way out of range
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
     
     // Check visibility
-    const showLabel = shouldShowLabel(config, currentResolution);
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showLabel = shouldShowLabel(config, currentResolution, minZoomLevel);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     
     if (!showLabel && !showDotVisible) {
         return null;
@@ -725,12 +848,15 @@ function createPOIMarkerOnlyStyle(feature, currentResolution) {
         return null;
     }
 
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
 
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     if (!showDotVisible) {
         return null;
     }
@@ -796,14 +922,17 @@ function createSettlementStyle(feature, currentResolution) {
         return null;
     }
     
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance - don't even check if way out of range
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
     
     // Check visibility
-    const showLabel = shouldShowLabel(config, currentResolution);
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showLabel = shouldShowLabel(config, currentResolution, minZoomLevel);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     
     if (!showLabel && !showDotVisible) {
         return null;
@@ -888,13 +1017,16 @@ function createSettlementMarkerOnlyStyle(feature, currentResolution) {
         return null;
     }
     
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
     
     // Check if dot should be visible
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     
     if (!showDotVisible) {
         return null;
@@ -940,6 +1072,17 @@ function createSettlementMarkerOnlyStyle(feature, currentResolution) {
 }
 
 /**
+ * Font size multipliers for individual region labels, by region name: these
+ * regions use the Nation-State style, but its size overwhelms them at low zoom
+ */
+const REGION_LABEL_SCALE = {
+    'Westerland': 0.6,
+    'Athel Loren': 0.6,
+    'Border Princes': 0.6,
+    'The Badlands': 0.6
+};
+
+/**
  * Create an OpenLayers Style object for a province label
  * @param {OL.Feature} feature - OpenLayers feature
  * @param {number} currentResolution - Current map resolution
@@ -963,9 +1106,10 @@ function createProvinceStyle(feature, currentResolution) {
         return null;
     }
     
-    // Get interpolated font size
-    const fontSize = getInterpolatedFontSize(config, currentResolution);
-    
+    // Get interpolated font size, scaled down for the regions listed in REGION_LABEL_SCALE
+    const fontSize = getInterpolatedFontSize(config, currentResolution)
+        * (REGION_LABEL_SCALE[feature.get('name')] ?? 1);
+
     // Province labels are text-only and feature-specific, so less benefit from caching
     // The font size calculation is lightweight, so we create fresh styles
     return new ol.style.Style({
@@ -1226,14 +1370,17 @@ function createDwarfSettlementStyle(feature, currentResolution) {
         return null;
     }
     
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance - don't even check if way out of range
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
     
     // Check visibility
-    const showLabel = shouldShowLabel(config, currentResolution);
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showLabel = shouldShowLabel(config, currentResolution, minZoomLevel);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     
     if (!showLabel && !showDotVisible) {
         return null;
@@ -1321,14 +1468,17 @@ function createConfiguredSettlementStyle(feature, currentResolution, config, cac
         return null;
     }
 
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
 
     // Check visibility
-    const showLabel = shouldShowLabel(config, currentResolution);
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showLabel = shouldShowLabel(config, currentResolution, minZoomLevel);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
 
     if (!showLabel && !showDotVisible) {
         return null;
@@ -1483,12 +1633,15 @@ function createConfiguredSettlementMarkerOnlyStyle(feature, currentResolution, c
         return null;
     }
 
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
 
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
 
     if (!showDotVisible) {
         return null;
@@ -1580,13 +1733,16 @@ function createDwarfSettlementMarkerOnlyStyle(feature, currentResolution) {
         return null;
     }
     
+    // Sparse locations may show from further out (see SPARSE_LOCATION_RULES)
+    const minZoomLevel = getRelaxedMinZoomLevel(feature, config.minZoomLevel);
+
     // Early exit for performance
-    if (currentResolution > config.minZoomLevel * 2) {
+    if (currentResolution > minZoomLevel * 2) {
         return null;
     }
     
     // Check if dot should be visible
-    const showDotVisible = shouldShowDot(config, currentResolution);
+    const showDotVisible = shouldShowDot(config, currentResolution, minZoomLevel);
     
     if (!showDotVisible) {
         return null;

@@ -1135,9 +1135,23 @@ class UIControls {
             parts.push(`<div class="settlement-popup-wiki-description">${this.escapeHtml(wikiDescription)}</div>`);
         }
         if (wikiUrl && wikiUrl.trim() !== '') {
-            parts.push(`<a href="${this.escapeHtml(wikiUrl)}" target="_blank" class="settlement-popup-wiki-link">Read on Wiki</a>`);
+            // Name the source: Lexicanum links say so, everything else is the Warhammer Fantasy wiki
+            const source = /(^|\.)lexicanum\.com$/i.test(this.getUrlHost(wikiUrl)) ? 'Lexicanum' : 'Wiki';
+            parts.push(`<a href="${this.escapeHtml(wikiUrl)}" target="_blank" class="settlement-popup-wiki-link">Read on ${source}</a>`);
         }
         return parts.length > 0 ? `<div class="settlement-popup-wiki">${parts.join('')}</div>` : '';
+    }
+
+    /**
+     * Host name of a URL, or '' if it can't be parsed
+     * @private
+     */
+    getUrlHost(url) {
+        try {
+            return new URL(url).hostname;
+        } catch (e) {
+            return '';
+        }
     }
 
     /**

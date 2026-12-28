@@ -797,6 +797,32 @@ class MapManager {
         // Add in descending priority so higher-priority labels are processed first.
         allFeatures.sort((a, b) => getPriority(b) - getPriority(a));
         this.allSettlementLabelsSource.addFeatures(allFeatures);
+
+        this.scheduleLocationSpacing();
+    }
+
+    /**
+     * Work out how far each location is from its nearest neighbour, for the sparse
+     * rule (sparse places show from further out, see SPARSE_LOCATION_RULES). Done once
+     * after a burst of refreshes (data loads, filters), then everything is redrawn,
+     * since the markers-only layers' sources don't change when only a neighbour's does.
+     */
+    scheduleLocationSpacing() {
+        if (typeof computeLocationSpacing !== 'function' || this.locationSpacingPending) {
+            return;
+        }
+        this.locationSpacingPending = true;
+        setTimeout(() => {
+            this.locationSpacingPending = false;
+            computeLocationSpacing([
+                ...this.settlementSource.getFeatures(),
+                ...this.dwarfSettlementSource.getFeatures(),
+                ...this.woodElfSettlementSource.getFeatures(),
+                ...this.nehekharaSettlementSource.getFeatures(),
+                ...this.poiSource.getFeatures()
+            ]);
+            this.refreshAllStyles();
+        }, 0);
     }
 
     /**
