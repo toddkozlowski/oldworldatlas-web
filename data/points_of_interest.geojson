@@ -1335,41 +1335,6 @@
     },
     {
       "type": "Feature",
-      "id": "text2975",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.549558,
-          49.046848
-        ]
-      },
-      "properties": {
-        "id": "text2975",
-        "name": "Helgrid's Cave",
-        "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Empire",
-        "province": "Stirland",
-        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
-        "notes": [],
-        "names": {
-          "de": "Helgrids Höhle",
-          "fr": "La Grotte D'Helgrid",
-          "pl": "Jaskinia Helgrida"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text989",
       "geometry": {
         "type": "Point",
@@ -1510,41 +1475,6 @@
     },
     {
       "type": "Feature",
-      "id": "text3358",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.241526,
-          58.475827
-        ]
-      },
-      "properties": {
-        "id": "text3358",
-        "name": "Lair of Galrauch",
-        "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": null,
-        "province": null,
-        "source": null,
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1209",
       "geometry": {
         "type": "Point",
@@ -1569,111 +1499,6 @@
           "de": "Pont'Resolu",
           "fr": "Pont'Resolu",
           "pl": "Pont'Resolu"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1253",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.202581,
-          48.753952
-        ]
-      },
-      "properties": {
-        "id": "text1253",
-        "name": "Helcave",
-        "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Empire",
-        "province": "Stirland",
-        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
-        "notes": [],
-        "names": {
-          "de": "Helcave",
-          "fr": "Helcave",
-          "pl": "Jaskinia Hel"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1255",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.329861,
-          50.045063
-        ]
-      },
-      "properties": {
-        "id": "text1255",
-        "name": "Abysmal Cave",
-        "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Empire",
-        "province": "Stirland",
-        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
-        "notes": [],
-        "names": {
-          "de": "Abgründige Höhle",
-          "fr": "Grotte Abyssale",
-          "pl": "Jaskinia Otchłani"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1261",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.060167,
-          49.868861
-        ]
-      },
-      "properties": {
-        "id": "text1261",
-        "name": "Ghoul Caves",
-        "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Empire",
-        "province": "Stirland",
-        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
-        "notes": [],
-        "names": {
-          "de": "Ghulhöhlen",
-          "fr": "Grottes Des Goules",
-          "pl": "Jaskinie Ghuli"
         },
         "wiki": {
           "title": null,
@@ -1744,41 +1569,6 @@
           "de": "Piratengrab",
           "fr": "Tombe Du Pirate",
           "pl": "Grób Pirata"
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "text1331",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.803062,
-          54.079256
-        ]
-      },
-      "properties": {
-        "id": "text1331",
-        "name": "Ancient Dragon Cave",
-        "category": "poi",
-        "dataset": "empire_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Empire",
-        "province": "Middenland",
-        "source": "Warhammer: The End Times - Glottkin",
-        "notes": [],
-        "names": {
-          "de": "Uralte Drachenhöhle",
-          "fr": "Grotte Du Dragon Ancien",
-          "pl": "Starożytna Jaskinia Smoka"
         },
         "wiki": {
           "title": null,
@@ -1959,41 +1749,6 @@
           "title": null,
           "url": null,
           "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "copy_text_14835",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.078686,
-          64.60315
-        ]
-      },
-      "properties": {
-        "id": "copy_text_14835",
-        "name": "Black Gulch",
-        "category": "poi",
-        "dataset": "norsca_POI",
-        "in_gazetteer": true,
-        "type": "Other",
-        "svg_type": "Other",
-        "region": "Norsca",
-        "province": null,
-        "source": "Warhammer Armies: Warriors of Chaos (8th Edition)",
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": "Black Gulch",
-          "url": "https://warhammerfantasy.fandom.com/wiki/Black_Gulch",
-          "description": "The Black Gulch is a deep valley in Norsca formed long ago by glacial run-off and a now dried-up river. In the depths of the gulch, a subterranean network of tunnels worms its way through the rock and has become home to all manner of creatures, both monstrous and cowardly, such as the Skaven.",
           "image": null
         }
       }
@@ -4530,7 +4285,7 @@
       },
       "properties": {
         "id": "text56",
-        "name": "Mount Helspire",
+        "name": "Mount Hellspire",
         "category": "poi",
         "dataset": "badlands_and_mountains_POI",
         "in_gazetteer": true,
@@ -4546,9 +4301,9 @@
           "pl": null
         },
         "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
+          "title": "Mount Hellspire",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mount_Hellspire",
+          "description": "Mount Hellspire is an active volcanic mountain of Norsca. Despite the regular volcanic activity that afflicts Mount Hellspire, Norscan tribes frequent the area to collect valuable obsidian and other resources found in the rich volcanic earth.",
           "image": null
         }
       }
@@ -6113,7 +5868,7 @@
         "svg_type": "Mountain Peak",
         "region": "Badlands & Mountains",
         "province": null,
-        "source": null,
+        "source": "Kalevalahammer by Jackdays (unofficial)",
         "notes": [],
         "names": {
           "de": null,
@@ -7244,6 +6999,391 @@
           "title": null,
           "url": null,
           "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text814",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.480062,
+          63.113322
+        ]
+      },
+      "properties": {
+        "id": "text814",
+        "name": "Durfang",
+        "category": "poi",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": "Badlands & Mountains",
+        "province": null,
+        "source": "Kalevalahammer by Jackdays (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.043405,
+          59.769527
+        ]
+      },
+      "properties": {
+        "id": "text1832",
+        "name": "Hellfang Ridge",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1856",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.616631,
+          61.553407
+        ]
+      },
+      "properties": {
+        "id": "text1856",
+        "name": "Peak of the Gods",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Mountain Peak",
+        "svg_type": "Mountain Peak",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3358",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.241526,
+          58.475827
+        ]
+      },
+      "properties": {
+        "id": "text3358",
+        "name": "Lair of Galrauch",
+        "category": "poi",
+        "dataset": null,
+        "in_gazetteer": false,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": null,
+        "province": null,
+        "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text816",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.250244,
+          63.843709
+        ]
+      },
+      "properties": {
+        "id": "text816",
+        "name": "Dragon Lair of Hjorix the Devourer",
+        "category": "poi",
+        "dataset": "norsca_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Norsca",
+        "province": null,
+        "source": "Kalevalahammer by Jackdays (unofficial)",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2975",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.549558,
+          49.046848
+        ]
+      },
+      "properties": {
+        "id": "text2975",
+        "name": "Helgrid's Cave",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Empire",
+        "province": "Stirland",
+        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": "Helgrids Höhle",
+          "fr": "La Grotte D'Helgrid",
+          "pl": "Jaskinia Helgrida"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1253",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.202581,
+          48.753952
+        ]
+      },
+      "properties": {
+        "id": "text1253",
+        "name": "Helcave",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Empire",
+        "province": "Stirland",
+        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": "Helcave",
+          "fr": "Helcave",
+          "pl": "Jaskinia Hel"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1255",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.329861,
+          50.045063
+        ]
+      },
+      "properties": {
+        "id": "text1255",
+        "name": "Abysmal Cave",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Empire",
+        "province": "Stirland",
+        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": "Abgründige Höhle",
+          "fr": "Grotte Abyssale",
+          "pl": "Jaskinia Otchłani"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1261",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.060167,
+          49.868861
+        ]
+      },
+      "properties": {
+        "id": "text1261",
+        "name": "Ghoul Caves",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Empire",
+        "province": "Stirland",
+        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
+        "notes": [],
+        "names": {
+          "de": "Ghulhöhlen",
+          "fr": "Grottes Des Goules",
+          "pl": "Jaskinie Ghuli"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.803062,
+          54.079256
+        ]
+      },
+      "properties": {
+        "id": "text1331",
+        "name": "Ancient Dragon Cave",
+        "category": "poi",
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Empire",
+        "province": "Middenland",
+        "source": "Warhammer: The End Times - Glottkin",
+        "notes": [],
+        "names": {
+          "de": "Uralte Drachenhöhle",
+          "fr": "Grotte Du Dragon Ancien",
+          "pl": "Starożytna Jaskinia Smoka"
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1861",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.066687,
+          8.740353
+        ]
+      },
+      "properties": {
+        "id": "text1861",
+        "name": "Caverns of the Worm",
+        "category": "poi",
+        "dataset": "araby_POI",
+        "in_gazetteer": true,
+        "type": "Cave",
+        "svg_type": "Cave",
+        "region": "Araby",
+        "province": null,
+        "source": "Fanatic Online 96, \"Relics of the Crusades - Part 1",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": "Worms of Araby",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Worms_of_Araby",
+          "description": "The Worms of Araby refers to the real and legendary subterranean worm species found in the land of Araby. In Arabyan lore and legend, there are several distinct species of subterranean creatures and legendary entities documented to survive beneath the sands deep within the Caverns of the Worm.",
           "image": null
         }
       }
@@ -8767,13 +8907,13 @@
         "id": "copy_text_15938",
         "name": "Ruins of Mordheim",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Ruins",
         "svg_type": "Ruins",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Ostermark",
+        "source": "Warhammer: Mordheim, by Andy Tobor",
         "notes": [],
         "names": {
           "de": null,
@@ -10489,6 +10629,41 @@
         "region": null,
         "province": null,
         "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1862",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.948128,
+          3.09683
+        ]
+      },
+      "properties": {
+        "id": "text1862",
+        "name": "Elven Ruins",
+        "category": "poi",
+        "dataset": "araby_POI",
+        "in_gazetteer": true,
+        "type": "Ruins",
+        "svg_type": "Ruins",
+        "region": "Araby",
+        "province": null,
+        "source": "Total War: Warhammer II",
         "notes": [],
         "names": {
           "de": null,
@@ -50002,41 +50177,6 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_15967",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.678491,
-          38.147873
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15967",
-        "name": "Kalkmir",
-        "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
-        "in_gazetteer": true,
-        "type": "Pyramid",
-        "svg_type": "Ancient Monoliths",
-        "region": "Badlands & Mountains",
-        "province": null,
-        "source": "Warhammer: The Old World",
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_15968",
       "geometry": {
         "type": "Point",
@@ -50072,47 +50212,12 @@
     },
     {
       "type": "Feature",
-      "id": "copy_text_15969",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.718611,
-          40.541723
-        ]
-      },
-      "properties": {
-        "id": "copy_text_15969",
-        "name": "Karitamen's Tomb",
-        "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
-        "in_gazetteer": true,
-        "type": "Pyramid",
-        "svg_type": "Ancient Monoliths",
-        "region": "Badlands & Mountains",
-        "province": null,
-        "source": "Warhammer: The Old World",
-        "notes": [],
-        "names": {
-          "de": null,
-          "fr": null,
-          "pl": null
-        },
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "copy_text_14850",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.604994,
-          61.517213
+          12.442267,
+          61.071244
         ]
       },
       "properties": {
@@ -50434,13 +50539,13 @@
         "id": "text450",
         "name": "Red Cairn",
         "category": "poi",
-        "dataset": null,
-        "in_gazetteer": false,
+        "dataset": "empire_POI",
+        "in_gazetteer": true,
         "type": "Ancient Monoliths",
         "svg_type": "Ancient Monoliths",
-        "region": null,
-        "province": null,
-        "source": null,
+        "region": "Empire",
+        "province": "Stirland",
+        "source": "Warhammer Armies: Vampire Counts (8th Edition)",
         "notes": [],
         "names": {
           "de": null,
@@ -54500,11 +54605,11 @@
         "id": "text16994",
         "name": "Obelisk of Ualatp",
         "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
+        "dataset": "nehekhara_POI",
         "in_gazetteer": true,
-        "type": "Ancient Monoliths",
+        "type": "Obelisk",
         "svg_type": "Obelisk",
-        "region": "Badlands & Mountains",
+        "region": "Nehekhara",
         "province": null,
         "source": "Warhammer: The Old World",
         "notes": [],
@@ -54535,11 +54640,11 @@
         "id": "text16995",
         "name": "Djaf's Column",
         "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
+        "dataset": "nehekhara_POI",
         "in_gazetteer": true,
-        "type": "Ancient Monoliths",
+        "type": "Obelisk",
         "svg_type": "Obelisk",
-        "region": "Badlands & Mountains",
+        "region": "Nehekhara",
         "province": null,
         "source": "Warhammer: The Old World",
         "notes": [],
@@ -54570,11 +54675,11 @@
         "id": "text16996",
         "name": "Obelisk of Phakth",
         "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
+        "dataset": "nehekhara_POI",
         "in_gazetteer": true,
-        "type": "Ancient Monoliths",
+        "type": "Obelisk",
         "svg_type": "Obelisk",
-        "region": "Badlands & Mountains",
+        "region": "Nehekhara",
         "province": null,
         "source": "Warhammer: The Old World",
         "notes": [],
@@ -54605,11 +54710,11 @@
         "id": "text16997",
         "name": "Sokth's Needle",
         "category": "poi",
-        "dataset": "badlands_and_mountains_POI",
+        "dataset": "nehekhara_POI",
         "in_gazetteer": true,
-        "type": "Ancient Monoliths",
+        "type": "Obelisk",
         "svg_type": "Obelisk",
-        "region": "Badlands & Mountains",
+        "region": "Nehekhara",
         "province": null,
         "source": "Warhammer: The Old World",
         "notes": [],
@@ -55102,6 +55207,111 @@
         "region": "Nehekhara",
         "province": "Rasetra",
         "source": null,
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.718611,
+          40.541723
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15969",
+        "name": "Karitamen's Tomb",
+        "category": "poi",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Badlands & Mountains",
+        "province": null,
+        "source": "Warhammer: The Old World",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_15967",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.678491,
+          38.147873
+        ]
+      },
+      "properties": {
+        "id": "copy_text_15967",
+        "name": "Kalkmir",
+        "category": "poi",
+        "dataset": "badlands_and_mountains_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Badlands & Mountains",
+        "province": null,
+        "source": "Warhammer: The Old World",
+        "notes": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.556867,
+          25.602483
+        ]
+      },
+      "properties": {
+        "id": "text3384",
+        "name": "Pyramid of King Amenemhetum",
+        "category": "poi",
+        "dataset": "nehekhara_POI",
+        "in_gazetteer": true,
+        "type": "Pyramid",
+        "svg_type": "Pyramid",
+        "region": "Nehekhara",
+        "province": null,
+        "source": "Total War: Warhammer II",
         "notes": [],
         "names": {
           "de": null,

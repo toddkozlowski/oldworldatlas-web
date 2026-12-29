@@ -1955,36 +1955,6 @@
     },
     {
       "type": "Feature",
-      "id": "text3384",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.556867,
-          25.602483
-        ]
-      },
-      "properties": {
-        "id": "text3384",
-        "name": "Pyramid of King Amenemhetum",
-        "label": "Pyramid of King Amenemhetum",
-        "category": "region",
-        "in_gazetteer": false,
-        "type": null,
-        "local_category": "Province",
-        "formal_title": null,
-        "part_of": null,
-        "population": null,
-        "svg_layer": "Provinces",
-        "wiki": {
-          "title": null,
-          "url": null,
-          "description": null,
-          "image": null
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text3385",
       "geometry": {
         "type": "Point",

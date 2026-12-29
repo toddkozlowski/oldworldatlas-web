@@ -1,0 +1,1419 @@
+{
+  "type": "FeatureCollection",
+  "name": "settlements_skavendom",
+  "schema_version": 2,
+  "features": [
+    {
+      "type": "Feature",
+      "id": "text4-7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.714387,
+          41.682854
+        ]
+      },
+      "properties": {
+        "id": "text4-7",
+        "name": "Skavenblight",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 250000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [],
+        "notes": [
+          "Skryre, Moulder, Eshin, Pestilens (Mors)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Skavenblight",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Skavenblight",
+          "description": "Skavenblight, also called the Great City by the Skaven themselves, is the name given by Tileans to the subterranean capital city and foul heart of the Skaven Under-Empire and the birthplace of the Skaven race. Through magics more powerful than the unsuspecting mortal world can imagine, the largest and most densely populated city in the world is kept secret, its locations only guessed at by the very wisest of mortal-kind. Deep in the rotting heart of the Blighted Marsh festers the vile capital of the ratmen, the decay-ridden nexus of all Skavendom.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b1/Skavenblights.png/revision/latest?cb=20140507222828"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text5-1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.302084,
+          61.611611
+        ]
+      },
+      "properties": {
+        "id": "text5-1",
+        "name": "Hell Pit",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 115000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [],
+        "notes": [
+          "Moulder"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Hell Pit",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Hell_Pit",
+          "description": "Hell Pit is perhaps one of the most horrific of all Skaven strongholds within the northern reaches of their subterranean Under-Empire. Founded in -1450 IC by Warlord Malkrit, this mighty stronghold of the Skaven lies to the far north of the Old World, in the blasted wasteland known as Troll Country, where the infernal breeding pits of Clan Moulder can be found. This bulgingly overpopulated Skaven stronghold is burrowed into the walls and floor of a ragged chasm in a snowy mountainside on the northern spur of the Worlds Edge Mountains.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/e9/Hell_Pit.png/revision/latest?cb=20140526230949"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text13-6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.395834,
+          49.594684
+        ]
+      },
+      "properties": {
+        "id": "text13-6",
+        "name": "Black Chasm",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 25000,
+        "population_estimated": false,
+        "size_category": 5,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [],
+        "notes": [
+          "Eshin, Pestilens (Moulder, Flem)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Black Chasm",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Black_Chasm",
+          "description": "The Black Chasm in the lands of Bretonnia has been a site of strife between the clans of the Skaven since Clan Pestilens returned from its long sojourn to Lustria. It was here that Clan Pestilens ' ancestors made one of their earliest homes. Their ancient forebears carved out a series of strongholds within the limitless depths of the Black Chasm itself.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/ca/Warhammer_Black_Chasm.png/revision/latest?cb=20170408230906"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text14-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.302084,
+          36.20927
+        ]
+      },
+      "properties": {
+        "id": "text14-4",
+        "name": "The City of Pillars",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 95000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [],
+        "notes": [
+          "Mors"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text16-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.385417,
+          38.11552
+        ]
+      },
+      "properties": {
+        "id": "text16-2",
+        "name": "Queekwell",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 450,
+        "population_estimated": false,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [],
+        "notes": [
+          "Skaar"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Queekwell",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Queekwell",
+          "description": "Queekwell is a Skaven nest near Clan Skaar 's stronghold, located east of the Tilean city of Pavona, beneath the Apuccini Mountains. It is a small mining village, typical of any Skaven nest that claims allegiance to a nearby stronghold or warren. The sleepy, small town feeling of Queekwell is often interrupted by occasional earthquakes that seem to be centred in the mines themselves.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text20-8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.041666,
+          41.011354
+        ]
+      },
+      "properties": {
+        "id": "text20-8",
+        "name": "Foul Peak",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 7500,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Ektrik (Skryre)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Foul Peak",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Foul_Peak",
+          "description": "Foul Peak is an hidden Skaven lair deep in the mountain range of The Vaults near the Tilean Principality of Miragliano. Controlled by Clan Ektrik, here a vast array of machinery connected to arcane lightning conductors sits atop the mountain's summit and hangs from the lair's ceiling. A horde of Warlock-Engineers tend to this array, harnessing the power of the storm-wracked skies, but to what diabolical purpose none can guess, and they will not tell.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text21-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.080729,
+          41.407186
+        ]
+      },
+      "properties": {
+        "id": "text21-2",
+        "name": "Putrid Stump",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 6000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Putrid Stump",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Putrid_Stump",
+          "description": "Putrid Stump, also known as the Putrid Sump, is one of the three major Skaven lairs, along with Fester Spike and Foul Peak, located within the mountain range of The Vaults. This Skaven lair sits along an important route in the Under-Empire 's main tunnelway. Underground rivers also pass through the area making the lair a major trade hub.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text22-9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.004587,
+          40.521581
+        ]
+      },
+      "properties": {
+        "id": "text22-9",
+        "name": "Fester Spike",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 20000,
+        "population_estimated": false,
+        "size_category": 5,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Fester (Pestilens)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Fester Spike",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Fester_Spike",
+          "description": "Fester Spike, also known as Fester Spire, is one of the three major Skaven lairs located within the mountain range of The Vaults, alongside Putrid Stump and Foul Peak. Fester Spike occupies that mountain range's highest peak with tunnels stretching out for hundreds of miles underneath. The stronghold's economy relies on its mines, run by a number of clans holding different sections.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text23-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.239583,
+          37.000935
+        ]
+      },
+      "properties": {
+        "id": "text23-4",
+        "name": "Blackclaw Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 5000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Eshin, Gnaw"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text26-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.244792,
+          37.771771
+        ]
+      },
+      "properties": {
+        "id": "text26-4",
+        "name": "Spineport",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 45000,
+        "population_estimated": false,
+        "size_category": 5,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Skurvy (Rikket, Skuttel)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Spineport",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Spineport",
+          "description": "Spineport is a subterranean Skaven port city controlled by Clan Skurvy, located on the eastern coast of Estalia, south of the Tilean city-state of Tobaro.",
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text27-1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.249999,
+          39.690854
+        ]
+      },
+      "properties": {
+        "id": "text27-1",
+        "name": "Crookback Mountain",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 75000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Rictus (Moulder, Skryre)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Crookback Mountain",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Crookback_Mountain",
+          "description": "Crookback Mountain is the largest Skaven stronghold within the Dark Lands. The mountain lies at the eastern end of Mad Dog Pass, a great spire of black rock thrusting up out of the dusty plain. Crookback Mountain is currently held by Lord of Decay Kratch Doomclaw, leader of one of the most powerful Warlord Clans, Clan Rictus.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0d/Warhammer_Crookback_Mountain.png/revision/latest?cb=20170408223412"
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text28-8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9375,
+          53.625934
+        ]
+      },
+      "properties": {
+        "id": "text28-8",
+        "name": "Rat Rock",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 1000,
+        "population_estimated": false,
+        "size_category": 3,
+        "trade": null,
+        "source": "White Dwarf Magazine",
+        "tags": [],
+        "notes": [
+          "Scrutens"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text30-7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.135415,
+          57.021768
+        ]
+      },
+      "properties": {
+        "id": "text30-7",
+        "name": "Seep-Gore",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 5000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Gritus (Moulder, Rictus)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1525",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.505209,
+          46.651977
+        ]
+      },
+      "properties": {
+        "id": "text1525",
+        "name": "Clan Ferrik Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 274,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1526",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.934896,
+          44.948852
+        ]
+      },
+      "properties": {
+        "id": "text1526",
+        "name": "Clan Grutnik Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 312,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Grutnik"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1528",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.856772,
+          42.95406
+        ]
+      },
+      "properties": {
+        "id": "text1528",
+        "name": "Glowpit",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 127,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1529",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.393229,
+          40.094685
+        ]
+      },
+      "properties": {
+        "id": "text1529",
+        "name": "Clan Krizzor Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 88,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.020062,
+          40.087937
+        ]
+      },
+      "properties": {
+        "id": "text820",
+        "name": "Skullreach Cavern",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 83,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Mordkin"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1530",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.171876,
+          35.672811
+        ]
+      },
+      "properties": {
+        "id": "text1530",
+        "name": "Cavern of Treaty-Pacts",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 61,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1531",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.302083,
+          34.558228
+        ]
+      },
+      "properties": {
+        "id": "text1531",
+        "name": "Clan Volkn Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 113,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Volkn"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1532",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.447915,
+          33.800415
+        ]
+      },
+      "properties": {
+        "id": "text1532",
+        "name": "Blackgouge",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 206,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3409",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.38522,
+          38.135676
+        ]
+      },
+      "properties": {
+        "id": "text3409",
+        "name": "Twisted Nook",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 282,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3410",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.219615,
+          35.995021
+        ]
+      },
+      "properties": {
+        "id": "text3410",
+        "name": "Clan Gnaw Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 148,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3411",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.197265,
+          30.53479
+        ]
+      },
+      "properties": {
+        "id": "text3411",
+        "name": "Clan Fester Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 595,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Fester"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3412",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.712646,
+          36.17444
+        ]
+      },
+      "properties": {
+        "id": "text3412",
+        "name": "Clan Mors Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 103,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Mors"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3413",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.641212,
+          35.865545
+        ]
+      },
+      "properties": {
+        "id": "text3413",
+        "name": "Mangeclaw Lair",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 196,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [
+          "Mangeclaw"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3414",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.720213,
+          30.050669
+        ]
+      },
+      "properties": {
+        "id": "text3414",
+        "name": "Crypt Rikek",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 193,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3415",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.725021,
+          27.311554
+        ]
+      },
+      "properties": {
+        "id": "text3415",
+        "name": "Shoredank",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 145,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3416",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.836615,
+          30.558501
+        ]
+      },
+      "properties": {
+        "id": "text3416",
+        "name": "Gnawhole",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 118,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3417",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.929361,
+          46.023479
+        ]
+      },
+      "properties": {
+        "id": "text3417",
+        "name": "Lair of the 13 Eyed Beast",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 117,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3418",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.808106,
+          51.431194
+        ]
+      },
+      "properties": {
+        "id": "text3418",
+        "name": "Crackspine",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 277,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3420",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.10543,
+          58.29639
+        ]
+      },
+      "properties": {
+        "id": "text3420",
+        "name": "Pox Crack",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 109,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire"
+      }
+    }
+  ]
+}

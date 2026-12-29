@@ -43,7 +43,8 @@
           "description": "Myrmidens is a raucous Human city located on the Black Peninsula at the mouth of the Lagoon of Tears in the southern Border Princes, originally founded by Tilean exiles from Luccini many years ago. It now serves as a marketplace for mercenaries. The city is a sprawling cliffport and one of the most prominent settlements of the Black Peninsula.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b5/Western_Border_Princes.jpg/revision/latest?cb=20210618132855"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -86,7 +87,8 @@
           "description": "Kasos, also known as Kásos, is a settlement located in the Border Princes on the Lagoon of Tears. In 2276 IC it was ruled by Baron Oswain Lothar of House Aquilena.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/Battle_of_Matorea_map.png/revision/latest?cb=20240208092844"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -129,7 +131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -172,7 +175,8 @@
           "description": "Argalis, known in Tilean as Argalide, is a lonely, palisaded settlement located near the brooding Kharnos Forest on the Border Princes ' south-western coast west of the Bay of Wrecks, a densely wooded hinterland that concealed all manner of fell beasts and evil men. The settlement is very old by the standards of the Border Princes.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -215,7 +219,8 @@
           "description": "Khypris, also known as Khypria, is the capital of the small Khyprian empire in the Border Princes, which stretches from the Black Mountains along the Tana Dante river, and comprises three provinces: the Northern Lands, the Western Lands, and Central Territory. In addition to Khypris, the Prince also controls various settlements and towns such as Cabanal, Aldium, Alynda, the village of Vimera, and the large town of Mentreba. It is currently governed by Prince Harmis Detz.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/aa/Map_of_the_Khyprian_empire.jpg/revision/latest?cb=20210920124256"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -258,7 +263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -301,7 +307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -344,7 +351,8 @@
           "description": "Malko is a fortified city of the Border Princes. It is a large settlement by the standards of the Border Princes, and relatively prosperous. Its prosperity is largely the result of its location in an especially fertile area within the region, so that a few agricultural towns can be found surrounding and feeding the fortified city.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f1/Border_princes_Map_2200_CA.jpg/revision/latest?cb=20211007192107"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -387,7 +395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -430,7 +439,8 @@
           "description": "Matorea, formally the Principality of Matorea, also known as Matorca, is a port city rich in salt located on the Black Gulf in the eastern Border Princes south of the city of Akendorf.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f1/Border_princes_Map_2200_CA.jpg/revision/latest?cb=20211007192107"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -473,7 +483,8 @@
           "description": "Thessos is a settlement of the Border Princes in the northern Black Peninsula. In 2276 IC it was ruled by Baron Oswain Lothar of House Aquilena. Lying on the River Road, Thessos occupies a key junction within the trade network that runs through the Kharnos Forest toward the Dwarf hold of Karak Grom, and the city of Lakoras in the Border Princes, serving as an inland hub where river traffic and caravan routes intersect.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/Battle_of_Matorea_map.png/revision/latest?cb=20240208092844"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -516,7 +527,8 @@
           "description": "Zvörak, also known as Zvorak, is an ancient walled town of the Border Princes which stands where the Old Dwarf Road from the Apuccini Mountains in the west meets the Old Silk Road to the east. The town bustles with merchants and mercenaries and is renowned for its reserves of marble.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -559,7 +571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -602,7 +615,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -645,7 +659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -688,7 +703,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -731,7 +747,8 @@
           "description": "Munzig is a walled city on the southern slope of the Black Mountains in the Border Princes. Although it lies on the south side of Black Fire Pass, The Empire claims the town to be under its sovereignty. However, the population vehemently reject this claim, and the Imperial government seems to exercise little authority over it.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/ca/Munzig.png/revision/latest?cb=20180614181936"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -774,7 +791,8 @@
           "description": "Akendorf, formally the Friest of Akendrof, is one of the larger towns in the Border Princes, located near the southern entrance of Black Fire Pass, to the west of the Thunder River. The current ruler is Lord Durant, who succeeded Prince Rillian, kin of Prince Artilli Levrellian, another of the rulers of the Border Princes with his capital at Zenres. Though Levrellian never much liked Rillian, he gifted him Akendorf as a favour to their mutual aunt.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/ad/Warhammer_Black_Mountains.png/revision/latest?cb=20170408202909"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -817,7 +835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -860,7 +879,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -903,7 +923,8 @@
           "description": "The Howling River ’s two major branches (after the two northern flows from the mountains coalesce) flow down channels on either side of a wide, triangular patch of land. At its western tip, where those two channels merge into a single river, stands the town of Vitrolle.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/e2/The_Land_Surrounding_Karitamen%27s_Tomb_%28Border_Princes%29.png/revision/latest?cb=20231230145452"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -946,7 +967,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -989,7 +1011,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1032,7 +1055,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1075,7 +1099,8 @@
           "description": "Mortensholm is a city-state in the Border Princes near the mountain range of The Vaults. Although the Border Princes are in a permanent state of change, during the last years and decades the colonisation of the area has increased; though far from completely pacified, the wild lands of the Border Princes now boast a handful of thriving city-states. The Free City of Mortensholm is one of these fortified settlements, situated on the road that comes from the Winter's Teeth Pass, once it leaves the mountains.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d9/River_of_Echoes_v2.png/revision/latest?cb=20210430091213"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1118,7 +1143,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1161,7 +1187,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1204,7 +1231,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1247,7 +1275,8 @@
           "description": "Lakoras is a town of the north-eastern Border Princes linked to Tilea by the Old Dwarf Pass, a mountain pass set between the peaks of The Vaults and the Apuccini Mountains. Lying on the River Road, Lakoras occupies a key junction within the trade network that runs through the Kharnos Forest toward the Dwarf hold of Karak Grom, and the city of Thessos in the Border Princes, serving as an inland hub where river traffic and caravan routes intersect. The Kharnos Forest is a region notorious for its haunted reputation and the constant threat of banditry and Orc incursions, where dense woodland and winding valleys make the surrounding roads especially vulnerable to ambush, forcing caravans to proceed with constant caution.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1290,7 +1319,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1333,7 +1363,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1376,7 +1407,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1419,7 +1451,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1462,7 +1495,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1505,7 +1539,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1548,7 +1583,8 @@
           "description": "Yorckweg, once known as Elsterholz, is a small settlement in the Border Princes. It was ruled by Albrecht Yorck, a minor Border Prince who controlled the small settlement with a despotic iron fist, holding the population under a reign of terror until his death at the hand of the infamous bounty hunter Brunner.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/79/Badlands_Map.PNG/revision/latest?cb=20151204221534"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1591,7 +1627,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1634,7 +1671,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1677,7 +1715,8 @@
           "description": "Alfori is an indipendent demesne of the Border Princes ruled by the duke, Farnio Forzini. Renown for its fine millet, it is its prime export, as with so many of the tiny mountain realms of the Border Princes.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1720,7 +1759,8 @@
           "description": "Alvazzo is either a Tilean or Border Princes fort located near the Apuccini Mountains foothills that was once ruled by the Duke of Alvazzo.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/69/Tilea1111111.jpg/revision/latest?cb=20131024184643"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1763,7 +1803,8 @@
           "description": "Bechtersmoln is a dreary walled village in the Border Princes, located on the road to the western town of Grunnenburg. The village is characterized by its gloomy atmosphere and sparse population. It consists of a few dilapidated buildings, with most structures showing signs of decay and neglect.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1806,7 +1847,8 @@
           "description": "Grunnenburg is a dreary little town raised on ancient ruins by Baron Harkov in the Border Princes a century ago. The current baron is the grandson of that brave pioneer. He's a sad-looking, fishy man whose face bears an expression of resentment at his ancestor’s boldness.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1849,7 +1891,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1892,7 +1935,8 @@
           "description": "Castello del Dimenticato is a walled town in the middle of nowhere in the Border Princes. It is populated by people for whom anything was a step up in life. It is located just inside the gullet of Black Fire Pass, south of Averland.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1935,7 +1979,8 @@
           "description": "Catinari was a small, ethnically Tilean principality in the Border Princes ruled by Prince Catinari I, who now leads a group of refugees after their realm was overrun by Orcs.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -1978,7 +2023,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2021,7 +2067,8 @@
           "description": "Greymere is a fortified city in the Border Princes, and is ruled by Prince Waldemar. The city has a pit for gladiator fights and a single inn, where Brunner the Bounty Hunter once stayed and had to defend himself against the attempted assassination of Drexler and Savio.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/79/Badlands_Map.PNG/revision/latest?cb=20151204221534"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2064,7 +2111,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2107,7 +2155,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2150,7 +2199,8 @@
           "description": "Lissa is a territory located between the Black Peninsula and the contested territories of the Barony of Mirasino in the Border Princes. Its name probably originates from the famed heroine Monna Lissa Galeazzo, who in the past has fought valiantly at the siege of Monte Castello against a tide of Greenskins. Its territories are reachable from Tilea through the Lissa Road.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/26/Warhammer_Tamurkhan_Border_Princes.png/revision/latest?cb=20210919161832"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2193,7 +2243,8 @@
           "description": "Mirasino is a barony and a contested territory located between Lissa and the Principality of Scarosio on the eastern side of the Tilean peninsula in the Border Princes. Its territories include the Dread Hall and Lament located beyond the river Tana Dante, in Lost Khypnia territory. Mirasino is reachable from Tilea through the Apuccini Mountains from the Trantio Road and the Pavona Road.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/26/Warhammer_Tamurkhan_Border_Princes.png/revision/latest?cb=20210919161832"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2236,7 +2287,8 @@
           "description": "The Principality of Scarosio is a domain in the Border Princes. Its mercenaries have taken part in the siege of the fortress of Kerbrus the Reaver, where after cannoning the gate with a gunnery train, captain Santos decide to employ the Bright Wizard, Albrecht, to summon an Incarnate Elemental of Fire, which led to victory his army.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/26/Warhammer_Tamurkhan_Border_Princes.png/revision/latest?cb=20210919161832"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2279,7 +2331,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2322,7 +2375,8 @@
           "description": "Organza Nova is a principality in the Border Princes ruled by Prince Giovanni Badrinattl. Prince Badrinatti carried the banners of the goddess Verena and her daughter Myrmidia, the goddess of war, throughout a protracted border war with the neighbouring principality of Rif al Sakhr, and was able to hoist them from the battlements of the enemy capital after a successful siege. The name of the city means \"New Organza\", and it's probably named after Organza, a Tilean city near Pavona.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2365,7 +2419,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2408,7 +2463,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2451,7 +2507,8 @@
           "description": "In the northern Border Princes, in the shadow of the haunted Geistenmund Hills, lies the town of Sonnental. Originally founded by Imperial exiles, Sonnental now has a darker heritage. The town's walls are guarded by the Undead, not only to keep the marauders and Greenskins out, but also to keep the inhabitants in.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2494,7 +2551,8 @@
           "description": "Tinea was an ancient Tilean city famed for its healers in the western Border Princes, not far from the border of present-day Tilea. It was there, millennia ago, that Myrmidia, the goddess of war and strategy, in her mortal form, discovered ancient texts penned by the High Elf scholar Gaelen. She was intrigued by the complexity of the anatomical drawings found within, so passed them on to the cult of her mother, Verena, the goddess of law and wisdom.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f1/Border_princes_Map_2200_CA.jpg/revision/latest?cb=20211007192107"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2537,7 +2595,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2580,7 +2639,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2623,7 +2683,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2666,7 +2727,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2709,7 +2771,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2752,7 +2815,8 @@
           "description": "Brezano is a town in the Border Princes near Yorckweg, another settlement a few days' distance away. As a town, Brezano is much larger than Yorckweg, and a typical inhabitant of the region would be amazed at the activity in the streets. Carts and beasts of burden lumber along the way, carrying sacks of meal, bolts of cloth, casks of wine and other goods uncommon in the harsh villages of the Border Princes.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/79/Badlands_Map.PNG/revision/latest?cb=20151204221534"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2795,7 +2859,8 @@
           "description": "Lichtenberg, also called Lichtenholm, was an Imperial province founded by Emperor Sigismund II as part of a southern expansion of the Empire during his reign sometime between 479 and 505 IC. It was established in the region of the Border Princes, a wild and tribal region located to the south of the Empire. Sigismund II's campaign in this area aimed to bring the unruly lands under Imperial control and secure the Empire's southeastern borders.",
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2838,7 +2903,8 @@
           "description": "Maltane is a small settlement in the Border Princes. Beyond the village, the woods are thick and rise to southern hills with jagged crests. To the west and east lies more woodland, following the bowl of the valley.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f1/Border_princes_Map_2200_CA.jpg/revision/latest?cb=20211007192107"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2881,7 +2947,8 @@
           "description": "Schipdorf was the site of a siege in which Maximilian Damark led the Miragliano Marskmen into the breach for first, and the siege thus brought to a successful conclusion. The captain was just slightly injured.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a6/Marskmen1.png/revision/latest?cb=20210330140246"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2924,7 +2991,8 @@
           "description": "The city of Vlent in the Empire was the site of a great battle in which the mercenary band of the Marksmen of Miragliano won, gaining great fame.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a6/Marskmen1.png/revision/latest?cb=20210330140246"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -2967,7 +3035,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -3010,7 +3079,8 @@
           "description": "In the Border Princes, the closest thing to an international trading city like Marienburg is the town of Aldium currently governed by Harmis Detz, the Prince of Khypris. Because of its proximity to the Old Silk Road and the fortress of Malko, Aldium sees a good deal of foreign trade - a good deal, that is, for such a remote area. This traffic brings a number of specialist mercenaries, caravan guards, and other well trained soldiers into the town.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/9/9d/Border_prince_Map_General_Compendium.png/revision/latest?cb=20210925092913"
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -3053,7 +3123,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -3096,7 +3167,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -3139,7 +3211,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     },
     {
@@ -3182,7 +3255,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Border Princes"
+        "svg_layer": "Border Princes",
+        "colocated_with": null
       }
     }
   ]

@@ -45,7 +45,8 @@
           "description": "Skavenblight, also called the Great City by the Skaven themselves, is the name given by Tileans to the subterranean capital city and foul heart of the Skaven Under-Empire and the birthplace of the Skaven race. Through magics more powerful than the unsuspecting mortal world can imagine, the largest and most densely populated city in the world is kept secret, its locations only guessed at by the very wisest of mortal-kind. Deep in the rotting heart of the Blighted Marsh festers the vile capital of the ratmen, the decay-ridden nexus of all Skavendom.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b1/Skavenblights.png/revision/latest?cb=20140507222828"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -90,7 +91,8 @@
           "description": "Hell Pit is perhaps one of the most horrific of all Skaven strongholds within the northern reaches of their subterranean Under-Empire. Founded in -1450 IC by Warlord Malkrit, this mighty stronghold of the Skaven lies to the far north of the Old World, in the blasted wasteland known as Troll Country, where the infernal breeding pits of Clan Moulder can be found. This bulgingly overpopulated Skaven stronghold is burrowed into the walls and floor of a ragged chasm in a snowy mountainside on the northern spur of the Worlds Edge Mountains.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/e9/Hell_Pit.png/revision/latest?cb=20140526230949"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -135,7 +137,8 @@
           "description": "The Black Chasm in the lands of Bretonnia has been a site of strife between the clans of the Skaven since Clan Pestilens returned from its long sojourn to Lustria. It was here that Clan Pestilens ' ancestors made one of their earliest homes. Their ancient forebears carved out a series of strongholds within the limitless depths of the Black Chasm itself.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/ca/Warhammer_Black_Chasm.png/revision/latest?cb=20170408230906"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -180,7 +183,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -225,7 +229,8 @@
           "description": "Queekwell is a Skaven nest near Clan Skaar 's stronghold, located east of the Tilean city of Pavona, beneath the Apuccini Mountains. It is a small mining village, typical of any Skaven nest that claims allegiance to a nearby stronghold or warren. The sleepy, small town feeling of Queekwell is often interrupted by occasional earthquakes that seem to be centred in the mines themselves.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -270,7 +275,8 @@
           "description": "Foul Peak is an hidden Skaven lair deep in the mountain range of The Vaults near the Tilean Principality of Miragliano. Controlled by Clan Ektrik, here a vast array of machinery connected to arcane lightning conductors sits atop the mountain's summit and hangs from the lair's ceiling. A horde of Warlock-Engineers tend to this array, harnessing the power of the storm-wracked skies, but to what diabolical purpose none can guess, and they will not tell.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -313,7 +319,8 @@
           "description": "Putrid Stump, also known as the Putrid Sump, is one of the three major Skaven lairs, along with Fester Spike and Foul Peak, located within the mountain range of The Vaults. This Skaven lair sits along an important route in the Under-Empire 's main tunnelway. Underground rivers also pass through the area making the lair a major trade hub.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -358,7 +365,8 @@
           "description": "Fester Spike, also known as Fester Spire, is one of the three major Skaven lairs located within the mountain range of The Vaults, alongside Putrid Stump and Foul Peak. Fester Spike occupies that mountain range's highest peak with tunnels stretching out for hundreds of miles underneath. The stronghold's economy relies on its mines, run by a number of clans holding different sections.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c9/Monte_Castello_3rd_edition.png/revision/latest?cb=20240719212241"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -403,7 +411,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -448,7 +457,8 @@
           "description": "Spineport is a subterranean Skaven port city controlled by Clan Skurvy, located on the eastern coast of Estalia, south of the Tilean city-state of Tobaro.",
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -493,7 +503,8 @@
           "description": "Crookback Mountain is the largest Skaven stronghold within the Dark Lands. The mountain lies at the eastern end of Mad Dog Pass, a great spire of black rock thrusting up out of the dusty plain. Crookback Mountain is currently held by Lord of Decay Kratch Doomclaw, leader of one of the most powerful Warlord Clans, Clan Rictus.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0d/Warhammer_Crookback_Mountain.png/revision/latest?cb=20170408223412"
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -538,7 +549,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -583,7 +595,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -626,7 +639,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -671,7 +685,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -714,7 +729,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -757,7 +773,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -802,7 +819,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -845,7 +863,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -890,7 +909,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -933,7 +953,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -976,7 +997,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1019,7 +1041,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1064,7 +1087,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1109,7 +1133,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1154,7 +1179,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1197,7 +1223,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1240,7 +1267,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1283,7 +1311,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1326,7 +1355,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1369,7 +1399,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
       }
     },
     {
@@ -1412,7 +1443,1666 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Under-Empire"
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copy_text_14835",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.078686,
+          64.60315
+        ]
+      },
+      "properties": {
+        "id": "copy_text_14835",
+        "name": "Black Gulch",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 132,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text3445",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4917,
+          77.051717
+        ]
+      },
+      "properties": {
+        "id": "text3445",
+        "name": "Gnawhome",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 284,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer: The Old World",
+        "tags": [],
+        "notes": [
+          "Crooktail"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1858",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.606771,
+          44.458945
+        ]
+      },
+      "properties": {
+        "id": "text1858",
+        "name": "Gnaw Pit",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 6000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [],
+        "notes": [
+          "Gnaw (Mors)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Gnaw Pit",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Gnaw_Pit",
+          "description": "Gnaw Pit is a Skaven lair or settlement located in Estalia among the Feroz Hills, not far from the city of Bilbali. The date of the lair's excavation is somewhere between 0 and 1000 IC. By Skaven reckoning it takes thirteen foodstops to reach the tunnels of the lair travelling underground from the Under-Empire 's capital at Skavenblight.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/25/Warhammer_Clan_Gnaw.png/revision/latest?cb=20171108223931"
+        },
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1859",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.560953,
+          41.39498
+        ]
+      },
+      "properties": {
+        "id": "text1859",
+        "name": "Bonestash",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 146,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Thanquol and Boneripper: Thanquols Doom (Novel) by C.L Werner",
+        "tags": [],
+        "notes": [
+          "Mors"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Bonestash",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bonestash",
+          "description": "Bonestash was the capital of a minor Skaven sect of Clan Mors whose settlement was established underneath the minor dwarf hold of Karak Angkul. Bonestash was a sprawling warren consisting of hundreds of miles of winding tunnels, chambers and burrows. There was no rhyme or reason to the layout of the settlement, it had expanded as need had dictated, chasing deposits of warpstone, water sources and food supplies.",
+          "image": null
+        },
+        "svg_layer": "Under-Empire",
+        "colocated_with": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-altdorf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.000248,
+          51.461149
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-altdorf",
+        "name": "Under-Altdorf",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 120000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Altdorf"
+        ],
+        "notes": [
+          "Skryre, Eshin, Moulder (Pestilens, Skabb, Mors, Skaul)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Under-Altdorf",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Under-Altdorf",
+          "description": "Under-Altdorf, known by its heretical title as \" New Skavenblight \", is the second largest and most powerful subterranean Skaven stronghold within the ratmen 's Under-Empire. The city is built beneath the Imperial capital city of Altdorf in the Reikland and boasts the second largest Skaven population in the Under-Empire, but the lack of available warpstone ensures that it will never rival the Under-Empire's capital of Skavenblight as the Skaven's greatest city. Control of Under-Altdorf is split between several Skaven clans, with Clan Skryre holding the lion's share of power.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/60/Warhammer_Under-Altdorf.jpg/revision/latest?cb=20170408225747"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_10121",
+          "name": "Altdorf",
+          "svg_layer": "Settlements/Empire/Reikland/Princedom of Altdorf"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-mousillon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.732599,
+          50.171271
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-mousillon",
+        "name": "Under-Mousillon",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 55000,
+        "population_estimated": false,
+        "size_category": 6,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Mousillon"
+        ],
+        "notes": [
+          "Pestilens (Flem)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Under-Mousillon",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Under-Mousillon",
+          "description": "Under-Mousillon is a minor Skaven stronghold held mostly by Clan Pestilens.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/ce/Mousillon_map.png/revision/latest?cb=20160116014724"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11927",
+          "name": "Mousillon",
+          "svg_layer": "Settlements/Bretonnia/Mousillon"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-delberz",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.893286,
+          54.228374
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-delberz",
+        "name": "Under-Delberz",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 10000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Delberz"
+        ],
+        "notes": [
+          "Moulder, Eeshin, Skryre (Mors, Pestilens, Skab, Sleekit, Skaar)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Delberz",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Delberz",
+          "description": "Delberz is an important Imperial town and port on the Middenheim-Altdorf Road in Middenland. Situated on the River Delb along the Middenheim-Altdorf Road, Delberz is a prosperous mercantile community well known for the quality of its local wines. Several inns dot the town; some have large stables attached that cater to caravans, while others by the docks offer warehousing services as a sideline.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/e4/Delberz_map.png/revision/latest?cb=20170519184623"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11088",
+          "name": "Delberz",
+          "svg_layer": "Settlements/Empire/Middenland"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-middenheim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.462589,
+          55.312757
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-middenheim",
+        "name": "Under-Middenheim",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 25000,
+        "population_estimated": false,
+        "size_category": 5,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Middenheim"
+        ],
+        "notes": [
+          "Scrutens, Pestilens, Moulder (Eshin)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Under-Middenheim",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Under-Middenheim",
+          "description": "Under-Middenheim is the hidden city of the Under-Empire beneath Middenheim. It is currently ruled by Warlord Gnawretch Skrray.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/64/Warhammer_Skaven_Banner.png/revision/latest?cb=20161118023346"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11195",
+          "name": "Middenheim",
+          "svg_layer": "Settlements/Empire/Middenland"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-karak-skygg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.023067,
+          55.332155
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-karak-skygg",
+        "name": "Karak Skygg",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 1000,
+        "population_estimated": false,
+        "size_category": 3,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: The Horned Rat",
+        "tags": [
+          "Karak Skygg"
+        ],
+        "notes": [
+          "Skryre (Scrutens)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Karak Skygg",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Karak_Skygg",
+          "description": "Karak Skygg is an abandoned Dwarf hold that stands high in the Middle Mountains in the old Dwarfen realm of Karaz Ghumzul. For centuries this hold was home to the mountain folk but was never a major settlement -- perhaps the equivalent of a small Human town or fortress. At some point in the past, for unknown reasons, the Dwarfs of the Middle Mountains abandoned and sealed their holds to return to the Worlds Edge Mountains.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/68/Horned_Rat_Companion_Middle_Mountains%E2%80%99.png/revision/latest?cb=20230916114706"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8130",
+          "name": "Karak Skygg",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-karak-drazh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.629195,
+          37.029315
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-karak-drazh",
+        "name": "Karak-Drazh",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 1000,
+        "population_estimated": false,
+        "size_category": 3,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Karak Drazh (Black Crag)"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8153",
+          "name": "Karak Drazh (Black Crag)",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-nuln",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.577325,
+          48.000148
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-nuln",
+        "name": "Under-Nuln",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 10000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Nuln"
+        ],
+        "notes": [
+          "Skab (Skryre, Famin)"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8387",
+          "name": "Nuln",
+          "svg_layer": "Settlements/Empire/Wissenland"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-magritta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.115379,
+          41.802893
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-magritta",
+        "name": "Under-Magritta",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 12000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Magritta"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Magritta",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Magritta",
+          "description": "Magritta, formally the Kingdom of Magritta, is the largest and one of the most important cities in Estalia. Built by natural deep-water harbours within the sheltered Bay of Quietude, its reputation as a friendly port with ready markets for all manner of cargoes draws traders from many ports across the world of Mallus. Its quays are usually crowded, and, among the assortment of Old Worlder merchantmen, one can occasionally catch a glimpse of a strangely rigged craft from Araby or even further afield.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/7/7e/Magritta_01-25.png/revision/latest?cb=20250222185935"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13966",
+          "name": "Magritta",
+          "svg_layer": "Settlements/Estalia"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-tobaro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.915449,
+          41.087874
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-tobaro",
+        "name": "Under-Tobaro",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Warren",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 8000,
+        "population_estimated": false,
+        "size_category": 4,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Tobaro"
+        ],
+        "notes": [
+          "Skurvy"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Tobaro",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Tobaro",
+          "description": "Tobaro, officially the Principality of Tobaro, or Tolarie as it was known to the High Elves, is also called the \" City of Sirens \" or sometimes the \" City of Fools \", and is the only great Tilean city-state on the western shores of the Tilean Sea. The city is also said in some sources, confusingly, to be called \" Vedenza the True \" by those who love her. At Tobaro the narrow coastal plain of Tilea is separated from the arid uplands of Estalia by the Abasko Mountains.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/03/Tobaro_borders.png/revision/latest?cb=20250123201725"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13967",
+          "name": "Tobaro",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-bitter-stink",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.235663,
+          53.123466
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-bitter-stink",
+        "name": "Bitter Stink",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "City",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 20000,
+        "population_estimated": false,
+        "size_category": 5,
+        "trade": null,
+        "source": "White Dwarf Magazine",
+        "tags": [
+          "Marienburg"
+        ],
+        "notes": [
+          "Scrutens"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Bitter Stink",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bitter_Stink",
+          "description": "Bitter Stink, or sometimes known as Bitter Stump is a Skaven stronghold located within the marshes of the Wasteland, controlled by the Grey Seers of Clan Scruten. Marienburg, being the infamous trading port of the Old World, lies in the midst of the stinking swamplands called the Cursed Marshes. It is within these marshes that the Skaven of Clan Scruten have their hidden stronghold, from where they launch their insidious raids beneath Marienburg and its surroundings.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d3/Warhammer_Bitter_Stink.png/revision/latest?cb=20170725185218"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8027",
+          "name": "Marienburg",
+          "svg_layer": "Settlements/Westerland"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-cragmere",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.494793,
+          46.76661
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-cragmere",
+        "name": "Cragmere",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 148,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Karak Varn (Cragmere)"
+        ],
+        "notes": [
+          "Ferrik"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Karak Varn",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Karak_Varn",
+          "description": "Karak-Varn (in Khazalid, lit. \"Stronghold of lake enclosed by mountains\"), nowadays sometimes called Cragmere, was once a flourishing hold of the Dwarfs. Today, it is a ruin, given up to the Skaven and other enemies of the Dwarfs. It is one of two Dwarf holds which overlook the Black Water Lake, at the junction of the Black Mountains and the Worlds Edge Mountains.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c8/Dwarf_Button.png/revision/latest?cb=20150606013001"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8132",
+          "name": "Karak Varn (Cragmere)",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-karak-azgal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.138483,
+          34.22168
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-karak-azgal",
+        "name": "Karak Azgal",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 129,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Karak Azgal"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Karak Azgal",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Karak_Azgal",
+          "description": "See Skalf's Hold and Deadgate to learn more about the different settlements of Karak Azgal. Karak Azgal, which means \" Hoard Peak \" in Reikspiel and Khazalid, formerly called Karak Izril, meaning the \" City of Jewels \", and known today as the \" Dragon Crag \", was once an extremely wealthy Dwarf Hold that has since fallen under the control of the Greenskins and the Skaven. Karak Azgal is now a major destination for adventuring and mercenary bands of the Old World who seek to brave its dangers in the hopes of plundering its still vast riches.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d0/Karak_Azgal_Sigil.png/revision/latest?cb=20200407212131"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8169",
+          "name": "Karak Azgal",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-ekrund",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.171473,
+          33.522457
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-ekrund",
+        "name": "Ekrund",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 95,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Ekrund"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Ekrund",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Ekrund",
+          "description": "Ekrund, now called Mount Bloodhorn, is a fallen Dwarf hold. In -1498 IC, the Badlands were overrun by Greenskins. Ekrund fell to the Orcs after many months of intense fighting by the vastly outnumbered Dwarfs.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/df/Warhammer_Gates_of_Ekrund_by_Lanefenu.jpg/revision/latest?cb=20200326022136"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8167",
+          "name": "Ekrund",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-remas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.618269,
+          38.69108
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-remas",
+        "name": "Under-Remas",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 177,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Remas"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Remas",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Remas",
+          "description": "Remas, officially the Republic of Remas and sometimes called the \" Rebellious Republic of Remas \", is a large, prosperous, and ancient city-state located on the western coast of central Tilea. Remas is believed by some academics to have once been the heart and capital city of the ancient Reman Empire, which is thought to have ruled over the southern realms of the Old World, including all of Tilea and Estalia. Now the mercantile elite from the capital of Remas rule over the collection of mostly independent and constantly quarreling city-states that comprises the present-day land of Tilea.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13969",
+          "name": "Remas",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-quenelles",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.579387,
+          43.911145
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-quenelles",
+        "name": "Under-Quenelles",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 213,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Quenelles"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_12091",
+          "name": "Quenelles",
+          "svg_layer": "Settlements/Bretonnia/Quenelles"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-brionne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.98439,
+          45.571661
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-brionne",
+        "name": "Under-Brionne",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 236,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Brionne"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11929",
+          "name": "Brionne",
+          "svg_layer": "Settlements/Bretonnia/Brionne"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-bordeleaux",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.503362,
+          48.541565
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-bordeleaux",
+        "name": "Under-Bordeleaux",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 298,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Bordeleaux"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11928",
+          "name": "Bordeleaux",
+          "svg_layer": "Settlements/Bretonnia/Bordeleaux"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-gisoreux",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.866735,
+          51.646911
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-gisoreux",
+        "name": "Under-Gisoreux",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 114,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Gisoreux"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11926",
+          "name": "Gisoreux",
+          "svg_layer": "Settlements/Bretonnia/Gisoreux"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-parravon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.450854,
+          48.334603
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-parravon",
+        "name": "Under-Parravon",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 126,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Parravon"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_11930",
+          "name": "Parravon",
+          "svg_layer": "Settlements/Bretonnia/Parravon"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-talabheim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.766287,
+          52.898716
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-talabheim",
+        "name": "Under-Talabheim",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 307,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Talabheim"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "text1028",
+          "name": "Talabheim",
+          "svg_layer": "Settlements/Empire/Talabecland"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-karak-ungor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.493704,
+          53.87304
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-karak-ungor",
+        "name": "Karak Ungor",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 84,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Karak Ungor (Red-Eye Mountain)"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Red Eye Mountain",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Red_Eye_Mountain",
+          "description": "Red Eye Mountain, formerly known as Karak Ungor, is a massive fortress-city of the Night Goblins of the Red Eye Tribe, which was conquered during the onset of the Goblin Wars. At its height, Karak Ungor (meaning \"Delving Hold\" in Khazalid ) had the deepest and richest mines in Karaz Ankor. In –1500 IC, earthquakes and volcanic eruptions ripped through the Worlds Edge Mountains as Dwarfs celebrated the final departure of the High Elves ' armies from the Old World, creating many fissures and weakening the integrity of the mine tunnels.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5a/Red_Eye_Mountain.jpg/revision/latest?cb=20150717203918"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_8134",
+          "name": "Karak Ungor (Red-Eye Mountain)",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-bilbali",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.736701,
+          46.519159
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-bilbali",
+        "name": "Under-Bilbali",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": "Nest",
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 119,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Manslayer (Novel) by Nathan Long",
+        "tags": [
+          "Bilbali"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13965",
+          "name": "Bilbali",
+          "svg_layer": "Settlements/Estalia"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-luccini",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.825801,
+          34.892748
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-luccini",
+        "name": "Under-Luccini",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 105,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Luccini"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13970",
+          "name": "Luccini",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-pavona",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.918636,
+          37.914793
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-pavona",
+        "name": "Under-Pavona",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 331,
+        "population_estimated": true,
+        "size_category": 2,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 2e: Children of the Horned Rat",
+        "tags": [
+          "Pavona"
+        ],
+        "notes": [
+          "Skaar"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Pavona",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Pavona",
+          "description": "Pavona, officially the Principality of Pavona, sometimes referred to by outsiders as the \"Perfidious Principality of Pavona\", is a prosperous city-state situated in central Tilea. Located almost in the exact centre of Tilea, south of the Trantine Hills on the fertile plains between the River Remo and the Apuccini Mountains, Pavona is blessed by a much milder climate than the lands of the Empire, enjoying almost year round the kindly favours of the warm Tilean sun. Pavona is usually not considered among the major Tilean principalities, lacking a direct outlet to the Tilean Sea.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_14137",
+          "name": "Pavona",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-miragliano",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.82472,
+          41.17315
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-miragliano",
+        "name": "Under-Miragliano",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 123,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Miragliano"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Miragliano",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Miragliano",
+          "description": "Miragliano, officially the Mighty Principality of Miragliano and also known as \" Miragliano the Serene \", is one of the most powerful city-states in Tilea, famed for its expert crossbowmen. Miragliano is a bastion of Human defiance against the Skaven hordes of the Under-Empire, whose capital, Skavenblight, lies just to the west of the city, beneath the Blighted Marshes.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13968",
+          "name": "Miragliano",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-sartosa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.750294,
+          34.335153
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-sartosa",
+        "name": "Under-Sartosa",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 66,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Skaven (4th Edition)",
+        "tags": [
+          "Sartosa"
+        ],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_13972",
+          "name": "Sartosa",
+          "svg_layer": "Settlements/Tilea"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-grim-duraz",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.572205,
+          51.072239
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-grim-duraz",
+        "name": "Grim Duraz",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 92,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Roleplay 4e: Lords of Stone and Steel",
+        "tags": [
+          "Grim Duraz"
+        ],
+        "notes": [
+          "Morbidus"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "text811",
+          "name": "Grim Duraz",
+          "svg_layer": "Settlements/Dwarf Holds"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-under-mordheim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.720145,
+          50.32432
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-under-mordheim",
+        "name": "Under-Mordheim",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 104,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Mordheim: City of the Damned",
+        "tags": [
+          "Ruins of Mordheim"
+        ],
+        "notes": [
+          "Eshin"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "copy_text_15938",
+          "name": "Ruins of Mordheim",
+          "svg_layer": "Points of Interest/Ruins"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colocated-skavendom-den-of-dread-deeds",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.819196,
+          7.276915
+        ]
+      },
+      "properties": {
+        "id": "colocated-skavendom-den-of-dread-deeds",
+        "name": "Den of Dread Deeds",
+        "category": "settlement",
+        "dataset": "skavendom",
+        "in_gazetteer": true,
+        "type": null,
+        "region": "Skavendom",
+        "province": null,
+        "estate": null,
+        "population": 225,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Total War: Warhammer II",
+        "tags": [
+          "El-Kalabad"
+        ],
+        "notes": [
+          "Eshin"
+        ],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": null,
+        "colocated_with": {
+          "id": "text2940-5",
+          "name": "El-Kalabad",
+          "svg_layer": "Settlements/Araby"
+        }
       }
     }
   ]

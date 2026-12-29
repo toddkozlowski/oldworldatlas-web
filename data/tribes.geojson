@@ -5409,34 +5409,6 @@
     },
     {
       "type": "Feature",
-      "id": "text1326",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.604286,
-          62.637393
-        ]
-      },
-      "properties": {
-        "id": "text1326",
-        "name": "Bearmen of Urslo",
-        "category": "tribe",
-        "dataset": "norscan_tribes",
-        "in_gazetteer": true,
-        "type": "Norscan",
-        "group": "Northmen",
-        "size": "Minor",
-        "source": null,
-        "wiki": {
-          "title": "Bearmen of Urslo",
-          "url": "https://warhammerfantasy.fandom.com/wiki/Bearmen_of_Urslo",
-          "description": "The Bearmen of Urslo, also known as the Tribe of the Bear by those they kill, is a band of specialised Norscan warriors called Marauder Bearmen who often sell themselves out as mercenaries. They are led by Beorg Bearstruck, known also as Beorg, Son of Bran, who is a mighty Chaos Champion and Marauder Chieftain of the Norscan tribe called the Ursfjordings.",
-          "image": "https://static.wikia.nocookie.net/warhammerfb/images/a/a7/Warhammer_Tribe_of_the_Bear.png/revision/latest?cb=20260503051211"
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "text1437",
       "geometry": {
         "type": "Point",
@@ -5777,8 +5749,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.211147,
-          63.484301
+          12.206668,
+          62.546326
         ]
       },
       "properties": {
@@ -6113,8 +6085,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.749595,
-          61.852283
+          14.578234,
+          61.512771
         ]
       },
       "properties": {
@@ -6141,8 +6113,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.40178,
-          62.007653
+          12.552668,
+          61.328628
         ]
       },
       "properties": {

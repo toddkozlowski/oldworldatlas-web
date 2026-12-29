@@ -555,6 +555,8 @@
 
     // ---- rat mode ----------------------------------------------------------------------
 
+    const TRIBE_BOXES = ['greenskin-tribes-checkbox', 'northmen-tribes-checkbox', 'araby-tribes-checkbox'];
+
     function initializeRatMode() {
         let active = false;
         let saved = null;
@@ -575,11 +577,13 @@
             poi: !!cb('poi-checkbox')?.checked,
             water: !!cb('water-checkbox')?.checked,
             rivers: !!cb('rivers-checkbox')?.checked,
-            region: !!cb('region-checkbox')?.checked
+            region: !!cb('region-checkbox')?.checked,
+            tribes: TRIBE_BOXES.map(id => ({ id, checked: !!cb(id)?.checked }))
         });
 
         const applyRat = () => {
-            // Every realm off (human, dwarf, wood elf, Nehekhara), along with POIs and names
+            // Every realm off (human, dwarf, wood elf, Nehekhara), along with POIs, names
+            // and tribes: the Under-Empire view shows Skaven places only (refresh-ratmode.js)
             ui.settlementRegionConfig.forEach(r => setBox(r.id, false));
             ui.applySettlementFilters();
             setBox('poi-checkbox', false);
@@ -587,6 +591,7 @@
             setBox('water-checkbox', false, true);
             setBox('rivers-checkbox', false, true);
             setBox('region-checkbox', false, true);
+            TRIBE_BOXES.forEach(id => setBox(id, false, true));
         };
 
         const restore = (s) => {
@@ -599,13 +604,15 @@
             setBox('water-checkbox', s.water, true);
             setBox('rivers-checkbox', s.rivers, true);
             setBox('region-checkbox', s.region, true);
+            s.tribes.forEach(t => setBox(t.id, t.checked, true));
         };
 
         const set = (on) => {
             if (on === active) return;
             active = on;
-            mapManager.setRatMode(on);
-            mapManager.setSkavendomVisible(on);
+            ui.hidePopup();
+            // The standard tiles stay, darkened; the old rat tileset is no longer used
+            window.AtlasRatMode.setActive(on);
             document.body.classList.toggle('rat-mode', on);
             atlasButton.classList.toggle('active', !on);
             ratButton.classList.toggle('active', on);

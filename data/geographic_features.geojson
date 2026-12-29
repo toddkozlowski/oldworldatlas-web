@@ -11785,8 +11785,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.483201,
-          64.140037
+          -7.86172,
+          64.128528
         ]
       },
       "properties": {
@@ -21232,6 +21232,70 @@
       "properties": {
         "id": "text3424",
         "name": "Desolation of Nagash",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1857",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.364469,
+          65.165021
+        ]
+      },
+      "properties": {
+        "id": "text1857",
+        "name": "Hellwyrm Glacier",
+        "category": "geographic_feature",
+        "in_gazetteer": false,
+        "type": "Lowland",
+        "svg_type": "Lowland",
+        "source": null,
+        "tags": [],
+        "names": {
+          "de": null,
+          "fr": null,
+          "pl": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.660068,
+          8.47551
+        ]
+      },
+      "properties": {
+        "id": "text1860",
+        "name": "Plain of Haytin",
         "category": "geographic_feature",
         "in_gazetteer": false,
         "type": "Lowland",

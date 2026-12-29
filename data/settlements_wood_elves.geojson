@@ -43,7 +43,8 @@
           "description": "Tor Lithanel, the \" City of Glass,\" is the capital city of the Wood Elf realm of the Eonir, located in the Ward of the Sun, at the centre of the Laurelorn Forest. It dates back to the original High Elven colonisation of Elthin Arvan, the Old World.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d8/Laurelorn_Forest-Archives_of_the_Empire.png/revision/latest?cb=20201231135703"
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -86,7 +87,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -129,7 +131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -172,7 +175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -215,7 +219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -258,7 +263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -301,7 +307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -344,7 +351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -387,7 +395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -430,7 +439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -473,7 +483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -516,7 +527,8 @@
           "description": "Vaul's Anvil is the fiercest and greatest of all volcanoes of the world of Mallus. It is located in the Dragon Spine Mountains in the kingdom of Caledor on the island-continent of Ulthuan. Named for Vaul, the god of smiths and artisans in the Elven Pantheon, its crater is home to a great temple dedicated to the smith god where the blind smith-priests of the Order of Vaul craft magical arms and armour for use by the armies of the High Elves.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/04/Templo_de_vaul.jpg/revision/latest?cb=20160221134157"
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -559,7 +571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -602,7 +615,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -645,7 +659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -688,7 +703,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -731,7 +747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -774,7 +791,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -817,7 +835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -860,7 +879,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -903,7 +923,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -946,7 +967,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -989,7 +1011,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1032,7 +1055,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1075,7 +1099,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1118,7 +1143,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1161,7 +1187,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1204,7 +1231,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1247,7 +1275,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1290,7 +1319,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1333,7 +1363,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1376,7 +1407,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1419,7 +1451,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1462,7 +1495,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1505,7 +1539,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1548,7 +1583,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1591,7 +1627,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1634,7 +1671,8 @@
           "description": "The Tears of Isha are a number of powerful jewels said to allow communion with the goddess. It is said, in one of the oldest legends of the Elven Kingdoms, at the beginning of time, when the first of the Elves were born to Isha, the Earth Mother, and Kurnous, the Lord of Beasts, that Asuryan, the Lord of the Elven Gods passed judgement upon their children. He decreed that the Elves were to have prodigiously long lives, but in the end would grow weary of the world and die. \"Otherwise\", said Asuryan wisely \"they might begin to covet the thrones of the gods themselves.\" But the goddess Isha who loved her children above all others wept great tears of sorrow for their fate.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/6a/Isha.jpg/revision/latest?cb=20160208020149"
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1677,7 +1715,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1720,7 +1759,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1763,7 +1803,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1806,7 +1847,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1849,7 +1891,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1892,7 +1935,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1935,7 +1979,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -1978,7 +2023,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2021,7 +2067,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2064,7 +2111,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2107,7 +2155,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2150,7 +2199,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2193,7 +2243,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2236,7 +2287,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2279,7 +2331,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2322,7 +2375,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2365,7 +2419,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2408,7 +2463,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2451,7 +2507,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2494,7 +2551,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2537,7 +2595,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2580,7 +2639,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2623,7 +2683,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2666,7 +2727,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2709,7 +2771,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2752,7 +2815,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2795,7 +2859,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2838,7 +2903,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2881,7 +2947,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2924,7 +2991,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -2967,7 +3035,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3010,7 +3079,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3053,7 +3123,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3096,7 +3167,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3139,7 +3211,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3182,7 +3255,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3225,7 +3299,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3268,7 +3343,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3311,7 +3387,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3354,7 +3431,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3397,7 +3475,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3440,7 +3519,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3483,7 +3563,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     },
     {
@@ -3526,7 +3607,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Wood Elves"
+        "svg_layer": "Wood Elves",
+        "colocated_with": null
       }
     }
   ]

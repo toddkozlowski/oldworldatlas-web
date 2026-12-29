@@ -45,7 +45,8 @@
           "description": "Tobaro, formally the Principality of Tobaro, or Tolarie as it was known to the High Elves, is also called the \" City of Sirens \" or sometimes the \" City of Fools \", and is the only great Tilean city-state on the western shores of the Tilean Sea. The city is also said in some sources, confusingly, to be called \" Vedenza the True \" by those who love her. [Note 1]",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/03/Tobaro_borders.png/revision/latest?cb=20250123201725"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -90,7 +91,8 @@
           "description": "Miragliano, officially the Mighty Principality of Miragliano and also known known as \" Miragliano the Serene \", is one of the most powerful city-states in Tilea, famed for its expert crossbowmen; Miragliano is a bastion of defiance against the Skaven hordes of the Under-Empire.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -135,7 +137,8 @@
           "description": "Remas, officially the Republic of Remas and sometimes called the \" Rebellious Republic of Remas \", is a large, prosperous, and ancient city-state located on the western coast of central Tilea. Remas is believed by some academics to have once been the heart and capital city of the ancient Reman Empire, which is thought to have ruled over the southern realms of the Old World, including all of Tilea and Estalia.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -180,7 +183,8 @@
           "description": "Luccini, also spelled Lucini, formally the Ancient Principality of Luccini, is considered the oldest city in Tilea, at least according to the people that live there. Founded upon the ruins of an ancient High Elven city in the year 1 IC, by the legendary twins, Lucan and Luccina, king and queen of a tribe of nomadic shepherds who settled on the famous Elf -built Acropolis and built their palace at its summit. No wonder that the name of the city itself is taken from that of its first queen.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -223,7 +227,8 @@
           "description": "Scorcio is a small town in the sun-blessed land of Tilea, and was the location of the Battle of Scorcio. It is not known when this battle took place and who fought against whom, but the location of the battlefield is marked on Tilean maps. The town is ruled by the Principality of Trantio, and lies north of that city between the Trantine Hills and the Gulf of Pearls.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -268,7 +273,8 @@
           "description": "Sartosa, formally the Decadent Pirate Principality of Sartosa, known more politely by its swashbuckling inhabitants as the Free City of Sartosa or simply the \" City of Pirates,\" by nearly everyone else, is an anarchic island-stronghold controlled by pirates located south of war-torn Tilea, off the coast of the Tilean city-state of Luccini. This island is a notorious haven for criminals, harbouring all manner of pirates, brigands, lawless mercenaries and anyone else wanting to avoid the notice of the various legitimate powers of the Old World.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -311,7 +317,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -354,7 +361,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -397,7 +405,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -440,7 +449,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -483,7 +493,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -526,7 +537,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -569,7 +581,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -612,7 +625,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -655,7 +669,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -698,7 +713,8 @@
           "description": "Udolpho is a Tilean hamlet of the Principality of Miragliano located near the village of Zeluco. It is reviled as the haunted estate of the House of Udolpho. Some maps of the 23rd century IC indicate Udolpho was once part of the territory of the Principality of Tobaro, on a road which links the weastern city-state with Miragliano.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -741,7 +757,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -784,7 +801,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -827,7 +845,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -870,7 +889,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -913,7 +933,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -956,7 +977,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -999,7 +1021,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1042,7 +1065,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1085,7 +1109,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1128,7 +1153,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1171,7 +1197,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1214,7 +1241,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1257,7 +1285,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1300,7 +1329,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1343,7 +1373,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1386,7 +1417,8 @@
           "description": "Ebino is a Tilean town located in the Principality of Miragliano. The town was built on the River Arena which connects it to Toscania and Ravola to the north. Ebino was originally a fan-made settlement created by the freelance writer Alfred Nuñez Jr..",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1429,7 +1461,8 @@
           "description": "Ciabbatta, is a poor Tilean village controlled by the Republic of Verezzo. Ciabatta is renowned as the site of a famed battle in Tilea in which Gossippa Lotta ordered his cannons set up on the flanks of his army, which proved to be very advantageous compared to the general's original battle plan -- where they were placed together in the middle of the battleline.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1472,7 +1505,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1515,7 +1549,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1558,7 +1593,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1601,7 +1637,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1644,7 +1681,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1687,7 +1725,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1730,7 +1769,8 @@
           "description": "A map depicting the Principality of Miragliano in northern Tilea at the time of the Anarchy in ca. 2276 IC. Toscania is a poor village in the north of Tilea south of the Novalone Pass and to the west of Campogrotta. A Dwarf trading post has been established here.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/85/North_Tilea.png/revision/latest?cb=20210727081641"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1773,7 +1813,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1816,7 +1857,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1859,7 +1901,8 @@
           "description": "Ravola is a bustling Tilean town under Miragliano 's domain, famous for its vineyards which are considered the finest in all Tilea. In 1425 IC, the Prince of Miragliano started negotiations with the Bretonnians under the leadership of the Baron du Bors to end the repeated attacks by Bretonnian nobles on the territory of Tilea.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1902,7 +1945,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1945,7 +1989,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -1988,7 +2033,8 @@
           "description": "Firento is a northern Tilean town located between the Gulf of Pearls and the Tettoverde Wood in the domain of the Principality of Trantio. Firento is the only Tilean town added to the Warhammer: The Old World interactive map by Games Workshop not originally created by MadAlfred.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2031,7 +2077,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2074,7 +2121,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2117,7 +2165,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2160,7 +2209,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2203,7 +2253,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2246,7 +2297,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2289,7 +2341,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2332,7 +2385,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2375,7 +2429,8 @@
           "description": "Stiani is an inland Tilean town located on the road known as the Via Aurelia, which lies between the larger settlements of Remas and Astiano. The town is ruled by the Republic of Remas. Stiani was originally a fan-made settlement created by the freelance writer Alfred Nuñez Jr..",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2418,7 +2473,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2461,7 +2517,8 @@
           "description": "Catrazza is a prosperous Tilean town of the Republic of Remas. The famous mercenary company known as the Birdmen of Catrazza got their name in this town thanks to their great deed. Despite being guarded by many crossbowmen, they succeeded on behalf of a certain Alfeo Romeo of Remas to rescue his lover Isabella Dellecta from the tower.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2504,7 +2561,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2547,7 +2605,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2590,7 +2649,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2633,7 +2693,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2676,7 +2737,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2719,7 +2781,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2762,7 +2825,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2805,7 +2869,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2848,7 +2913,8 @@
           "description": "Urbimo, also known as Urbino, is a large port town in north-eastern Tilea located on the Sea of Trantio that has been ruled in the past by the Republic of Remas, but is currently (as of 2517 IC ) under the control of the Principality of Trantio. It is Trantio's primary outlet on the Tilean Sea.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2891,7 +2957,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2934,7 +3001,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -2977,7 +3045,8 @@
           "description": "Varieno is an inland Tilean town of the Principality of Trantio on the border of the Trantine Hills. Varieno was originally a fan-made settlement created by the freelance writer Alfred Nuñez Jr.. The town was later confirmed in Warhammer canon with the release of Warhammer: The Old World.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3020,7 +3089,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3063,7 +3133,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3106,7 +3177,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3149,7 +3221,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3192,7 +3265,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3235,7 +3309,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3278,7 +3353,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3321,7 +3397,8 @@
           "description": "Monte Negro is a bustling Tilean town located near the city-state of Remas. It is the birthplace of Prince Giovanni Lanfranchi, once home to the Priory of the Spear -- a former priory of a Myrmidian order of vampire hunters that is now an institution affiliated with the Morrite Fellowship of the Shroud.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3364,7 +3441,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3407,7 +3485,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3450,7 +3529,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3493,7 +3573,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3536,7 +3617,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3579,7 +3661,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3622,7 +3705,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3665,7 +3749,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3708,7 +3793,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3751,7 +3837,8 @@
           "description": "Rifraffa, also sometimes mistakenly spelled Riffraffa, is a Tilean coastal village on the Bay of Remas controlled by the Republic of Remas, famous as the site of the Battle of Rifraffa.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3794,7 +3881,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3837,7 +3925,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3880,7 +3969,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3923,7 +4013,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -3966,7 +4057,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4009,7 +4101,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4052,7 +4145,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4095,7 +4189,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4138,7 +4233,8 @@
           "description": "Olesi is a port town of the Republic of Verezzo in western Tilea on the Olesi Coast. It acts as an outlet to the Tilean Sea for otherwise land-locked Verezzo. The Tilean Sea as depicted in Man O' War: Corsair.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4181,7 +4277,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4224,7 +4321,8 @@
           "description": "Verezzo, formally the Serene Republic of Verezzo, is a wealthy, Tilean city-state located at the centre of the peninsula. As with Pavona, Verezzo lives pretty much in the shadow of its powerful rivals, especially Remas and Luccini, which have a direct outlet on the Tilean Sea.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4267,7 +4365,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4310,7 +4409,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4353,7 +4453,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4396,7 +4497,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4439,7 +4541,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4482,7 +4585,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4525,7 +4629,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4568,7 +4673,8 @@
           "description": "Raverno is a Tilean town located inland between the cities of Luccini and Verezzo. The town is controlled by the Republic of Verezzo. Raverno was originally a fan-made settlement created by the freelance writer Alfred Nuñez Jr..",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4611,7 +4717,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4654,7 +4761,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4697,7 +4805,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4740,7 +4849,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4783,7 +4893,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4826,7 +4937,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4869,7 +4981,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4912,7 +5025,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4955,7 +5069,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -4998,7 +5113,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5041,7 +5157,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5084,7 +5201,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5127,7 +5245,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5170,7 +5289,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5213,7 +5333,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5256,7 +5377,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5299,7 +5421,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5342,7 +5465,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5385,7 +5509,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5428,7 +5553,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5471,7 +5597,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5514,7 +5641,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5557,7 +5685,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5600,7 +5729,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5643,7 +5773,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5686,7 +5817,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5729,7 +5861,8 @@
           "description": "Aldente is an inland town of southern Tilea under the control of the Principality of Luccini. It was the site of a battle at the Plain of Luccini on the southern tip of the peninsula near Cappo Cinno.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5772,7 +5905,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5815,7 +5949,8 @@
           "description": "Pavezzano is a port town of the Principality of Luccini in southern Tilea, located on the Black Gulf. The Tilean Sea as depicted in Man O' War: Corsair. Each location's name matches those used in the game.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5858,7 +5993,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5901,7 +6037,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5944,7 +6081,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -5987,7 +6125,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6030,7 +6169,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6073,7 +6213,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6116,7 +6257,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6159,7 +6301,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6202,7 +6345,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6245,7 +6389,8 @@
           "description": "Capelli is an inland town located south of the Sussurrio Wood in southern Tilea under the control of the Principality of Luccini. Capelli was originally a fan-made settlement created by the freelance writer Alfred Nuñez Jr.. The town was mentioned for the first time in Warhammer: The Old World.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6288,7 +6433,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6331,7 +6477,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6374,7 +6521,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6417,7 +6565,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6460,7 +6609,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6503,7 +6653,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6546,7 +6697,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6589,7 +6741,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6632,7 +6785,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6675,7 +6829,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6718,7 +6873,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6761,7 +6917,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6804,7 +6961,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6847,7 +7005,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6890,7 +7049,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6933,7 +7093,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -6976,7 +7137,8 @@
           "description": "Scozzese is a small, independent Tilean city-state allied with Pavona. The \" Men With No Names \" are a group of Roadwardens who patrol the highway between Scozzese and Remas. They are revered in stories and songs by the locals.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7019,7 +7181,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7062,7 +7225,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7105,7 +7269,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7148,7 +7313,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7191,7 +7357,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7234,7 +7401,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7277,7 +7445,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7322,7 +7491,8 @@
           "description": "Pavona, officially the Principality of Pavona, sometimes referred to by outsiders as the \"Perfidious Principality of Pavona\", is a prosperous city-state situated in central Tilea. Located almost in the exact centre of Tilea, south of the Trantine Hills on the fertile plains between the River Remo and the Apuccini Mountains, Pavona is blessed by a much milder climate than the lands of the Empire, enjoying almost year round the kindly favours of the warm Tilean sun.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7365,7 +7535,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7408,7 +7579,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7451,7 +7623,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7494,7 +7667,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7537,7 +7711,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7580,7 +7755,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7623,7 +7799,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7666,7 +7843,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7709,7 +7887,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7752,7 +7931,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7795,7 +7975,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7838,7 +8019,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7881,7 +8063,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7924,7 +8107,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -7967,7 +8151,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8010,7 +8195,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8053,7 +8239,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8096,7 +8283,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8139,7 +8327,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8182,7 +8371,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8225,7 +8415,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8268,7 +8459,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8311,7 +8503,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8354,7 +8547,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8397,7 +8591,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8440,7 +8635,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8483,7 +8679,8 @@
           "description": "Trantio, formally known as the Principality of Trantio, is an upstart, prosperous and turbulent Tilean city-state. A variation of the heraldry of Trantio as shown on a flag of the Trantian Navy as depicted in Man O' War: Corsair and Total War: Warhammer.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8526,7 +8723,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8569,7 +8767,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8612,7 +8811,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8655,7 +8855,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8698,7 +8899,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8741,7 +8943,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8784,7 +8987,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8827,7 +9031,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8870,7 +9075,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8913,7 +9119,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8956,7 +9163,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -8999,7 +9207,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9042,7 +9251,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9085,7 +9295,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9128,7 +9339,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9171,7 +9383,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9214,7 +9427,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9257,7 +9471,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9300,7 +9515,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9343,7 +9559,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9386,7 +9603,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9429,7 +9647,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9472,7 +9691,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9515,7 +9735,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9558,7 +9779,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9601,7 +9823,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9644,7 +9867,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9687,7 +9911,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9730,7 +9955,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9773,7 +9999,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9816,7 +10043,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9859,7 +10087,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9902,7 +10131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9945,7 +10175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -9988,7 +10219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10031,7 +10263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10074,7 +10307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10117,7 +10351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10160,7 +10395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10203,7 +10439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10246,7 +10483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10289,7 +10527,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10332,7 +10571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10375,7 +10615,8 @@
           "description": "Pugno is a small Tilean town located inside the domains of the Republic of Verezzo, between the Bay of Wrecks and the upper reaches of the River Luparno, at the foot of the southeast end of the Apuccini Mountains and north of the Monte Castello fortress.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10418,7 +10659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10461,7 +10703,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10504,7 +10747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10547,7 +10791,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10590,7 +10835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10633,7 +10879,8 @@
           "description": "Monte Castello is a prosperous fortress-monastery set above the Bay of Wrecks of the Black Gulf that is among the greatest strongholds in the Known World. Of the many sieges that have unfolded in the strife-torn land of Tilea, the siege of Monte Castello is surely the most famous. At the height of the conflict, five hundred Tilean mercenaries held this fortress-monastery against ten thousand Orcs.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/44/Monte_Castello_Map-0.png/revision/latest?cb=20180708011335"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10676,7 +10923,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10719,7 +10967,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10762,7 +11011,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10805,7 +11055,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10848,7 +11099,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10891,7 +11143,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10934,7 +11187,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -10977,7 +11231,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11020,7 +11275,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11063,7 +11319,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11106,7 +11363,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11149,7 +11407,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11192,7 +11451,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11235,7 +11495,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11278,7 +11539,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11321,7 +11583,8 @@
           "description": "Viadaza is a port town of north-eastern Tilea located on the Gulf of Pearls, ruled by the Principality of Miragliano (as of 2517 IC ). During the Anarchy in the Empire in ca. 2276 IC, Viadaza was governed by the Principality of Trantio.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11364,7 +11627,8 @@
           "description": "Astiano is a Tilean town located on the border between the Republic of Remas and the Principality of Pavona. The town is located within the Principality of Pavona. The settlement was built on the River Remo which connects it to both city-states.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11407,7 +11671,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11450,7 +11715,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11493,7 +11759,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11536,7 +11803,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11579,7 +11847,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11622,7 +11891,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11665,7 +11935,8 @@
           "description": "Terenne is a Tilean town located near the Apuccini Mountains in the Republic of Verezzo. The settlement was built near a tributary of the River Riati which connects it to Verezzo, Spomanti and Remas.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11708,7 +11979,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11751,7 +12023,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11794,7 +12067,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11837,7 +12111,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11880,7 +12155,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11923,7 +12199,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -11966,7 +12243,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12009,7 +12287,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12052,7 +12331,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12095,7 +12375,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12138,7 +12419,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12181,7 +12463,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12224,7 +12507,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12267,7 +12551,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12310,7 +12595,8 @@
           "description": "Alcatani is a poor Tilean hamlet but rich with apples, citrus, vines and olive trees that was once administered by the landowner Roderigo Delmonte. Alcatani's orchards were razed to the ground by the mercenary general, El Cadavo during the 20th century IC. This threw the formerly wealthy Roderigo into poverty, pushing him to become a mercenary along with his workforce, thus forming the renowned Alcatani Fellowship mercenary company.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12353,7 +12639,8 @@
           "description": "Alimento is a Tilean cavern-town under the Principality of Miragliano, more specifically positioned in the middle of the Alimento Tunnel under The Vaults. Many adventurers among which the famous mercenaries Gotrek and Felix, have heard of an ancient treasure hidden somewhere In the dwarven ruins beneath what Is now Alimento. Rumours speak about a hidden passage, age-old traps and infiltrating Skaven.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d9/River_of_Echoes_v2.png/revision/latest?cb=20210430091213"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12396,7 +12683,8 @@
           "description": "Alvazzo is either a Tilean or Border Princes fort located near the Apuccini Mountains foothills that was once ruled by the Duke of Alvazzo.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/69/Tilea1111111.jpg/revision/latest?cb=20131024184643"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12439,7 +12727,8 @@
           "description": "Anducci is a poor Tilean hamlet on the Tilean Sea within the domain of the Principality of Luccini. In the past, Dark Elven Shades from the Black Ark Tower of Oblivion stole all the children of the village during the night. Afterwards, the Black Ark's commander, Randelle Doomwhisper, ransomed them back to their parents.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12482,7 +12771,8 @@
           "description": "Apesto is an ancient Tilean town. The town was saved from a series of terrible earthquakes by the late and respected Master Chanter Alric, \"the Saviour of Apesto.\" Alric was aided in the ritual to stop the earthquakes by two other wizards from the Light Order, Apprentice Steiger and Brother Hetzer.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2e/Tilea1.jpg/revision/latest?cb=20170627022144"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12525,7 +12815,8 @@
           "description": "Amato is a poor Tilean hamlet in the Principality of Miragliano. Its known to be always blessed by clean springs. The early Tileans were lucky that their lands remained largely free of monstrous creatures but in 475 IC a vast horde of Orcs and Goblins invaded from the east.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12568,7 +12859,8 @@
           "description": "Beronna is a town of the sunny land of Tilea in the Old World. Beronna is likely located near Pavona. During the End Times a trio of Stormfiends known as the Blackfire Warpack set half the town alight, as they strode down the street with arms outstretched, their Warpfire Throwers blasting out on either side.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2e/Tilea1.jpg/revision/latest?cb=20170627022144"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12611,7 +12903,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12654,7 +12947,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12697,7 +12991,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12740,7 +13035,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12783,7 +13079,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12826,7 +13123,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12869,7 +13167,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12912,7 +13211,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12955,7 +13255,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -12998,7 +13299,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13041,7 +13343,8 @@
           "description": "Castolino is a town on the slopes of the Trantine Hills in the Tilean Principality of Trantio. During the siege of the town, the forces of the renegade Prince of Castolino Salvatore hurled themselves against the ancient walls of the town to reclaim his right to rule. During the ferocious siege even Torben Badenov 's mercenary band reclaimed part of the glory during the fight, even if for which side is unknown.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13084,7 +13387,8 @@
           "description": "Spomanti is a town of the Republic of Remas located in the interior of central Tilea. The settlement was built near the stream of the River Riati which connects it to Verezzo, Terenne and Remas.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13127,7 +13431,8 @@
           "description": "Ciarascura is a bustling Tilean town of the Republic of Remas. The town is home to an old, bent tower commanded by the tyrannical Castellan Dellecta. The town was besieged by a mercenary army in the service of the city-state of Remas.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13170,7 +13475,8 @@
           "description": "Decimas is a small Tilean village north of the city-state of Miragliano.",
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13213,7 +13519,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13256,7 +13563,8 @@
           "description": "Ducieso is a quiet Tilean town in the Trantine Hills near the city-state of Trantio, famed for its skillful stonecutters and for the strange disappearance of its prince, Frenzo Badolphus, a gifted astronomer and astromancer.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13299,7 +13607,8 @@
           "description": "The city of Escantos in southern Tilea was completely destroyed by rats in 1601 IC.",
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13342,7 +13651,8 @@
           "description": "Etobrutti is a poor hamlet under the influence of the Principality of Miragliano, and once protected by the Principality of Pavona in Tilea. It was the site of the battle of Etobrutti, where the forces of Pavona defeated those of Verezzo.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13385,7 +13695,8 @@
           "description": "Lumbrusco, sometimes spelled Lambrusco, was once a Tilean city-state located near the Apuccini Mountains. It was ruled by Duke Fabriano of Lumbrusco.",
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13428,7 +13739,8 @@
           "description": "The location of the city-state of Tobaro among the Isles of the Sirens in north-western Tilea. The neighbourhoods of the Tilean city-state of Tobaro have their own sub-regions and those of the Trafuro are particularly varied. There are communities that dwell somewhat beyond the protection of Tobaro, and one of these is Molto.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/8e/Warhammer_Tobaro.png/revision/latest?cb=20170220090421"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13471,7 +13783,8 @@
           "description": "Montorri is a small Tilean village not far from Miragliano. The thief Riano 's uncle lived here.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2e/Tilea1.jpg/revision/latest?cb=20170627022144"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13514,7 +13827,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13557,7 +13871,8 @@
           "description": "Motta Zorella is a simple Tilean villagge under the Republic of Remas. The battle of Motta Zorella was the first conflict were the Birdmen of Catrazza were employed. They achieved victory by attacking the enemy general from the air and dragging them into captivity without his army being able to prevent them.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13600,7 +13915,8 @@
           "description": "A map of the Tilean Sea as depicted in Man O' War: Corsair. Each location's name matches those used in the game. The symbols depicting which faction is patrolling each area represents their positions in 2517 IC but are subject to minor changes as the game's campaign progresses. [Note 1]",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13643,7 +13959,8 @@
           "description": "The Tilean village of Buccolia is a small vine-growing community located in the valleys of the Apuccini Mountains within the domain of the city-state of Pavona.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13686,7 +14003,8 @@
           "description": "Located in the Apuccini Mountains, Organza is a city-state in Tilea ruled by a duke. Said duke tried to form an alliance with the nearby city of Lumbrusco, asking its ruler, Fabriano of Lumbrusco, to get rid of his most formidable and therefore unpredictable mercenary unit, the company of Ennio Mordini.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/28/Pavona%2C_the_Old_World_map.png/revision/latest?cb=20250417190358"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13729,7 +14047,8 @@
           "description": "Pattio is a poor Tilean village of the Principality of Luccini located on the Tilean Sea. Pattio was the site of the Battle of Pattio where Bronzino's Galloper Guns were used in battle for the first time by Borgio the Besieger.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13772,7 +14091,8 @@
           "description": "Piacanca is a Tilean settlement. The latest shop of the unscrupulous merchant Alfredo Landi Naddeo, named simply Alfredo's, has been opened recently in Piacanca Plaza. The place is like a cavern, crammed with goods.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/6/69/Tilea1111111.jpg/revision/latest?cb=20131024184643"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13815,7 +14135,8 @@
           "description": "Piza was the site of a major battle in Tilea that was won by a mercenary general named Sandro, thanks to the military instructions of his advisor, Gossippa Lotta, she showed him how to properly use regiments of pikemen on the battlefield.",
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13858,7 +14179,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13901,7 +14223,8 @@
           "description": "Portomaggiore is a large port town of the Republic of Verezzo located on the Sea of Verezzo and serves as its primary outlet on the Tilean Sea. The Tilean Sea as depicted in Man O' War: Corsair. Each location's name matches those used in the game.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13944,7 +14267,8 @@
           "description": "Riccotta is a Tilean poor village. Riccotta is reknown for a siege, the defenders included Ogres and Halflings. Since Gossippa Lotta was of the opinion that they would eat twice, if not three times as much as the other mercenaries, she urged the ogres and halflings to get their extra rations, and supplies for the remaining defenders, from the besieging troops.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -13987,7 +14311,8 @@
           "description": "Scintio is an average village in Tilea under the Principality of Remas. The Alcatani Fellowship fought for its people when it was just a poor village in the 21th century, although the residents could not afford to pay them.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14030,7 +14355,8 @@
           "description": "Sileno is a Tilean town that suffered from a failed Skaven attack later known as the Liberation of Sileno. During the battle, the mercenaries of Liotta's Legion played a vital role in defending the settlement.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2e/Tilea1.jpg/revision/latest?cb=20170627022144"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14073,7 +14399,8 @@
           "description": "Terramorta is a poor Tilean hamlet of the Principality of Trantio and the site of a battle fought before Leopold's Leopard Company made a groundbreaking decision: they vowed to donate part of their income as mercenaries for the reconstruction of the Temple of Lucan and Luccina they had looted in their hometown of Luccini. Since then, the Leopards' luck in battles has become legendary.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14116,7 +14443,8 @@
           "description": "Torrico is a tipical village in the sunblessed land of Tilea under the influence of the Principality of Trantio. The infamous Hobgoblin mercenaries General Ghazak Khan made his name as the \"Butcher of Torrico Fields\" here. The Population is still recovering from his raids.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14159,7 +14487,8 @@
           "description": "Varenna is a typical Tilean village near the city-state of Trantio that produces grain and wool, but its history is much older and more troubled than one might think. Varenna was originally a town in early Tilea that was destroyed during the Orc and Goblin incursions between 475 and 978 IC. According to legend, the defending mercenary general Justintine of Varenna was the first to come up with the idea of taking the army's treasures in a treasure chest onto the battlefield, as the walls of the town had collapsed as a result of an earthquake and the town could therefore not be held.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14202,7 +14531,8 @@
           "description": "Vennia, also called Venni, is a poor Tilean village of the Republic of Remas. [Note 1] Vennia was the location of the so-called Battle of Villa Vennia, one of the three great battles which saw Borgio the Besieger defeat the forces of the city-state of Remas.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14245,7 +14575,8 @@
           "description": "Veddia is a poor Tilean hamlet, also known for the Veddia is renown as the location of the Battle of Via Veddia one of the three great battles which saw Prince Borgio the Besieger of Miragliano as the winner against his rival city-states of Tilea.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b2/Verezzo_domains.png/revision/latest?cb=20250213193851"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14288,7 +14619,8 @@
           "description": "Viccia is a poor Tilean hamlet of the Principality of Trantio. Viccia was the location of the Battle of Vittoria Viccia, one of the three great battles which saw Borgio the Besieger defeat the forces of the city-state of Trantio.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/22/Trantio_domains.png/revision/latest?cb=20250218101837"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14331,7 +14663,8 @@
           "description": "Villa da Vincia is a Tilean hamlet placed on the edge of the Trantine Hills and the Appentine Forest, on the way to the city of Trantio. The area has suffered greatly from Beastmen raids to the point that the authorities have paid for entire mercenary armies to deal with the threat.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1a/Villa_da_Vincia_location.png/revision/latest?cb=20220618103202"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14374,7 +14707,8 @@
           "description": "Zeluco, sometime spelled Zelucco, is a wealthy Tilean village of the Principality of Miragliano. It is known mainly for the fearsome and labyrinthine dungeons under Duce Montoni di Zeluco 's fortress.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14417,7 +14751,8 @@
           "description": "Zorastra is a vitalic port town of Tilea that is part of the domain of the city-state of Remas and is famed for its sea defences. In 1722 IC the plague fleet of the Chaos Champion Egarl Bloodhard besieged the town, but was kept at bay by the excellent sea defences protecting the port. Inspired by Nurgle, the fleet's shamans fed plague-ridden meat to seabirds that nested in the city, and soon Zorastra suffered an outbreak of disease.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/8/81/Reman_domains.png/revision/latest?cb=20250218083422"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14460,7 +14795,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14503,7 +14839,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14546,7 +14883,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14589,7 +14927,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14632,7 +14971,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14675,7 +15015,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14718,7 +15059,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14761,7 +15103,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14804,7 +15147,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14847,7 +15191,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14890,7 +15235,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14933,7 +15279,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -14976,7 +15323,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15019,7 +15367,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15062,7 +15411,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15105,7 +15455,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15148,7 +15499,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15191,7 +15543,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15234,7 +15587,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15277,7 +15631,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15320,7 +15675,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15363,7 +15719,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15406,7 +15763,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15449,7 +15807,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15492,7 +15851,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15535,7 +15895,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15578,7 +15939,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15621,7 +15983,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15664,7 +16027,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15707,7 +16071,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15750,7 +16115,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15793,7 +16159,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15836,7 +16203,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15879,7 +16247,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15922,7 +16291,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -15965,7 +16335,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16008,7 +16379,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16051,7 +16423,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16094,7 +16467,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16137,7 +16511,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16180,7 +16555,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16223,7 +16599,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16266,7 +16643,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16309,7 +16687,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16352,7 +16731,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16395,7 +16775,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16438,7 +16819,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16481,7 +16863,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16524,7 +16907,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16567,7 +16951,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16610,7 +16995,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16653,7 +17039,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16696,7 +17083,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16739,7 +17127,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16782,7 +17171,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16825,7 +17215,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16868,7 +17259,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16911,7 +17303,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16954,7 +17347,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -16997,7 +17391,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17040,7 +17435,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17083,7 +17479,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17126,7 +17523,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17169,7 +17567,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17212,7 +17611,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17255,7 +17655,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17298,7 +17699,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17341,7 +17743,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17384,7 +17787,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17427,7 +17831,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17470,7 +17875,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17513,7 +17919,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17556,7 +17963,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17599,7 +18007,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17642,7 +18051,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17685,7 +18095,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17728,7 +18139,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17771,7 +18183,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17814,7 +18227,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17857,7 +18271,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17900,7 +18315,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17943,7 +18359,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -17986,7 +18403,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18029,7 +18447,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18072,7 +18491,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18115,7 +18535,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18158,7 +18579,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18201,7 +18623,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18244,7 +18667,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18287,7 +18711,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18330,7 +18755,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18373,7 +18799,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18416,7 +18843,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18459,7 +18887,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18502,7 +18931,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18545,7 +18975,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18588,7 +19019,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18631,7 +19063,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18674,7 +19107,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18717,7 +19151,8 @@
           "description": "Tramaglino is a northern Tilean town not far from the city-state of Miragliano. During the alternate timeline of the Storm of Chaos, Tramaglino was destroyed by the Skaven on 17 Brumoso, 2522 IC. Some survivors of the slaughter made their way to Miragliano.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18760,7 +19195,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18803,7 +19239,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18846,7 +19283,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18889,7 +19327,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18932,7 +19371,8 @@
           "description": "Mironia was a small town in Tilea near the Zombie Swamps before being razed to ground by the Skaven. During a very foggy night, the settlement was attacked by a large number of Skaven, with first several city patrols being secretly eliminated. Captain Rizzilo was finally able to make out some hooded figures with red sparkling eyes, but was probably killed by them immediately.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -18975,7 +19415,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19018,7 +19459,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19061,7 +19503,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19104,7 +19547,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19147,7 +19591,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19190,7 +19635,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19233,7 +19679,8 @@
           "description": "Cammaro was a Tilean village razed to the ground by a Skaven assault. Its entire population vanished following the ratmen 's assault in 2511 IC. After the murder of one of the richest merchant-traders of Cammaro, chaos erupted in the village.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19276,7 +19723,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19319,7 +19767,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19362,7 +19811,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19405,7 +19855,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19448,7 +19899,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19491,7 +19943,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19534,7 +19987,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19577,7 +20031,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19620,7 +20075,8 @@
           "description": "Parmis was a Tilean city before an attack from the Skaven razed it to the ground in 2512 IC. Sometime before the year 2313 IC, the city of Parmis found itself under siege for sixteen harrowing days, assailed by a jealous rival city-state of Tilea.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1e/Miragliano_2300_IC.png/revision/latest?cb=20250218124555"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19663,7 +20119,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19706,7 +20163,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19749,7 +20207,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19792,7 +20251,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19835,7 +20295,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19878,7 +20339,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19921,7 +20383,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -19964,7 +20427,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20007,7 +20471,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20050,7 +20515,8 @@
           "description": "Campogrotta is a Tilean town of the Principality of Miragliano, located near the entrance of the Alimento Tunnel below The Vaults. A community of Dwarfs have settled here. The Alimento Tunnel is a great cavern and river system that is the source of both the River Söll in the Empire, and the Cristallo River in Tilea, which leads to Campogrotta through the River of Echoes.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/d/d9/River_of_Echoes_v2.png/revision/latest?cb=20210430091213"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20093,7 +20559,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20136,7 +20603,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20179,7 +20647,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20222,7 +20691,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20265,7 +20735,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20308,7 +20779,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20351,7 +20823,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20394,7 +20867,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20437,7 +20911,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20480,7 +20955,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20523,7 +20999,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20566,7 +21043,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20609,7 +21087,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20652,7 +21131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20695,7 +21175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20738,7 +21219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20781,7 +21263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20824,7 +21307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20867,7 +21351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20910,7 +21395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20953,7 +21439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -20996,7 +21483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21039,7 +21527,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21082,7 +21571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21125,7 +21615,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21168,7 +21659,8 @@
           "description": "Not to be confused with the Island of Ciarascura. A poor hamlet in Tilean territory, Cera-Scuro was previously a lair of pirates in the Isles of the Sirens, recently conquered by Tobaro. Borgio the besieger was well pleased with Braganaz's Besiegers as an elitè mercenary troop and offered to find them work in return for a cut of their profits.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/03/Tobaro_borders.png/revision/latest?cb=20250123201725"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21211,7 +21703,8 @@
           "description": "Vedenza, officially the Second Republic of Vedenza, is a small, vibrant city-state of Tilea located on the border with Estalia. Vedenza was recently reconquered from Estalian rule and is now under the influence of the much larger city-state of Tobaro, which, according to Imperial scholar Theodosius Schreiber, is itself confusingly called \"Vedenza the True\" by those who truly love her. [Note 1]",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/03/Tobaro_borders.png/revision/latest?cb=20250123201725"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21254,7 +21747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21297,7 +21791,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21340,7 +21835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21383,7 +21879,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21426,7 +21923,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21469,7 +21967,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21512,7 +22011,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21555,7 +22055,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21598,7 +22099,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21641,7 +22143,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21684,7 +22187,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21727,7 +22231,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21770,7 +22275,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21813,7 +22319,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21856,7 +22363,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21899,7 +22407,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21942,7 +22451,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -21985,7 +22495,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22028,7 +22539,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22071,7 +22583,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22114,7 +22627,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22157,7 +22671,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22200,7 +22715,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22243,7 +22759,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22286,7 +22803,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22329,7 +22847,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22372,7 +22891,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22415,7 +22935,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22458,7 +22979,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22501,7 +23023,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22544,7 +23067,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22587,7 +23111,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22630,7 +23155,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22673,7 +23199,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22716,7 +23243,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22759,7 +23287,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22802,7 +23331,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22845,7 +23375,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22888,7 +23419,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22931,7 +23463,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -22974,7 +23507,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23017,7 +23551,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23060,7 +23595,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23103,7 +23639,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23146,7 +23683,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23189,7 +23727,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23232,7 +23771,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23275,7 +23815,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23318,7 +23859,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23361,7 +23903,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23404,7 +23947,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23447,7 +23991,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23490,7 +24035,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23533,7 +24079,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23576,7 +24123,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23619,7 +24167,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23662,7 +24211,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23705,7 +24255,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23748,7 +24299,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23791,7 +24343,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23834,7 +24387,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23877,7 +24431,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23920,7 +24475,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -23963,7 +24519,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24006,7 +24563,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24049,7 +24607,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24092,7 +24651,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24135,7 +24695,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24178,7 +24739,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24221,7 +24783,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24264,7 +24827,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24307,7 +24871,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24350,7 +24915,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24393,7 +24959,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24436,7 +25003,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24479,7 +25047,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24522,7 +25091,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24565,7 +25135,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24608,7 +25179,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24651,7 +25223,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24694,7 +25267,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24737,7 +25311,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24780,7 +25355,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24823,7 +25399,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24866,7 +25443,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24909,7 +25487,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24952,7 +25531,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -24995,7 +25575,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25038,7 +25619,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25081,7 +25663,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25124,7 +25707,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25167,7 +25751,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25210,7 +25795,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25253,7 +25839,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25296,7 +25883,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25339,7 +25927,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25382,7 +25971,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25425,7 +26015,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25468,7 +26059,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25511,7 +26103,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25554,7 +26147,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25597,7 +26191,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25640,7 +26235,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25683,7 +26279,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25726,7 +26323,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25769,7 +26367,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25812,7 +26411,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25855,7 +26455,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25898,7 +26499,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25941,7 +26543,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -25984,7 +26587,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26027,7 +26631,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26070,7 +26675,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26113,7 +26719,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26156,7 +26763,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26199,7 +26807,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26242,7 +26851,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26285,7 +26895,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26328,7 +26939,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26371,7 +26983,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26414,7 +27027,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26457,7 +27071,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26500,7 +27115,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26543,7 +27159,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26586,7 +27203,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26629,7 +27247,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26672,7 +27291,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26715,7 +27335,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26758,7 +27379,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26801,7 +27423,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26844,7 +27467,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26887,7 +27511,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26930,7 +27555,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -26973,7 +27599,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27016,7 +27643,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27059,7 +27687,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27102,7 +27731,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27145,7 +27775,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27188,7 +27819,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27231,7 +27863,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27274,7 +27907,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27317,7 +27951,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27360,7 +27995,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27403,7 +28039,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27446,7 +28083,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27489,7 +28127,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27532,7 +28171,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27575,7 +28215,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27618,7 +28259,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27661,7 +28303,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27704,7 +28347,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27747,7 +28391,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27790,7 +28435,8 @@
           "description": "Mintopua, also spelled Minotupa, is a port town of the Principality of Luccini in southern Tilea and is the closest mainland Tilean settlement to the pirate island of Sartosa. It lies on the Pirate's Current.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/50/Luccinian_domain.png/revision/latest?cb=20250208083543"
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27833,7 +28479,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27876,7 +28523,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27919,7 +28567,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -27962,7 +28611,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -28005,7 +28655,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -28048,7 +28699,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -28091,7 +28743,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     },
     {
@@ -28134,7 +28787,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Tilea"
+        "svg_layer": "Tilea",
+        "colocated_with": null
       }
     }
   ]

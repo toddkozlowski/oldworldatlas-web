@@ -43,7 +43,8 @@
           "description": "Alhaka, more commonly known as Al-Haikk (which means \" City of Thieves \" in Arabyan ), and also called El-Haikk, is one of the four great cities of Araby. Its surrounding lands forms an independent principality ruled over by the Padishah, also known as the Great Sultan of All Araby, the Emperor of all Araby. Arabyan corsairs demand tribute from foreign vessels that navigate the waters near Araby, although some of these ships are guaranteed safe passage by the Sultan of All Araby himself.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -86,7 +87,8 @@
           "description": "Martek is one of the four great cities of Araby. Its surrounding lands form an independent principality ruled over by a monarch with the title of caliph. The rulers and nobles of Martek are said to live in unimaginable luxury.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -129,7 +131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -172,7 +175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -215,7 +219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -258,7 +263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -301,7 +307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -344,7 +351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -387,7 +395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -430,7 +439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -473,7 +483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -518,7 +529,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -561,7 +573,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -604,7 +617,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -647,7 +661,8 @@
           "description": "The citadel of Arjijil is an infamous pirate's nest within Araby known as far as the Estalian Kingdoms. Said to be impregnable, the citadel looks over a precipitous cliff from which one can see the expanse of the Sahra, and at the base attempts at cultivating the region's poor soil. Arjijil is ruled by Alkadi Nasreen, Caliph of Mahabbah and who styles himself as the Lord of the Twin Seas (one such 'sea' being the Sahra).",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/2/2a/Orfeo_and_Alkadi_Nasreen_Araby_Zaragoz.jpg/revision/latest?cb=20210219225606"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -690,7 +705,8 @@
           "description": "Djambiya is an Arabyan port city, close to the Land of the Dead, to whose docks adventurers, explorers and fools of all kinds arrive, ready to enter the ancient ruins of the cursed land of Nehekhara. Djambiya is a very exotic city, full of music and aromas, where the natives, dressed in brightly coloured clothes, mix with the nomads of the desert, whose skin is full of ritual scars. It is not strange to see people from the Old World in this place, merchants and sailors from Estalia and Tilea, mercenaries, as well as some curious men in what appear to be knightly or priestly robes.",
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -735,7 +751,8 @@
           "description": "The port of Ras Karim is an Arabyan city located some hundred leagues east of Copher the City of Spices. Currently, the city is ruled by Caliph Halim il Saredi and his wife, princess Yuleh il Toorissi, who have obtained the throne thanks to a recent rebellion.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/00/Copher_map.png/revision/latest?cb=20211006175926"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -778,7 +795,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -821,7 +839,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -864,7 +883,8 @@
           "description": "Fyrus is an island and porty city of the same name adjacent to the northern coast of Araby. It was once ruled by the Bretonnians of the Knights of Origo but has now returned to Arabyan rule after a great uprising against the foreign colonists.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0b/Island_of_Fyrus.jpg/revision/latest?cb=20210305162738"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -907,7 +927,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -950,7 +971,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -993,7 +1015,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1036,7 +1059,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1079,7 +1103,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1122,7 +1147,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1165,7 +1191,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1208,7 +1235,8 @@
           "description": "El-Kalabad, also known simply as Kalabad, is an Arabyan trading port located in the Land of the Dervishes, on the western coast of the Gulf of Medes. In contrast to the inhabitants of El-Kalabad, the Kahied nomadic tribes to the north and the Ebonian tribes to the south shun settled civilization, preferring instead to live in the harsh desert as their ancestors did.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f6/Map_el-kalabad.jpg/revision/latest?cb=20210315160922"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1251,7 +1279,8 @@
           "description": "Copher, called the \" City of Spice,\" is one of the four great cities of Araby. Its surrounding lands form an independent principality ruled over by a monarch known simply as the \" Sultan of Copher \". Copher is located to the west of Al-Haikk, on the north coast of the Bay of Corsairs.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/00/Copher_map.png/revision/latest?cb=20211006175926"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1294,7 +1323,8 @@
           "description": "Lashiek, also spelled Lasheik, known as the \" City of Corsairs,\" is one of the four great cities of Araby. Its surrounding lands forms an independent principality ruled over by a sultan who lives in unimaginable luxury.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/00/Copher_map.png/revision/latest?cb=20211006175926"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1337,7 +1367,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1380,7 +1411,8 @@
           "description": "Bel-Aliad, know nowdays as the City of Dust, was a Nehekharan city later settled by Arabyans. It was destroyed by Arkhan the Black in -1149 IC. In its prime, it was called the City of Spices, but is also known as the City of Healers.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b0/Warhammer_Nehekhara.png/revision/latest?cb=20161118212114"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1423,7 +1455,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1466,7 +1499,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1509,7 +1543,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1552,7 +1587,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1595,7 +1631,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1638,7 +1675,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1681,7 +1719,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1724,7 +1763,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1767,7 +1807,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1810,7 +1851,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1853,7 +1895,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1896,7 +1939,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1939,7 +1983,8 @@
           "description": "Aiir is an Arabyan sultanate ruled by Sultan Hamqa the Divine Suzerain of Sadiz and Regal of all Kust. He is also an influent merchant who suffered greatly from the Magrittan Blockade in the last period. The captain of his mighty fleet which make port in Meknes is Mousaou Salah, while his daughter and his heir, Cendenai, is the captain of his flagship, the Rose of Aramam The first steward sometimes stays at court to manage the affairs of the Sultan.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/17/The_voyage_south.jpg/revision/latest?cb=20230217110431"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -1982,7 +2027,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2025,7 +2071,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2068,7 +2115,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2111,7 +2159,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2154,7 +2203,8 @@
           "description": "Zarekten was a city in Araby that guarded the entrance to the Great Erg to the south. It is one of the last frontiers between the settled Arabyan principalities and city-states of the prosperous north, and the nomadic Arabyan tribes who inhabit the desert to the south. Zarekten lies in a valley, protected by a moat carved by a river long since dried up.",
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2197,7 +2247,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2240,7 +2291,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2283,7 +2335,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2326,7 +2379,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2369,7 +2423,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2412,7 +2467,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2455,7 +2511,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2498,7 +2555,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2541,7 +2599,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2584,7 +2643,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2627,7 +2687,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2670,7 +2731,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2713,7 +2775,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2756,7 +2819,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2799,7 +2863,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2842,7 +2907,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2885,7 +2951,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2928,7 +2995,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -2971,7 +3039,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3014,7 +3083,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3057,7 +3127,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3100,7 +3171,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3143,7 +3215,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3186,7 +3259,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3229,7 +3303,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3272,7 +3347,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3315,7 +3391,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3358,7 +3435,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3401,7 +3479,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3444,7 +3523,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3487,7 +3567,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3530,7 +3611,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3573,7 +3655,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3616,7 +3699,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3659,7 +3743,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3702,7 +3787,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3745,7 +3831,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3788,7 +3875,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3831,7 +3919,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3874,7 +3963,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3917,7 +4007,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -3960,7 +4051,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4003,7 +4095,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4046,7 +4139,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4089,7 +4183,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4132,7 +4227,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4175,7 +4271,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4218,7 +4315,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4261,7 +4359,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4304,7 +4403,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4347,7 +4447,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4390,7 +4491,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4433,7 +4535,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4476,7 +4579,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4519,7 +4623,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4562,7 +4667,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4605,7 +4711,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4648,7 +4755,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4691,7 +4799,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4734,7 +4843,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4777,7 +4887,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4820,7 +4931,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4863,7 +4975,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4906,7 +5019,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4949,7 +5063,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -4992,7 +5107,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5035,7 +5151,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5078,7 +5195,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5121,7 +5239,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5164,7 +5283,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5207,7 +5327,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5250,7 +5371,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5293,7 +5415,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5336,7 +5459,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5379,7 +5503,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5422,7 +5547,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5465,7 +5591,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5508,7 +5635,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5551,7 +5679,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5594,7 +5723,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5637,7 +5767,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5680,7 +5811,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5723,7 +5855,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5766,7 +5899,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5809,7 +5943,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5852,7 +5987,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5895,7 +6031,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5938,7 +6075,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -5981,7 +6119,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6024,7 +6163,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6067,7 +6207,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6110,7 +6251,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6153,7 +6295,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6196,7 +6339,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6239,7 +6383,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6282,7 +6427,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6325,7 +6471,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6368,7 +6515,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6411,7 +6559,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6454,7 +6603,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6497,7 +6647,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6540,7 +6691,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6583,7 +6735,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6626,7 +6779,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6669,7 +6823,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6712,7 +6867,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6755,7 +6911,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6798,7 +6955,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6841,7 +6999,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6884,7 +7043,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6927,7 +7087,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -6970,7 +7131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7013,7 +7175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7056,7 +7219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7099,7 +7263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7142,7 +7307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7185,7 +7351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7228,7 +7395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7271,7 +7439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7314,7 +7483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7357,7 +7527,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7400,7 +7571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7443,7 +7615,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7486,7 +7659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7529,7 +7703,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7572,7 +7747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7615,7 +7791,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7658,7 +7835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7701,7 +7879,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7744,7 +7923,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7787,7 +7967,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7830,7 +8011,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7873,7 +8055,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7916,7 +8099,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -7959,7 +8143,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8002,7 +8187,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8045,7 +8231,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8088,7 +8275,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8131,7 +8319,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8174,7 +8363,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8217,7 +8407,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8260,7 +8451,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8303,7 +8495,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8346,7 +8539,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8389,7 +8583,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8432,7 +8627,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8475,7 +8671,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8518,7 +8715,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8561,7 +8759,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8604,7 +8803,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8647,7 +8847,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8690,7 +8891,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8733,7 +8935,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8776,7 +8979,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8819,7 +9023,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8862,7 +9067,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8905,7 +9111,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8948,7 +9155,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -8991,7 +9199,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9034,7 +9243,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9077,7 +9287,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9120,7 +9331,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9163,7 +9375,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9206,7 +9419,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9249,7 +9463,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9292,7 +9507,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9335,7 +9551,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9378,7 +9595,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9421,7 +9639,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9464,7 +9683,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9507,7 +9727,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9550,7 +9771,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9573,11 +9795,11 @@
         "region": "Araby",
         "province": null,
         "estate": null,
-        "population": 204,
-        "population_estimated": true,
-        "size_category": 1,
+        "population": 2188,
+        "population_estimated": false,
+        "size_category": 3,
         "trade": null,
-        "source": "Kingdom of the Shifting Sands (unofficial)",
+        "source": "Fanatic Online 96, \"Relics of the Crusades - Part 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -9593,7 +9815,8 @@
           "description": "Khalibon was a mysterious border city situated at the edge of the Sahra Desert of Araby. According to historical accounts and chronicles documented in the period following the expulsion of Sultan Jaffar from Estalia and the outbreak of the Great Crusade Against Araby, the city stood as a lawless sanctuary for the cursed, shunned and outcast populations of Araby, governed under the tyrannical and debauched rule of King Ridwaz. Bordering the vast desert, Khalibon was widely known as the final outpost where desert caravans, scholars and adventurers could obtain supplies before venturing into the scorching sands.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9636,7 +9859,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9679,7 +9903,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9722,7 +9947,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9765,7 +9991,8 @@
           "description": "Situated in the south of Araby, the city of Songhai is ruled by a powerful King. Camel-trains making their slow way from north carry goods in the settlements throught the Sahra Desert. The King of Songhai has such eclectic tastes that he has more young eunuchs in his harem than wives.",
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9808,7 +10035,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9851,7 +10079,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9894,7 +10123,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9937,7 +10167,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -9980,7 +10211,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10023,7 +10255,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10066,7 +10299,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10109,7 +10343,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10152,7 +10387,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10195,7 +10431,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10238,7 +10475,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10281,7 +10519,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10324,7 +10563,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10367,7 +10607,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10410,7 +10651,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10453,7 +10695,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10496,7 +10739,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10539,7 +10783,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10582,7 +10827,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10625,7 +10871,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10668,7 +10915,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10711,7 +10959,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10754,7 +11003,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10797,7 +11047,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10840,7 +11091,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10883,7 +11135,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10926,7 +11179,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -10969,7 +11223,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11012,7 +11267,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11055,7 +11311,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11098,7 +11355,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11141,7 +11399,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11184,7 +11443,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11227,7 +11487,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11270,7 +11531,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11313,7 +11575,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11356,7 +11619,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11399,7 +11663,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11442,7 +11707,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11485,7 +11751,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11528,7 +11795,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11571,7 +11839,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11614,7 +11883,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11657,7 +11927,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11700,7 +11971,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11743,7 +12015,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11786,7 +12059,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11829,7 +12103,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11872,7 +12147,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11915,7 +12191,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -11958,7 +12235,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12001,7 +12279,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12044,7 +12323,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12087,7 +12367,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12130,7 +12411,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12173,7 +12455,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12216,7 +12499,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12259,7 +12543,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12302,7 +12587,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12345,7 +12631,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12388,7 +12675,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12431,7 +12719,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12474,7 +12763,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12517,7 +12807,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12560,7 +12851,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12603,7 +12895,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12646,7 +12939,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12689,7 +12983,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12732,7 +13027,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12775,7 +13071,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12818,7 +13115,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12861,7 +13159,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12904,7 +13203,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12947,7 +13247,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -12990,7 +13291,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13033,7 +13335,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13076,7 +13379,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13119,7 +13423,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13162,7 +13467,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13205,7 +13511,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13248,7 +13555,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13291,7 +13599,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13334,7 +13643,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13377,7 +13687,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13420,7 +13731,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13463,7 +13775,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13506,7 +13819,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13549,7 +13863,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13592,7 +13907,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13635,7 +13951,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13678,7 +13995,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13721,7 +14039,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13764,7 +14083,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13807,7 +14127,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13850,7 +14171,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13893,7 +14215,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13936,7 +14259,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -13979,7 +14303,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14022,7 +14347,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14065,7 +14391,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14108,7 +14435,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14151,7 +14479,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14194,7 +14523,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14237,7 +14567,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14280,7 +14611,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14323,7 +14655,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14368,7 +14701,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14411,7 +14745,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14454,7 +14789,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14497,7 +14833,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14540,7 +14877,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14583,7 +14921,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14626,7 +14965,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14669,7 +15009,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14712,7 +15053,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14755,7 +15097,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14798,7 +15141,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14841,7 +15185,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14884,7 +15229,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14927,7 +15273,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     },
     {
@@ -14954,7 +15301,7 @@
         "population_estimated": false,
         "size_category": 3,
         "trade": null,
-        "source": "Fanatic Online 96 (Mordheim)",
+        "source": "Fanatic Online 96, \"Relics of the Crusades - Part 1",
         "tags": [],
         "notes": [],
         "history": {
@@ -14970,7 +15317,8 @@
           "description": "Tyrius was a heavily fortified Imperial crusader city situated in the coastal region of Ghutan near the Gulf of Medes in southern Araby. Documented in 19th-century IC chronicles recording the aftermath of the Great Crusade Against Araby and the expedition of Prince Arnyld, the city stood as the primary staging ground, sanctuary and military stronghold for Old World crusaders, knightly orders and treasure seekers operating in Araby. Tyrius was widely regarded by Old Worlders as the closest approximation to their homelands anywhere in Araby, serving as a haven for crusading armies, Sigmarite priests, and mercenaries.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/e/ef/Araby_Canon_Map.png/revision/latest?cb=20230915232930"
         },
-        "svg_layer": "Araby"
+        "svg_layer": "Araby",
+        "colocated_with": null
       }
     }
   ]

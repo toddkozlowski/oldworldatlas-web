@@ -43,7 +43,8 @@
           "description": "Zandri, the \"Fleetport of Terror,\" once known as \"The City of the Waves,\" was once a wealthy and powerful port city of Nehekhara, now the realm of the Undead Tomb Kings called the Land of the Dead. Zandri commands the waters off the coast of the Great Mortis Delta. Qu'aph, the god of serpents and subtlety in the Nehekharan Pantheon, is the patron god of the city.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0e/IconOfZandriWarhammerTheOldWorld.webp/revision/latest?cb=20240123222508"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -86,7 +87,8 @@
           "description": "Lybaras (pronounced \"LEE-bah-rahs\"), called the \"Tomb City of Asaph\", also known as \"Lybaras the Magnificent,\" \"Lybaras Which Guards the Sea\", and the \"City of Scholars\", was one of several powerful city-states of ancient Nehekhara, once renowned for the quality of its scholars and the many wondrous inventions they created. It is ruled by the Tomb Queen Khalida Neferher, the Undead champion of Asaph, goddess of vengeance, magic and serpents in the Nehekharan Pantheon.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1a/Flag_of_Lybaras.webp/revision/latest?cb=20230609162112"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -129,7 +131,8 @@
           "description": "Mahrak, once called the \"City of Hope\", and considered in ancient times as the birthplace of the religion of the Nehekharan Pantheon, is now known as the \"City of Decay,\" one of the ancient city-states of the Land of the Dead, the fallen Human realm of Nehekhara.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/IconOfMahrakWarhammerTheOldWorld.webp/revision/latest?cb=20240123155801"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -172,7 +175,8 @@
           "description": "Lahmia, once known as the strange and decadent \"City of the Dawn\", and today better known as the \"Cursed City\", was one of the ancient city-states that together comprised the great Human empire of Nehekhara, now called the Land of the Dead. The necropolis of Lahmia is located east of the Worlds Edge Mountains, north of Lybaras and the mountains of the Devil's Backbone, south of the Straits of Nagash, along the Bitter Sea, formerly known as the Crystal Sea. It was in Lahmia that the first true Vampires and the founders of all their bloodlines appeared.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c1/Lahmia.png/revision/latest?cb=20160723001849"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -215,7 +219,8 @@
           "description": "Quatar, known as the \"Palace of Corpses,\" is one of the ancient city-states of the lost Human realm of Nehekhara. It was once known as the \"White Palace,\" and renowned as the guardian of the royal tombs of the Valley of Kings that is now known as the Charnel Valley. Founded in the earliest days of Nehekhara, the palace of Quatar was once one of the wealthiest city-states of the Great Land.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5b/IconOfQuatarWarhammerTheOldWorld.webp/revision/latest?cb=20240123213312"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -258,7 +263,8 @@
           "description": "Khemri, called the \"City of Kings,\" the \"Land of Khemri,\" and in ancient times \"The Living City,\" was once the capital of the empire of the Tomb King Settra, jewel in the crown of the ancient Human land of Nehekhara and the greatest and most powerful of its city-states.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/4e/Khemri_Flag.webp/revision/latest?cb=20230609160107"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -301,7 +307,8 @@
           "description": "Bhagar, called the \"Eternal Necropolis\", is one of the city-states of ancient Nehekhara now ruled by the Undead Tomb Kings, located in the southern Land of the Dead.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/3/39/IconOfBhagarWarhammerTheOldWorld.webp/revision/latest?cb=20240123203829"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -344,7 +351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -387,7 +395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -430,7 +439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -473,7 +483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -516,7 +527,8 @@
           "description": "Numas, called the \"Scarab City,\" is one of the few cities within the Land of the Dead -- ancient Nehekhara -- that still bears the living within its walls. It was once known as the \"Breadbasket of the Kingdom.\"",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b9/Flag_of_Numas.png/revision/latest?cb=20230609160934"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -559,7 +571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -602,7 +615,8 @@
           "description": "Rasetra, also known as the \"Fortress of Vengeful Souls,\" is one of the ancient city-states of the lost Human realm of Nehekhara, now the Land of the Dead. Built during the reign of King Rakhash of the Second Dynasty of Khemri, the city was built as a bulwark against the creatures of the southern jungles of the Southlands and was the farthest away from the internal warfare of Nehekhara's city-states, making it the last to usually be conquered. By the time of the Third Dynasty of Khemri, the city was once more conquered by King Khetep, as was all of Nehekhara, but the city's forces joined in the attack on Khemri during the reign of Nagash, Khetep's son.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c5/IconOfRasetraWarhammerTheOldWorld.webp/revision/latest?cb=20240123184734"
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -645,7 +659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -688,7 +703,8 @@
           "description": "Naqqara is a tomb-city of Nehekhara nestled between the Dragonback Mountains and the Blind River of the Marshes of Madness. It was a city-state of power in the Badlands, ruled by King Nekhenaten VI.",
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     },
     {
@@ -731,7 +747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Nehekhara"
+        "svg_layer": "Nehekhara",
+        "colocated_with": null
       }
     }
   ]

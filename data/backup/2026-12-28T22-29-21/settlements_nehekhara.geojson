@@ -1,0 +1,738 @@
+{
+  "type": "FeatureCollection",
+  "name": "settlements_nehekhara",
+  "schema_version": 2,
+  "features": [
+    {
+      "type": "Feature",
+      "id": "text339-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.558786,
+          25.528642
+        ]
+      },
+      "properties": {
+        "id": "text339-4",
+        "name": "Zandri",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 143,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Zandri",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Zandri",
+          "description": "Zandri, the \"Fleetport of Terror,\" once known as \"The City of the Waves,\" was once a wealthy and powerful port city of Nehekhara, now the realm of the Undead Tomb Kings called the Land of the Dead. Zandri commands the waters off the coast of the Great Mortis Delta. Qu'aph, the god of serpents and subtlety in the Nehekharan Pantheon, is the patron god of the city.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/0/0e/IconOfZandriWarhammerTheOldWorld.webp/revision/latest?cb=20240123222508"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text5424",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.641853,
+          15.387873
+        ]
+      },
+      "properties": {
+        "id": "text5424",
+        "name": "Lybaras",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 107,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Lybaras",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Lybaras",
+          "description": "Lybaras (pronounced \"LEE-bah-rahs\"), called the \"Tomb City of Asaph\", also known as \"Lybaras the Magnificent,\" \"Lybaras Which Guards the Sea\", and the \"City of Scholars\", was one of several powerful city-states of ancient Nehekhara, once renowned for the quality of its scholars and the many wondrous inventions they created. It is ruled by the Tomb Queen Khalida Neferher, the Undead champion of Asaph, goddess of vengeance, magic and serpents in the Nehekharan Pantheon.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/1/1a/Flag_of_Lybaras.webp/revision/latest?cb=20230609162112"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text5425",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.260581,
+          14.915069
+        ]
+      },
+      "properties": {
+        "id": "text5425",
+        "name": "Mahrak",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 120,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Mahrak",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Mahrak",
+          "description": "Mahrak, once called the \"City of Hope\", and considered in ancient times as the birthplace of the religion of the Nehekharan Pantheon, is now known as the \"City of Decay,\" one of the ancient city-states of the Land of the Dead, the fallen Human realm of Nehekhara.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c2/IconOfMahrakWarhammerTheOldWorld.webp/revision/latest?cb=20240123155801"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text5426",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.68207,
+          22.096803
+        ]
+      },
+      "properties": {
+        "id": "text5426",
+        "name": "Lahmia",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 120,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Lahmia",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Lahmia",
+          "description": "Lahmia, once known as the strange and decadent \"City of the Dawn\", and today better known as the \"Cursed City\", was one of the ancient city-states that together comprised the great Human empire of Nehekhara, now called the Land of the Dead. The necropolis of Lahmia is located east of the Worlds Edge Mountains, north of Lybaras and the mountains of the Devil's Backbone, south of the Straits of Nagash, along the Bitter Sea, formerly known as the Crystal Sea. It was in Lahmia that the first true Vampires and the founders of all their bloodlines appeared.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c1/Lahmia.png/revision/latest?cb=20160723001849"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.916618,
+          16.392862
+        ]
+      },
+      "properties": {
+        "id": "text7141",
+        "name": "Quatar",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 78,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Quatar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Quatar",
+          "description": "Quatar, known as the \"Palace of Corpses,\" is one of the ancient city-states of the lost Human realm of Nehekhara. It was once known as the \"White Palace,\" and renowned as the guardian of the royal tombs of the Valley of Kings that is now known as the Charnel Valley. Founded in the earliest days of Nehekhara, the palace of Quatar was once one of the wealthiest city-states of the Great Land.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/5/5b/IconOfQuatarWarhammerTheOldWorld.webp/revision/latest?cb=20240123213312"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.945079,
+          19.432074
+        ]
+      },
+      "properties": {
+        "id": "text7163",
+        "name": "Khemri",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 97,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Khemri",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Khemri",
+          "description": "Khemri, called the \"City of Kings,\" the \"Land of Khemri,\" and in ancient times \"The Living City,\" was once the capital of the empire of the Tomb King Settra, jewel in the crown of the ancient Human land of Nehekhara and the greatest and most powerful of its city-states.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/4/4e/Khemri_Flag.webp/revision/latest?cb=20230609160107"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.244579,
+          11.802681
+        ]
+      },
+      "properties": {
+        "id": "text7166",
+        "name": "Bhagar",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 212,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Bhagar",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Bhagar",
+          "description": "Bhagar, called the \"Eternal Necropolis\", is one of the city-states of ancient Nehekhara now ruled by the Undead Tomb Kings, located in the southern Land of the Dead.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/3/39/IconOfBhagarWarhammerTheOldWorld.webp/revision/latest?cb=20240123203829"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.732887,
+          8.15476
+        ]
+      },
+      "properties": {
+        "id": "text7169",
+        "name": "Ka-Sabar",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 105,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.473959,
+          23.745727
+        ]
+      },
+      "properties": {
+        "id": "text7175",
+        "name": "Mendai",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 83,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.869792,
+          16.52177
+        ]
+      },
+      "properties": {
+        "id": "text7176",
+        "name": "The Black Tower",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 218,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.613992,
+          10.416305
+        ]
+      },
+      "properties": {
+        "id": "text7177",
+        "name": "Gateway of Eternity",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 84,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text7178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8125,
+          21.76656
+        ]
+      },
+      "properties": {
+        "id": "text7178",
+        "name": "Numas",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 252,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Numas",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Numas",
+          "description": "Numas, called the \"Scarab City,\" is one of the few cities within the Land of the Dead -- ancient Nehekhara -- that still bears the living within its walls. It was once known as the \"Breadbasket of the Kingdom.\"",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/b/b9/Flag_of_Numas.png/revision/latest?cb=20230609160934"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text8902",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.942659,
+          16.502236
+        ]
+      },
+      "properties": {
+        "id": "text8902",
+        "name": "Springs of Eternal Life",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 71,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2949",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.248788,
+          8.695277
+        ]
+      },
+      "properties": {
+        "id": "text2949",
+        "name": "Rasetra",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 249,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Rasetra",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Rasetra",
+          "description": "Rasetra, also known as the \"Fortress of Vengeful Souls,\" is one of the ancient city-states of the lost Human realm of Nehekhara, now the Land of the Dead. Built during the reign of King Rakhash of the Second Dynasty of Khemri, the city was built as a bulwark against the creatures of the southern jungles of the Southlands and was the farthest away from the internal warfare of Nehekhara's city-states, making it the last to usually be conquered. By the time of the Third Dynasty of Khemri, the city was once more conquered by King Khetep, as was all of Nehekhara, but the city's forces joined in the attack on Khemri during the reign of Nagash, Khetep's son.",
+          "image": "https://static.wikia.nocookie.net/warhammerfb/images/c/c5/IconOfRasetraWarhammerTheOldWorld.webp/revision/latest?cb=20240123184734"
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text2952",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.169926,
+          9.882254
+        ]
+      },
+      "properties": {
+        "id": "text2952",
+        "name": "Temple of Skulls",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": false,
+        "type": null,
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 126,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": null,
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text908",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.589762,
+          31.178179
+        ]
+      },
+      "properties": {
+        "id": "text908",
+        "name": "Naqqara",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 169,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Fantasy Battles: Blood in the Badlands (8th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": "Naqqara",
+          "url": "https://warhammerfantasy.fandom.com/wiki/Naqqara",
+          "description": "Naqqara is a tomb-city of Nehekhara nestled between the Dragonback Mountains and the Blind River of the Marshes of Madness. It was a city-state of power in the Badlands, ruled by King Nekhenaten VI.",
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "text1015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.777208,
+          14.046146
+        ]
+      },
+      "properties": {
+        "id": "text1015",
+        "name": "Beremas",
+        "category": "settlement",
+        "dataset": "nehekhara",
+        "in_gazetteer": true,
+        "type": "Tomb City",
+        "region": "Nehekhara",
+        "province": null,
+        "estate": null,
+        "population": 148,
+        "population_estimated": true,
+        "size_category": 1,
+        "trade": null,
+        "source": "Warhammer Armies: Tomb Kings (6th Edition)",
+        "tags": [],
+        "notes": [],
+        "history": {
+          "province_2512": null,
+          "province_2276": null,
+          "ruler_2515": null,
+          "ruler_2512": null,
+          "ruler_2276": null
+        },
+        "wiki": {
+          "title": null,
+          "url": null,
+          "description": null,
+          "image": null
+        },
+        "svg_layer": "Nehekhara"
+      }
+    }
+  ]
+}

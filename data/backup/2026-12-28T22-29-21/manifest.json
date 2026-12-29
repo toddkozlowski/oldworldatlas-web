@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "generated": "2026-12-28T18:40:15",
+  "files": {
+    "settlements_empire.geojson": {
+      "features": 3710,
+      "in_gazetteer": 1480
+    },
+    "settlements_bretonnia.geojson": {
+      "features": 1570,
+      "in_gazetteer": 166
+    },
+    "settlements_kislev.geojson": {
+      "features": 473,
+      "in_gazetteer": 90
+    },
+    "settlements_norsca.geojson": {
+      "features": 582,
+      "in_gazetteer": 68
+    },
+    "settlements_westerland.geojson": {
+      "features": 119,
+      "in_gazetteer": 29
+    },
+    "settlements_araby.geojson": {
+      "features": 348,
+      "in_gazetteer": 46
+    },
+    "settlements_tilea.geojson": {
+      "features": 654,
+      "in_gazetteer": 142
+    },
+    "settlements_estalia.geojson": {
+      "features": 308,
+      "in_gazetteer": 52
+    },
+    "settlements_border_princes.geojson": {
+      "features": 74,
+      "in_gazetteer": 69
+    },
+    "settlements_albion.geojson": {
+      "features": 20,
+      "in_gazetteer": 1
+    },
+    "settlements_karaz_ankor.geojson": {
+      "features": 314,
+      "in_gazetteer": 187
+    },
+    "settlements_wood_elves.geojson": {
+      "features": 82,
+      "in_gazetteer": 81
+    },
+    "settlements_nehekhara.geojson": {
+      "features": 17,
+      "in_gazetteer": 11
+    },
+    "settlements_dawi_zharr.geojson": {
+      "features": 3,
+      "in_gazetteer": 3
+    },
+    "settlements_skavendom.geojson": {
+      "features": 32,
+      "in_gazetteer": 26
+    },
+    "settlements_ulthuan.geojson": {
+      "features": 234,
+      "in_gazetteer": 87
+    },
+    "points_of_interest.geojson": {
+      "features": 1570,
+      "in_gazetteer": 783
+    },
+    "region_labels.geojson": {
+      "features": 139,
+      "in_gazetteer": 101
+    },
+    "tribes.geojson": {
+      "features": 253,
+      "in_gazetteer": 183
+    },
+    "geographic_features.geojson": {
+      "features": 696,
+      "in_gazetteer": 559
+    },
+    "rivers.geojson": {
+      "features": 304,
+      "in_gazetteer": 300
+    }
+  }
+}

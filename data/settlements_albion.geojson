@@ -43,7 +43,8 @@
           "description": "Bol-A-Hat is the largest concentration of native people on the isle of Albion. Whereas across the rest of the isle, the people are primarily cave-dwellers, in Bol-A-Hat the natives have begun to erect crude huts and tents. Indeed this was a necessity, for the population soon outgrew the caves within the area.",
           "image": "https://static.wikia.nocookie.net/warhammerfb/images/f/f8/Map_of_Bol-A-Hat.png/revision/latest?cb=20251007010615"
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -86,7 +87,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -129,7 +131,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -172,7 +175,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -215,7 +219,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -258,7 +263,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -301,7 +307,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -344,7 +351,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -387,7 +395,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -430,7 +439,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -473,7 +483,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -516,7 +527,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -559,7 +571,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -602,7 +615,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -645,7 +659,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -688,7 +703,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -731,7 +747,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -774,7 +791,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -817,7 +835,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     },
     {
@@ -860,7 +879,8 @@
           "description": null,
           "image": null
         },
-        "svg_layer": "Albion"
+        "svg_layer": "Albion",
+        "colocated_with": null
       }
     }
   ]
